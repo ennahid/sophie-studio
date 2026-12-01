@@ -42,3 +42,14 @@ class Settings:
 
 
 settings = Settings()
+
+# "ideas": one numbered idea per section with its own photo and a few "get the look" links (decor posts).
+# "picks": product-card gift guides. A topic's `format:` in calendar.yaml overrides this.
+IDEAS_CATEGORIES = {"home-decor", "seasonal-decor", "entertaining"}
+
+
+def post_format(topic: dict) -> str:
+    f = (topic.get("format") or "").strip().lower()
+    if f in ("ideas", "picks"):
+        return f
+    return "ideas" if topic.get("category") in IDEAS_CATEGORIES else "picks"

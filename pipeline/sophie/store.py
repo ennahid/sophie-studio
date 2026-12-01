@@ -113,6 +113,7 @@ def load_draft(topic_id: str) -> Draft:
     art.setdefault("photo_queries", [])
     art.setdefault("comparison", [])
     for sec in art.get("sections", []):
+        sec.setdefault("photo_query", "")
         for pick in sec.get("products", []):
             pick.setdefault("skip_if", "")
     return Draft.model_validate(raw)

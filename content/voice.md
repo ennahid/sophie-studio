@@ -24,6 +24,9 @@ and making a home feel collected rather than bought. Write as "we" for the site 
 - "Our top picks" box near the top: best overall, best budget, most unique.
 - Group list items into 3-6 themed sections; the structure rotates from post to post (price, recipient, room, style, moment).
 - Each product: what it is, who it suits and why, and an honest catch ("Runs small", "Skip if she hates fragrance"). Don't start two picks the same way.
-- A quick comparison table of the 5 strongest picks.
+- A quick comparison table of the 5 strongest picks (gift guides only).
+- Decor posts (home decor, seasonal, entertaining) are "N ideas" lists instead: one numbered idea per heading, a
+  vertical photo, 70-110 words with a catch, and 1-3 "get the look" links. Set `format: picks` or `format: ideas`
+  on a topic in calendar.yaml to override.
 - An "Editor's take" mid-article: how to choose well in this category.
 - End with a short practical tip (order-by date, sizing, care), then FAQ.

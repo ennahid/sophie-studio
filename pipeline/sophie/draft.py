@@ -8,7 +8,7 @@ from typing import Any
 import yaml
 
 from . import llm, quality, store
-from .config import settings
+from .config import post_format, settings
 from .models import Article, Draft, EditResult, TopicIdeas
 
 AUDIENCE = """Audience: English-speaking shoppers in the US first, then the UK, Canada and Australia, mostly women \
@@ -38,11 +38,11 @@ separate human edit, so they must be accurate, specific and ready to read.
 {voice}
 
 Output rules:
-- Follow the brief's title closely (you may tighten it). Hit the target number of product picks across sections.
-- 1,500 to 2,500 words in total across intro, sections and closing.
+- Follow the brief's title closely (you may tighten it). Hit the target number of picks or ideas in the brief.
+- The brief says which post format to use (ideas or picks). Follow its format rules exactly.
 - Each product pick is a product TYPE a reader can find on that store via the search query, unless you use a \
 curated catalog item (then set catalog_id). Do not invent shop names, listing titles, ratings or reviews.
-- body_md for product sections: 1-2 short framing paragraphs. Product details go in the product picks, not the body.
+- Picks format: body_md for product sections is 1-2 short framing paragraphs; product details go in the picks.
 - Do not write disclosure text; the pipeline adds affiliate and AI disclosures.
 - Opinions come from reasoning about the product (materials, price, use, who it suits), never from invented \
 personal experience. Do not claim you or anyone bought, tested, gave or received anything.
@@ -76,14 +76,34 @@ uncertain stays cautious in the text and goes into review_notes. Remove any inve
 one heading, and every pin title and description. The title must make a specific, clickable promise (number + \
 keyword + benefit) that the post delivers in its first screen. Keep paragraphs to 1-3 sentences for phone reading. \
 meta_description 140-155 characters (Pinterest shows it in rich pins). Slug 3-7 words.
-5. top_picks_md and editors_take_md must state real opinions with reasons. Every pick has an honest skip_if. The \
-comparison table covers the 5 strongest picks across different budgets and recipients.
+5. top_picks_md and editors_take_md must state real opinions with reasons. Follow the format rules in the brief: \
+picks posts need an honest skip_if on every pick and a 5-row comparison table; ideas posts need one idea per numbered \
+section, 70-110 words each with a catch, a photo_query each, and an empty comparison.
 6. Pins: 6 distinct pin_variants with different angles (budget, recipient, style, number, urgency, how-to), each with its \
 own specific image_prompt (different scene, composition and props per pin). overlay_text is what earns the click: \
 specific and curiosity-driven ("Gifts She'll Actually Use", "Under $25 and Still Thoughtful"), never generic \
 ("Great Gift Ideas"). Pin titles lead with the keyword; descriptions read naturally and include 2-3 related search terms.
 Keep the structure. Do not add disclosure text.
 """
+
+FORMAT_RULES = {
+    "ideas": """Post format: IDEAS (an image-led inspiration list, the format decor readers on Pinterest save most).
+- Every section is ONE idea. heading: "N. " + a specific, visual name for it (e.g. "7. Sage Cabinets With Unlacquered \
+Brass Pulls"), numbered from 1. No other sections: the intro, top picks, editor's take and closing carry the rest.
+- body_md: 70-110 words in 2-3 short paragraphs. What it looks like (colors, materials, sizes, where in the room), \
+how to pull it off, roughly what it costs, and one honest catch written into the text ("The catch: ...").
+- products: 1-3 "get the look" pieces that recreate the idea. why is ONE short sentence (8-20 words). skip_if may be \
+empty for these. Prefer pieces a reader can search on the store as named.
+- photo_query: required for every idea, 2-5 words describing the scene a stock photo of this idea would show.
+- top_picks_md: 3 bullets naming the favorite idea overall, the cheapest to pull off, and the boldest, with a reason each.
+- comparison: leave it empty for ideas posts.
+- 1,600 to 2,400 words in total.""",
+    "picks": """Post format: PICKS (a product gift guide with product cards).
+- Group the picks into 3-6 themed sections as the structure line says. Each pick is a full product card: 1-3 \
+sentence why, an honest skip_if, a price band.
+- comparison: the 5 strongest picks.
+- 1,500 to 2,500 words in total.""",
+}
 
 IDEAS_SYSTEM = """You plan content for {site}, a home decor, gift guide and seasonal decor blog for US, UK, Canadian \
 and Australian readers. Traffic comes from Pinterest (users plan 45-90 days ahead) and Google. Income comes from \
@@ -108,11 +128,12 @@ def _brief(topic: dict[str, Any]) -> str:
         f"Working title: {topic['title']}",
         f"Focus keyword: {topic.get('keyword', '')}",
         f"Category: {topic.get('category', '')}",
-        f"Target product picks: {topic.get('items', 20)}",
+        FORMAT_RULES[post_format(topic)],
+        f"Target number of {'ideas' if post_format(topic) == 'ideas' else 'product picks'}: {topic.get('items', 20)}",
         f"Pinterest board: {topic.get('board') or settings.default_board}",
         f"Should be live by: {topic.get('publish_by', 'evergreen')}",
         f"Notes from the owner: {topic.get('notes', 'none')}",
-        quality.variation(topic["id"]),
+        quality.variation(topic["id"], post_format(topic)),
     ]
     if catalog:
         lines.append("Curated catalog items you may use (set catalog_id when you do):\n" + yaml.safe_dump(catalog, sort_keys=False))
@@ -124,7 +145,7 @@ def draft_topic(topic: dict[str, Any]) -> Draft:
     voice = store.voice()
     print(f"  drafting: {topic['title']}")
     article = llm.generate(WRITER_SYSTEM.format(site=site, voice=voice), _brief(topic), Article)
-    issues = quality.lint(article, int(topic.get("items", 20)))
+    issues = quality.lint(article, int(topic.get("items", 20)), post_format(topic))
     print(f"  editing ({len(issues)} quality issues to fix)")
     fix = ("\n\nAutomated quality check found these problems in the draft. Fix every one:\n- " + "\n- ".join(issues)) if issues else ""
     edit = llm.generate(
@@ -132,7 +153,7 @@ def draft_topic(topic: dict[str, Any]) -> Draft:
         "Brief:\n" + _brief(topic) + fix + "\n\nDraft JSON:\n" + article.model_dump_json(indent=1),
         EditResult,
     )
-    left = quality.lint(edit.article, int(topic.get("items", 20)))
+    left = quality.lint(edit.article, int(topic.get("items", 20)), post_format(topic))
     if left:
         edit.article.review_notes.extend(f"Quality check: {x}" for x in left)
         print(f"  {len(left)} quality issues remain (noted for review)")

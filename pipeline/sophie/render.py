@@ -74,12 +74,45 @@ def _product_photo(m: dict, href: str) -> str:
     )
 
 
-def render(d: Draft, *, review: bool = True) -> tuple[str, list[str]]:
+def _pin_attrs(description: str) -> str:
+    return f' data-pin-description="{html.escape(description[:480])}"'
+
+
+def _idea_image(m: dict, pin_desc: str) -> str:
+    # Plain HTML (not a core image block) so the Pinterest attributes survive the block editor.
+    return (
+        '<!-- wp:html -->\n<figure class="sophie-idea-photo">'
+        f'<img src="{html.escape(m["url"])}" alt="{html.escape(m["alt"])}" loading="lazy"{_pin_attrs(pin_desc)}/>'
+        f'<figcaption>{m["credit"]}</figcaption></figure>\n<!-- /wp:html -->'
+    )
+
+
+def _get_the_look(picks: list, catalog: dict, start: int) -> tuple[str, int, set[str], int]:
+    """Compact 'Get the look' list for ideas posts. Returns (html, generic_count, stores_without_id, n)."""
+    items, generic, missing = [], 0, set()
+    for pick in picks:
+        url, is_aff, specific = links.resolve(pick, catalog)
+        if not is_aff:
+            missing.add(pick.store)
+        if not specific:
+            generic += 1
+        store_name = "Etsy" if pick.store == "etsy" else "Amazon"
+        items.append(
+            f'<li><a href="{html.escape(url)}" target="_blank" rel="sponsored nofollow noopener">{html.escape(pick.name)}</a>'
+            f' <span class="sophie-store">({store_name})</span>'
+            + (f": {html.escape(pick.why)}" if pick.why else "") + "</li>"
+        )
+    block = ('<!-- wp:html -->\n<div class="sophie-look"><p class="sophie-look-h">Get the look</p><ul>'
+             + "".join(items) + "</ul></div>\n<!-- /wp:html -->")
+    return block, generic, missing, len(picks)
+
+
+def render(d: Draft, *, review: bool = True, fmt: str = "picks") -> tuple[str, list[str]]:
     """Returns (post_content, review_notes). With review=False nothing needs a human: no [[...]] markers."""
     a: Article = d.article
     catalog = catalog_by_id()
     amazon_names = {p.name.strip().lower() for sec in a.sections for p in sec.products if p.store == "amazon"}
-    inline = list(d.media[1:])  # media[0] is the featured image
+    inline = [] if fmt == "ideas" else list(d.media[1:])  # media[0] is the featured image
     disclosure = AFFILIATE_DISCLOSURE + (AI_DISCLOSURE_REVIEWED if review else AI_DISCLOSURE_AUTO)
     blocks: list[str] = [_p(html.escape(disclosure), "sophie-disclosure")]
 
@@ -115,6 +148,18 @@ def render(d: Draft, *, review: bool = True) -> tuple[str, list[str]]:
             if inline:
                 blocks.append(_image(inline.pop(0)))
         blocks.append(_h(s.heading))
+        if fmt == "ideas":
+            photo = d.section_media.get(i)
+            if photo:
+                blocks.append(_idea_image(photo, f"{s.heading.split('. ', 1)[-1]} | {a.title}"))
+            blocks += markdown_blocks(s.body_md)
+            if s.products:
+                block, g, miss, k = _get_the_look(s.products, catalog, n)
+                blocks.append(block)
+                generic += g
+                missing_ids |= miss
+                n += k
+            continue
         blocks += markdown_blocks(s.body_md)
         for pick in s.products:
             n += 1

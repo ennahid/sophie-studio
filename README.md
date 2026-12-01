@@ -82,6 +82,9 @@ the strongest writer at roughly twice the cost. Each run prints its token usage 
 - `content/calendar.yaml`: the queue. The pipeline drafts `status: queued` topics from top to bottom.
 - `content/products.yaml`: specific listings you've checked. The writer prefers these over generic store
   searches, and specific listings convert better.
+- Post formats: gift guides use product cards ("picks"). Home decor, seasonal decor and entertaining topics use
+  "ideas": 15-25 numbered ideas, each with its own vertical Pexels photo (with a Pinterest Save button on hover) and a
+  short "Get the look" list. Override with `format:` on a topic in `content/calendar.yaml`.
 - Product photos: a card shows a photo only when its `products.yaml` item has `image` + `image_credit` (your own
   photo, or a seller's photo they said you can use). Store photos are never copied. Amazon cards show no price,
   because Amazon only allows prices pulled live from its API.
