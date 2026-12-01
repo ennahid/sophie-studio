@@ -33,7 +33,7 @@ class WP:
         return ids
 
     def upsert_post(self, post_id: int | None, *, title: str, slug: str, content: str, excerpt: str,
-                    categories: list[int], meta_description: str, focus_keyword: str) -> dict:
+                    categories: list[int], meta_description: str, focus_keyword: str, pins_json: str = "") -> dict:
         body = {
             "title": title,
             "slug": slug,
@@ -42,7 +42,8 @@ class WP:
             "status": "pending",  # always Pending Review: a person publishes
             "categories": categories,
             # The mu-plugin applies these on publish (WordPress drops the slug of pending posts from non-publishers)
-            "meta": {"sophie_slug": slug, "sophie_meta_description": meta_description, "sophie_focus_keyword": focus_keyword},
+            "meta": {"sophie_slug": slug, "sophie_meta_description": meta_description, "sophie_focus_keyword": focus_keyword,
+                     "sophie_pins": pins_json},
         }
         if post_id:
             r = self.s.get(f"{self.base}/posts/{post_id}", params={"context": "edit"}, timeout=60)

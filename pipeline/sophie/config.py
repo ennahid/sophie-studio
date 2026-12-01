@@ -21,7 +21,7 @@ class Settings:
     wp_url: str = field(default_factory=lambda: _env("WP_URL").rstrip("/"))
     wp_user: str = field(default_factory=lambda: _env("WP_PIPELINE_USER", "pipeline"))
     wp_app_password: str = field(default_factory=lambda: _env("WP_PIPELINE_APP_PASSWORD"))
-    model: str = field(default_factory=lambda: _env("CLAUDE_MODEL", "claude-opus-5-5"))
+    model: str = field(default_factory=lambda: _env("CLAUDE_MODEL", "claude-sonnet-5-5"))
     effort: str = field(default_factory=lambda: _env("CLAUDE_EFFORT", "high"))
     amazon_tag: str = field(default_factory=lambda: _env("AMAZON_TAG"))
     rakuten_id: str = field(default_factory=lambda: _env("RAKUTEN_ID"))

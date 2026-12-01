@@ -69,6 +69,17 @@ publish dates spread over the next few weeks (at most 8 pins a day). Upload that
 **Create > Bulk create Pins**. Pinterest then schedules the pins itself, so no unapproved automation
 touches your account. Create the boards named in `content/calendar.yaml` first.
 
+### Pin Board (wp-admin → Pin Board)
+A kanban board with **To create**, **Ready** and **Posted** columns, holding 6 pin ideas for each published post.
+Each card has the overlay text, pin title, description, link, board and an **image prompt** you can paste into
+ChatGPT, each with a Copy button. Make the picture, drop it into your pin template with the overlay text, post it on
+Pinterest, and move the card along. Posts you wrote by hand get one basic card. `sophie pins` (template images +
+bulk CSV) still works if you'd rather not make images by hand.
+
+### Model
+Default is `claude-sonnet-5-5` for both the draft and edit passes. Set `CLAUDE_MODEL=claude-opus-5-5` in `.env` for
+the strongest writer at roughly twice the cost. Each run prints its token usage to the log.
+
 ### Topics and products
 - `content/calendar.yaml`: the queue. The pipeline drafts `status: queued` topics from top to bottom.
 - `content/products.yaml`: specific listings you've checked. The writer prefers these over generic store
