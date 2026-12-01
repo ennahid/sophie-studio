@@ -22,7 +22,7 @@ from datetime import date, timedelta
 import requests
 
 from . import render, store
-from .config import DATA, settings
+from .config import DATA, post_format, settings
 
 
 def cmd_status(_a) -> None:
@@ -61,14 +61,20 @@ def _push(topic_id: str) -> None:
     d = store.load_draft(topic_id)
     t = store.topic(topic_id)
     wp = WP()
+    fmt = post_format(t)
     if not d.media and settings.pexels_key:
-        d.media = photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug)
+        # Ideas posts get one featured image here; each idea gets its own vertical photo below.
+        d.media = (photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug, want=1)
+                   if fmt == "ideas" else photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug))
+        store.save_draft(d)
+    if fmt == "ideas" and not d.section_media and settings.pexels_key:
+        d.section_media = photos.fetch_for_sections(wp, d.article.sections, d.article.slug)
         store.save_draft(d)
     from . import product_images
     picks = [p for sec in d.article.sections for p in sec.products]
     d.product_media, photo_notes = product_images.ensure_uploaded(wp, picks, render.catalog_by_id())
     auto = settings.auto_publish
-    content, notes = render.render(d, review=not auto)
+    content, notes = render.render(d, review=not auto, fmt=fmt)
     notes += photo_notes
     post = wp.upsert_post(
         d.wp_id,
@@ -130,7 +136,7 @@ def cmd_preview(a) -> None:
     d = store.load_draft(a.id)
     base = DATA / "drafts" / a.id
     base.with_suffix(".md").write_text(render.to_markdown(d))
-    content, _ = render.render(d, review=not settings.auto_publish)
+    content, _ = render.render(d, review=not settings.auto_publish, fmt=post_format(store.topic(a.id)))
     base.with_suffix(".html").write_text(f"<!doctype html><meta charset=utf-8><title>{d.article.title}</title>"
                                          f"<body style='max-width:760px;margin:auto;font-family:Georgia'>"
                                          f"<h1>{d.article.title}</h1>{content}</body>")

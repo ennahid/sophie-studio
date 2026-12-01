@@ -28,9 +28,18 @@ OPENERS = [
 ]
 
 
-def variation(topic_id: str) -> str:
+IDEA_ORDERS = [
+    "Order the ideas from easiest weekend project to biggest commitment.",
+    "Order the ideas from cheapest to most expensive to pull off.",
+    "Order the ideas by room zone (entry, walls, furniture, textiles, table and shelves, lighting).",
+    "Start with the 3 strongest ideas, then the rest in any order that varies the look from one idea to the next.",
+]
+
+
+def variation(topic_id: str, fmt: str = "picks") -> str:
     h = int(hashlib.sha1(topic_id.encode()).hexdigest(), 16)
-    return f"Structure for this post: {STRUCTURES[h % len(STRUCTURES)]} {OPENERS[(h // 7) % len(OPENERS)]}"
+    order = IDEA_ORDERS[h % len(IDEA_ORDERS)] if fmt == "ideas" else STRUCTURES[h % len(STRUCTURES)]
+    return f"Structure for this post: {order} {OPENERS[(h // 7) % len(OPENERS)]}"
 
 
 def _parts(a: Article) -> list[str]:
@@ -45,7 +54,7 @@ def _text(a: Article) -> str:
     return "\n\n".join(_parts(a))
 
 
-def lint(a: Article, target_items: int) -> list[str]:
+def lint(a: Article, target_items: int, fmt: str = "picks") -> list[str]:
     issues: list[str] = []
     text = _text(a)
     low = text.lower()
@@ -63,14 +72,27 @@ def lint(a: Article, target_items: int) -> list[str]:
     repeats = [k for k, v in openers.items() if v > 1 and k]
     if repeats:
         issues.append(f"Several product blurbs start the same way ({', '.join(repeats[:5])}); vary them.")
-    if len(picks) < int(target_items * 0.8):
-        issues.append(f"Only {len(picks)} picks; the brief asks for about {target_items}.")
-    missing_skip = sum(1 for p in picks if not p.skip_if.strip())
-    if missing_skip:
-        issues.append(f"{missing_skip} picks have no skip_if; every pick needs an honest catch.")
-    generic = [p.name for p in picks if len(p.why.split()) < 12]
-    if generic:
-        issues.append(f"{len(generic)} blurbs are too thin (under 12 words), e.g. {generic[0]}.")
+    if fmt == "ideas":
+        if len(a.sections) < int(target_items * 0.8):
+            issues.append(f"Only {len(a.sections)} ideas; the brief asks for about {target_items}.")
+        no_photo = sum(1 for s in a.sections if not s.photo_query.strip())
+        if no_photo:
+            issues.append(f"{no_photo} ideas have no photo_query; every idea needs one.")
+        thin = [s.heading for s in a.sections if len(s.body_md.split()) < 60]
+        if thin:
+            issues.append(f"{len(thin)} ideas are under 60 words, e.g. '{thin[0]}'; give each 70-110 words.")
+        bare = sum(1 for s in a.sections if not s.products)
+        if bare > len(a.sections) // 4:
+            issues.append(f"{bare} ideas have no get-the-look products; give most ideas 1-3.")
+    else:
+        if len(picks) < int(target_items * 0.8):
+            issues.append(f"Only {len(picks)} picks; the brief asks for about {target_items}.")
+        missing_skip = sum(1 for p in picks if not p.skip_if.strip())
+        if missing_skip:
+            issues.append(f"{missing_skip} picks have no skip_if; every pick needs an honest catch.")
+        generic = [p.name for p in picks if len(p.why.split()) < 12]
+        if generic:
+            issues.append(f"{len(generic)} blurbs are too thin (under 12 words), e.g. {generic[0]}.")
     long_paras = [para for part in _parts(a) for para in re.split(r"\n\s*\n", part)
                   if len(re.findall(r"[.!?](\s|$)", para)) > 4]
     if long_paras:
@@ -81,6 +103,6 @@ def lint(a: Article, target_items: int) -> list[str]:
         if share > 0.75:
             side = "Etsy" if etsy * 2 > len(picks) else "Amazon"
             issues.append(f"{round(share * 100)}% of picks are {side}; swap some so neither store is over about 70%.")
-    if not a.comparison:
+    if fmt == "picks" and not a.comparison:
         issues.append("The comparison table is empty.")
     return issues

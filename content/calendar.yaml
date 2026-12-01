@@ -4,7 +4,8 @@
 #
 # Fields: id (unique, short), title, category (WordPress category slug),
 # keyword (main search term), board (Pinterest board), publish_by (date it should be live),
-# items (target number of picks for list posts), notes (anything the writer should know).
+# items (target number of picks or ideas), notes (anything the writer should know),
+# format (optional: "ideas" or "picks"; default is ideas for home-decor/seasonal-decor/entertaining, picks otherwise).
 
 topics:
   - id: vday-gifts-her

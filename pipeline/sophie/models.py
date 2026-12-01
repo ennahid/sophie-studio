@@ -29,6 +29,7 @@ class Section(BaseModel):
     heading: str
     body_md: str = Field(description="Markdown body: short paragraphs, optional bullet lists. No headings inside.")
     products: list[ProductPick] = Field(description="Products featured in this section, in reading order. Empty for non-product sections.")
+    photo_query: str = Field(description="Ideas posts only: a 2-5 word stock-photo search that shows this idea, e.g. 'green kitchen open shelves'. Scenes, no brands. Empty string for gift-guide posts.")
 
 
 class FaqItem(BaseModel):
@@ -87,6 +88,7 @@ class Draft(BaseModel):
     wp_id: Optional[int] = None
     media: list[dict] = []
     product_media: dict[str, dict] = {}  # catalog_id -> uploaded product photo
+    section_media: dict[int, dict] = {}  # section index -> photo for that idea (ideas posts)
     wp_link: str = ""
     created_at: str
     pushed_at: str = ""

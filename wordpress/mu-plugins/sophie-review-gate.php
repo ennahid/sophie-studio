@@ -94,7 +94,21 @@ add_action('wp_head', function () {
 .sophie-product .sophie-skip{font-size:.92em;color:#6b5e52}
 .sophie-compare table{font-size:.9em}
 .sophie-compare th{background:#f6f1ea;text-align:left}
+.sophie-idea-photo{margin:.6em 0 1em}
+.sophie-idea-photo img{width:100%;max-width:560px;aspect-ratio:2/3;object-fit:cover;border-radius:10px;display:block;margin:0 auto}
+.sophie-idea-photo figcaption{font-size:.78em;color:#8a7d70;text-align:center;margin-top:4px}
+.sophie-look{background:#f6f1ea;border-radius:8px;padding:10px 16px;margin:.8em 0 1.6em}
+.sophie-look .sophie-look-h{font-weight:700;margin:0 0 4px;font-size:.95em}
+.sophie-look ul{margin:0;padding-left:1.1em}
+.sophie-look li{margin:.25em 0;font-size:.95em}
+.sophie-look .sophie-store{color:#8a7d70;font-size:.85em}
 </style>';
+});
+
+/** Pinterest "Save" button on hover over post images (data-pin-description sets the pin text). */
+add_action('wp_footer', function () {
+    if (!is_singular('post')) { return; }
+    echo '<script async defer data-pin-hover="true" data-pin-tall="true" src="https://assets.pinterest.com/js/pinit.js"></script>';
 });
 
 /**
