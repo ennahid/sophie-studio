@@ -105,4 +105,10 @@ def load_draft(topic_id: str) -> Draft:
     p = draft_path(topic_id)
     if not p.exists():
         raise SystemExit(f"No draft for '{topic_id}'. Run: sophie draft {topic_id}")
-    return Draft.model_validate_json(p.read_text())
+    raw = json.loads(p.read_text())
+    # Drafts written before the hands-off update lack these fields
+    art = raw.get("article", {})
+    art.setdefault("top_picks_md", "")
+    art.setdefault("editors_take_md", "")
+    art.setdefault("photo_queries", [])
+    return Draft.model_validate(raw)

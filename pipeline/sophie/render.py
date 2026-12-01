@@ -12,8 +12,9 @@ from .models import Article, Draft
 AFFILIATE_DISCLOSURE = (
     "This post contains affiliate links. If you buy through them, we may earn a small commission at no extra cost "
     "to you. As an Amazon Associate we earn from qualifying purchases. "
-    "We use AI tools to help research and draft our posts; every post is edited and checked by a person before it goes live."
 )
+AI_DISCLOSURE_REVIEWED = "We use AI tools to help research and draft our posts; every post is edited and checked by a person before it goes live."
+AI_DISCLOSURE_AUTO = "We use AI tools to help research and write our posts."
 
 
 def _p(text_html: str, cls: str = "") -> str:
@@ -25,10 +26,6 @@ def _p(text_html: str, cls: str = "") -> str:
 def _h(text: str, level: int = 2) -> str:
     attrs = "" if level == 2 else f' {{"level":{level}}}'
     return f'<!-- wp:heading{attrs} -->\n<h{level} class="wp-block-heading">{html.escape(text)}</h{level}>\n<!-- /wp:heading -->'
-
-
-def _review(label: str, text: str) -> str:
-    return _p(f"<strong>[[{html.escape(label)}: {html.escape(text)}]]</strong>", "sophie-review")
 
 
 def markdown_blocks(text: str) -> list[str]:
@@ -56,25 +53,44 @@ def markdown_blocks(text: str) -> list[str]:
     return out
 
 
-def render(d: Draft) -> tuple[str, list[str]]:
-    """Returns (post_content, extra_review_notes)."""
+def _image(m: dict) -> str:
+    return (
+        f'<!-- wp:image {{"id":{m["id"]},"sizeSlug":"large","linkDestination":"none"}} -->\n'
+        f'<figure class="wp-block-image size-large"><img src="{html.escape(m["url"])}" alt="{html.escape(m["alt"])}" '
+        f'class="wp-image-{m["id"]}"/><figcaption class="wp-element-caption">{m["credit"]}</figcaption></figure>\n'
+        "<!-- /wp:image -->"
+    )
+
+
+def render(d: Draft, *, review: bool = True) -> tuple[str, list[str]]:
+    """Returns (post_content, review_notes). With review=False nothing needs a human: no [[...]] markers."""
     a: Article = d.article
     catalog = {c["id"]: c for c in store.load_catalog() if c.get("id")}
-    notes: list[str] = []
-    blocks: list[str] = [_p(html.escape(AFFILIATE_DISCLOSURE), "sophie-disclosure")]
+    inline = list(d.media[1:])  # media[0] is the featured image
+    disclosure = AFFILIATE_DISCLOSURE + (AI_DISCLOSURE_REVIEWED if review else AI_DISCLOSURE_AUTO)
+    blocks: list[str] = [_p(html.escape(disclosure), "sophie-disclosure")]
 
     blocks += markdown_blocks(a.intro_md)
-    takes = list(a.your_take_prompts)
-    photos = list(a.photo_slots)
-    if takes:
-        blocks.append(_review("YOUR TAKE", takes.pop(0)))
-    if photos:
-        blocks.append(_review("ADD PHOTO", photos.pop(0)))
+    if a.top_picks_md.strip():
+        blocks.append('<!-- wp:group {"className":"sophie-top-picks"} -->\n<div class="wp-block-group sophie-top-picks">')
+        blocks.append(_h("Our top picks", 3))
+        blocks += markdown_blocks(a.top_picks_md)
+        blocks.append("</div>\n<!-- /wp:group -->")
+    if inline:
+        blocks.append(_image(inline.pop(0)))
 
     n = 0
     missing_ids: set[str] = set()
     generic = 0
+    mid = len(a.sections) // 2
     for i, s in enumerate(a.sections):
+        if i == mid and a.editors_take_md.strip():
+            blocks.append('<!-- wp:group {"className":"sophie-editors-take"} -->\n<div class="wp-block-group sophie-editors-take">')
+            blocks.append(_h("Editor's take", 3))
+            blocks += markdown_blocks(a.editors_take_md)
+            blocks.append("</div>\n<!-- /wp:group -->")
+            if inline:
+                blocks.append(_image(inline.pop(0)))
         blocks.append(_h(s.heading))
         blocks += markdown_blocks(s.body_md)
         for pick in s.products:
@@ -95,17 +111,9 @@ def render(d: Draft) -> tuple[str, list[str]]:
                 "</div>"
             )
             blocks.append(f"<!-- wp:html -->\n{card}\n<!-- /wp:html -->")
-        # Spread the remaining owner prompts and photo slots through the post
-        if i == len(a.sections) // 2 and takes:
-            blocks.append(_review("YOUR TAKE", takes.pop(0)))
-        if i == len(a.sections) // 3 and photos:
-            blocks.append(_review("ADD PHOTO", photos.pop(0)))
 
-    for t in takes:
-        blocks.append(_review("YOUR TAKE", t))
-    for ph in photos:
-        blocks.append(_review("ADD PHOTO", ph))
-
+    for m in inline:
+        blocks.append(_image(m))
     blocks += markdown_blocks(a.closing_md)
 
     if a.faq:
@@ -114,19 +122,17 @@ def render(d: Draft) -> tuple[str, list[str]]:
             blocks.append(_h(f.q, 3))
             blocks += markdown_blocks(f.a)
 
-    if a.review_notes or missing_ids or generic:
-        checklist = list(a.review_notes)
-        if missing_ids:
-            checklist.append(f"No affiliate ID set yet for: {', '.join(sorted(missing_ids))}. Links are plain until you add the ID to .env and re-push.")
-        if generic:
-            checklist.append(f"{generic} of {n} product links are store searches. Swap the best ones for specific listings (add them to content/products.yaml).")
-        items = "".join(f"<li>{html.escape(x)}</li>" for x in checklist)
+    notes = list(a.review_notes)
+    if missing_ids:
+        notes.append(f"No affiliate ID set yet for: {', '.join(sorted(missing_ids))}. Links are plain until you add the ID to .env and re-push.")
+    if generic:
+        notes.append(f"{generic} of {n} product links are store searches. Swap the best ones for specific listings (add them to content/products.yaml).")
+    if review and notes:
+        items = "".join(f"<li>{html.escape(x)}</li>" for x in notes)
         blocks.append(
             '<!-- wp:html -->\n<div class="sophie-review"><strong>[[REVIEW CHECKLIST: delete this box when done]]</strong>'
             f"<ul>{items}</ul></div>\n<!-- /wp:html -->"
         )
-        notes = checklist
-
     return "\n\n".join(blocks), notes
 
 
@@ -142,7 +148,7 @@ def to_markdown(d: Draft) -> str:
     out += [a.closing_md, "", "## FAQ", ""]
     for f in a.faq:
         out += [f"**{f.q}**", "", f.a, ""]
-    out += ["---", "Owner prompts:"] + [f"- {t}" for t in a.your_take_prompts]
-    out += ["Photos:"] + [f"- {p}" for p in a.photo_slots]
+    out += ["---", "Top picks:", a.top_picks_md, "", "Editor's take:", a.editors_take_md, ""]
+    out += ["Photo searches:"] + [f"- {p}" for p in a.photo_queries]
     out += ["Verify:"] + [f"- {r}" for r in a.review_notes]
     return "\n".join(out)

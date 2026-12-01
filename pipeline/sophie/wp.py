@@ -33,18 +33,21 @@ class WP:
         return ids
 
     def upsert_post(self, post_id: int | None, *, title: str, slug: str, content: str, excerpt: str,
-                    categories: list[int], meta_description: str, focus_keyword: str, pins_json: str = "") -> dict:
+                    categories: list[int], meta_description: str, focus_keyword: str, pins_json: str = "",
+                    status: str = "pending", featured_media: int | None = None) -> dict:
         body = {
             "title": title,
             "slug": slug,
             "content": content,
             "excerpt": excerpt,
-            "status": "pending",  # always Pending Review: a person publishes
+            "status": status,  # "pending" (review mode) or "publish" (AUTO_PUBLISH=true)
             "categories": categories,
             # The mu-plugin applies these on publish (WordPress drops the slug of pending posts from non-publishers)
             "meta": {"sophie_slug": slug, "sophie_meta_description": meta_description, "sophie_focus_keyword": focus_keyword,
                      "sophie_pins": pins_json},
         }
+        if featured_media:
+            body["featured_media"] = featured_media
         if post_id:
             r = self.s.get(f"{self.base}/posts/{post_id}", params={"context": "edit"}, timeout=60)
             if r.status_code in (401, 403) or (r.ok and r.json().get("status") in ("publish", "future")):
@@ -54,6 +57,9 @@ class WP:
         if post_id:
             return self._req("POST", f"/posts/{post_id}", json=body)
         return self._req("POST", "/posts", json=body)
+
+    def set_caption(self, media_id: int, caption: str) -> None:
+        self._req("POST", f"/media/{media_id}", json={"caption": caption})
 
     def published_posts(self, after: str | None = None) -> list[dict]:
         posts, page = [], 1

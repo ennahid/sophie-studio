@@ -44,8 +44,9 @@ class Article(BaseModel):
     sections: list[Section]
     closing_md: str = Field(description="Short closing paragraph in markdown.")
     faq: list[FaqItem] = Field(description="2-4 FAQ items answering real search questions.")
-    your_take_prompts: list[str] = Field(description="2-3 specific questions only the site owner can answer from their own life (e.g. 'Which of these have you given or received, and how did it go?'). These become [[YOUR TAKE]] markers.")
-    photo_slots: list[str] = Field(description="2-4 original photos the owner should take or add, each a one-line shot description.")
+    top_picks_md: str = Field(description="'Our top picks' box in markdown: 3 bullet points naming the best overall, best budget and most unique pick from the list, each with one sentence of reasoning. Opinionated, in the editors' voice.")
+    editors_take_md: str = Field(description="A short 'Editor's take' paragraph (60-120 words) placed mid-article: a clear opinion on how to choose well in this category (what matters, what to skip), grounded in reasons, not invented personal stories.")
+    photo_queries: list[str] = Field(description="3 stock-photo search queries (2-5 words each) for real photos that fit the article, e.g. 'valentines gift wrapping', 'cozy bedroom linen'. Scenes and moods, no brand names, no specific products.")
     review_notes: list[str] = Field(description="Facts, dates, prices or claims the human must verify before publishing.")
     pin_variants: list[PinVariant] = Field(description="6 distinct pin ideas for this post.")
     pinterest_board: str = Field(description="Best-fit Pinterest board name for this post.")
@@ -75,6 +76,7 @@ class Draft(BaseModel):
     article: Article
     edit_summary: str = ""
     wp_id: Optional[int] = None
+    media: list[dict] = []
     wp_link: str = ""
     created_at: str
     pushed_at: str = ""

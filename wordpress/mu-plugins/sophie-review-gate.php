@@ -86,6 +86,8 @@ add_action('wp_head', function () {
 .sophie-product h3{margin-top:0}
 .sophie-product .sophie-btn{display:inline-block;background:#b5543c;color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-weight:600}
 .sophie-product .sophie-price{color:#6b5e52;font-size:.9em;margin-left:.5em}
+.sophie-top-picks,.sophie-editors-take{background:#f6f1ea;border-left:4px solid #b5543c;border-radius:8px;padding:14px 18px;margin:1.5em 0}
+.sophie-top-picks h3,.sophie-editors-take h3{margin-top:0}
 </style>';
 });
 

@@ -27,25 +27,25 @@ topics:
     status: queued
     notes: Practical, useful gifts. Mix Amazon (gadgets, grooming) and Etsy (personalized leather, engraved items).
 
-  - id: ramadan-decor
-    title: "Ramadan Decor Ideas for a Warm, Glowing Home"
+  - id: vday-home-decor
+    title: "Valentine's Day Decor Ideas for a Cozy, Romantic Home"
     category: seasonal-decor
-    keyword: ramadan decor ideas
-    board: Ramadan Decor Ideas
+    keyword: valentines day decor ideas
+    board: Valentine's Decor
     publish_by: 2026-12-28
-    items: 20
+    items: 25
     status: queued
-    notes: Ramadan 2027 starts around Feb 8 (confirm). Lanterns, crescent garlands, iftar table, entryway. Owner lives in Morocco and can add real photos.
+    notes: Mantel, entryway, bedroom and table. Mix Etsy handmade with easy Amazon basics (string lights, vases).
 
-  - id: moroccan-living-room
-    title: "Moroccan Living Room Ideas That Feel Warm and Collected"
-    category: moroccan-decor
-    keyword: moroccan living room ideas
-    board: Moroccan Living Room Ideas
+  - id: cozy-winter-living-room
+    title: "Cozy Living Room Ideas to Get You Through Winter"
+    category: home-decor
+    keyword: cozy living room ideas
+    board: Living Room Ideas
     publish_by: 2026-12-31
     items: 25
     status: queued
-    notes: Evergreen. Poufs, Beni Ourain rugs, brass trays, lanterns, zellige, layered textiles. Owner has real souk/riad photos.
+    notes: Throws, layered lighting, textured rugs, candles, plants that survive winter. US/UK homes.
 
   - id: galentines-under-30
     title: "Galentine's Day Gift Ideas Under $30"
@@ -65,15 +65,15 @@ topics:
     items: 20
     status: queued
 
-  - id: ramadan-calendar-kids
-    title: "Ramadan Calendar Ideas for Kids (Plus a Free Printable)"
-    category: printables
-    keyword: ramadan calendar for kids
-    board: Ramadan Decor Ideas
+  - id: vday-gifts-kids
+    title: "Valentine's Day Gifts for Kids They'll Actually Love"
+    category: gift-guides
+    keyword: valentines gifts for kids
+    board: Valentine's Gift Ideas
     publish_by: 2027-01-08
-    items: 15
+    items: 25
     status: queued
-    notes: Mention the free printable as [[ADD PRINTABLE]]; the owner will design it.
+    notes: Toddlers to tweens, classroom valentines, under $20 section.
 
   - id: pen-pal-gifts
     title: "Pen Pal and Snail Mail Gift Ideas: Stationery, Stamps and Wax Seals"
@@ -85,15 +85,15 @@ topics:
     status: queued
     notes: Pinterest Predicts 2026 trend (snail mail gifts +110%).
 
-  - id: beni-ourain-styling
-    title: "Beni Ourain Rug Styling: 20 Rooms Done Right"
-    category: moroccan-decor
-    keyword: beni ourain rug living room
-    board: Moroccan Living Room Ideas
+  - id: boho-bedroom-ideas
+    title: "Boho Bedroom Ideas: 25 Ways to Make It Warm and Layered"
+    category: home-decor
+    keyword: boho bedroom ideas
+    board: Bedroom Ideas
     publish_by: 2027-01-15
-    items: 20
+    items: 25
     status: queued
-    notes: Explain how to spot a real handwoven rug vs machine-made. Owner can add souk photos.
+    notes: Evergreen. Rattan, macrame, linen bedding, jute rugs, plants, warm lighting.
 
   - id: personalized-jewelry-gifts
     title: "Personalized Jewelry Gifts: Name Necklaces, Birthstones and Brooches"
@@ -104,15 +104,15 @@ topics:
     items: 25
     status: queued
 
-  - id: eid-gifts-family
-    title: "Eid Gift Ideas for the Whole Family"
-    category: gift-guides
-    keyword: eid gift ideas
-    board: Eid Gift Ideas
+  - id: st-patricks-decor
+    title: "St. Patrick's Day Decor Ideas That Aren't Tacky"
+    category: seasonal-decor
+    keyword: st patricks day decor
+    board: St. Patrick's Day Ideas
     publish_by: 2027-01-25
-    items: 30
+    items: 20
     status: queued
-    notes: Eid al-Fitr 2027 around Mar 10 (confirm). Sections for kids, parents, hosts, friends.
+    notes: St. Patrick's Day is Wednesday, March 17, 2027. Greens, botanicals, gold accents, table and mantel.
 
   - id: afrohemian-decor
     title: "Afrohemian Decor: How to Mix African and Boho Style"
@@ -122,13 +122,13 @@ topics:
     publish_by: 2027-01-30
     items: 20
     status: queued
-    notes: Pinterest Predicts 2026 trend (afrobohemian home decor +220%). Be respectful about cultural origins; credit makers.
+    notes: Pinterest Predicts 2026 trend (afrobohemian home decor +220%). Credit African design traditions by name; feature makers.
 
-  - id: moroccan-lanterns
-    title: "Moroccan Lanterns: Ways to Style Them Indoors and Out"
-    category: moroccan-decor
-    keyword: moroccan lanterns
-    board: Moroccan Decor
+  - id: spring-front-door-wreaths
+    title: "Spring Wreath Ideas for Your Front Door"
+    category: seasonal-decor
+    keyword: spring wreath ideas
+    board: Spring Decor
     publish_by: 2027-02-05
     items: 20
     status: queued
