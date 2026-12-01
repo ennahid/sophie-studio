@@ -1,13 +1,15 @@
 """Thin wrapper around the Claude API: one structured-output call per pipeline step."""
 from __future__ import annotations
 
+import csv
 import sys
+from datetime import datetime, timezone
 from typing import TypeVar
 
 import anthropic
 from pydantic import BaseModel
 
-from .config import settings
+from .config import DATA, settings
 
 T = TypeVar("T", bound=BaseModel)
 
@@ -50,4 +52,21 @@ def generate(system: str, prompt: str, output: type[T], *, effort: str | None = 
         raise RuntimeError("Claude returned no structured output.")
     u = message.usage
     print(f"    [claude] {message.model} in={u.input_tokens} out={u.output_tokens} cache_read={u.cache_read_input_tokens or 0}", file=sys.stderr)
+    _log_usage(message.model, output.__name__, u)
     return parsed
+
+
+def _log_usage(model: str, step: str, u) -> None:
+    """Append token counts to data/usage.csv so the real cost per post can be checked later (`sophie cost`)."""
+    path = DATA / "usage.csv"
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        new = not path.exists()
+        with path.open("a", newline="") as fh:
+            w = csv.writer(fh)
+            if new:
+                w.writerow(["time", "model", "step", "input", "output", "cache_read", "cache_write"])
+            w.writerow([datetime.now(timezone.utc).isoformat(timespec="seconds"), model, step, u.input_tokens,
+                        u.output_tokens, u.cache_read_input_tokens or 0, u.cache_creation_input_tokens or 0])
+    except OSError as e:
+        print(f"    could not write usage log: {e}", file=sys.stderr)
