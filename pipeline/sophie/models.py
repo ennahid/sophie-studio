@@ -86,6 +86,7 @@ class Draft(BaseModel):
     edit_summary: str = ""
     wp_id: Optional[int] = None
     media: list[dict] = []
+    product_media: dict[str, dict] = {}  # catalog_id -> uploaded product photo
     wp_link: str = ""
     created_at: str
     pushed_at: str = ""

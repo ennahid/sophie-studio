@@ -84,6 +84,9 @@ add_action('wp_head', function () {
 .sophie-disclosure{font-size:.9em;background:#f6f1ea;border-radius:8px;padding:12px 16px;margin:0 0 1.5em}
 .sophie-product{border:1px solid #e8e0d5;border-radius:10px;padding:16px 18px;margin:1.2em 0}
 .sophie-product h3{margin-top:0}
+.sophie-product-photo{margin:0 0 12px}
+.sophie-product-photo img{width:100%;max-height:340px;object-fit:cover;border-radius:8px;display:block}
+.sophie-product-photo figcaption{font-size:.78em;color:#8a7d70;margin-top:4px}
 .sophie-product .sophie-btn{display:inline-block;background:#b5543c;color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-weight:600}
 .sophie-product .sophie-price{color:#6b5e52;font-size:.9em;margin-left:.5em}
 .sophie-top-picks,.sophie-editors-take{background:#f6f1ea;border-left:4px solid #b5543c;border-radius:8px;padding:14px 18px;margin:1.5em 0}

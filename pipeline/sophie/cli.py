@@ -64,8 +64,12 @@ def _push(topic_id: str) -> None:
     if not d.media and settings.pexels_key:
         d.media = photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug)
         store.save_draft(d)
+    from . import product_images
+    picks = [p for sec in d.article.sections for p in sec.products]
+    d.product_media, photo_notes = product_images.ensure_uploaded(wp, picks, render.catalog_by_id())
     auto = settings.auto_publish
     content, notes = render.render(d, review=not auto)
+    notes += photo_notes
     post = wp.upsert_post(
         d.wp_id,
         title=d.article.title,

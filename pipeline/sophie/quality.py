@@ -75,6 +75,12 @@ def lint(a: Article, target_items: int) -> list[str]:
                   if len(re.findall(r"[.!?](\s|$)", para)) > 4]
     if long_paras:
         issues.append(f"{len(long_paras)} paragraphs are longer than 4 sentences; split them for phone reading.")
+    if picks:
+        etsy = sum(1 for p in picks if p.store == "etsy")
+        share = max(etsy, len(picks) - etsy) / len(picks)
+        if share > 0.75:
+            side = "Etsy" if etsy * 2 > len(picks) else "Amazon"
+            issues.append(f"{round(share * 100)}% of picks are {side}; swap some so neither store is over about 70%.")
     if not a.comparison:
         issues.append("The comparison table is empty.")
     return issues

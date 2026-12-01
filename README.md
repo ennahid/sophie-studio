@@ -82,6 +82,9 @@ the strongest writer at roughly twice the cost. Each run prints its token usage 
 - `content/calendar.yaml`: the queue. The pipeline drafts `status: queued` topics from top to bottom.
 - `content/products.yaml`: specific listings you've checked. The writer prefers these over generic store
   searches, and specific listings convert better.
+- Product photos: a card shows a photo only when its `products.yaml` item has `image` + `image_credit` (your own
+  photo, or a seller's photo they said you can use). Store photos are never copied. Amazon cards show no price,
+  because Amazon only allows prices pulled live from its API.
 - `content/voice.md`: the voice and the hard rules the writer follows (no fake first-hand claims, no invented stats).
 
 ### Affiliate IDs
