@@ -62,10 +62,23 @@ def _image(m: dict) -> str:
     )
 
 
+def catalog_by_id() -> dict[str, dict]:
+    return {c["id"]: c for c in store.load_catalog() if c.get("id")}
+
+
+def _product_photo(m: dict, href: str) -> str:
+    return (
+        f'<figure class="sophie-product-photo"><a href="{html.escape(href)}" target="_blank" rel="sponsored nofollow noopener">'
+        f'<img src="{html.escape(m["url"])}" alt="{html.escape(m["alt"])}" loading="lazy"/></a>'
+        f'<figcaption>{html.escape(m["credit"])}</figcaption></figure>'
+    )
+
+
 def render(d: Draft, *, review: bool = True) -> tuple[str, list[str]]:
     """Returns (post_content, review_notes). With review=False nothing needs a human: no [[...]] markers."""
     a: Article = d.article
-    catalog = {c["id"]: c for c in store.load_catalog() if c.get("id")}
+    catalog = catalog_by_id()
+    amazon_names = {p.name.strip().lower() for sec in a.sections for p in sec.products if p.store == "amazon"}
     inline = list(d.media[1:])  # media[0] is the featured image
     disclosure = AFFILIATE_DISCLOSURE + (AI_DISCLOSURE_REVIEWED if review else AI_DISCLOSURE_AUTO)
     blocks: list[str] = [_p(html.escape(disclosure), "sophie-disclosure")]
@@ -78,7 +91,7 @@ def render(d: Draft, *, review: bool = True) -> tuple[str, list[str]]:
         blocks.append("</div>\n<!-- /wp:group -->")
     if a.comparison:
         rows = "".join(
-            f"<tr><td>{html.escape(r.pick)}</td><td>{html.escape(r.best_for)}</td><td>{html.escape(r.price)}</td><td>{html.escape(r.standout)}</td></tr>"
+            f"<tr><td>{html.escape(r.pick)}</td><td>{html.escape(r.best_for)}</td><td>{"See Amazon" if r.pick.strip().lower() in amazon_names else html.escape(r.price)}</td><td>{html.escape(r.standout)}</td></tr>"
             for r in a.comparison
         )
         blocks.append(
@@ -110,11 +123,15 @@ def render(d: Draft, *, review: bool = True) -> tuple[str, list[str]]:
                 missing_ids.add(pick.store)
             if not specific:
                 generic += 1
-            price = f'<span class="sophie-price">{html.escape(pick.price_hint)} (approx.)</span>' if pick.price_hint else ""
+            # Amazon only allows prices that come from its API (with a timestamp), so Amazon cards show none.
+            price = (f'<span class="sophie-price">{html.escape(pick.price_hint)} (approx.)</span>'
+                     if pick.price_hint and pick.store != "amazon" else "")
             store_name = "Etsy" if pick.store == "etsy" else "Amazon"
+            photo = d.product_media.get(pick.catalog_id or "")
             card = (
-                '<div class="sophie-product">'
-                f"<h3>{n}. {html.escape(pick.name)}</h3>"
+                '<div class="sophie-product' + (' has-photo' if photo else '') + '">'
+                + (_product_photo(photo, url) if photo else "")
+                + f"<h3>{n}. {html.escape(pick.name)}</h3>"
                 f"<p>{html.escape(pick.why)}</p>"
                 + (f'<p class="sophie-skip"><strong>The catch:</strong> {html.escape(pick.skip_if)}</p>' if pick.skip_if else "")
                 + 

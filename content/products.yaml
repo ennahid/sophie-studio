@@ -9,5 +9,12 @@
 #     price_hint: "$40-$60"
 #     tags: [moroccan-decor, ramadan, lanterns]
 #     note: Seller in Marrakech, ships worldwide in about 10 days
+#     image: photos/products/brass-lantern.jpg   # optional, a file in /opt/sophie/data/ (or an https URL)
+#     image_credit: "Photo: LanternHouse on Etsy, used with permission"   # required with image
+#
+# Product photos: only add an image you have the right to use. That means your own photo of the item, or a
+# seller's photo they agreed to in writing (an Etsy message is enough). Do not copy Etsy or Amazon listing
+# photos: sellers own them, and Amazon only allows its images through its Creators API after 10 sales a month.
+# Cards without an image stay text-only, which is fine.
 
 products: []

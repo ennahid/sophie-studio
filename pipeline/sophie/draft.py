@@ -47,6 +47,10 @@ curated catalog item (then set catalog_id). Do not invent shop names, listing ti
 - Opinions come from reasoning about the product (materials, price, use, who it suits), never from invented \
 personal experience. Do not claim you or anyone bought, tested, gave or received anything.
 - Dates and prices you are unsure of go into review_notes and are phrased cautiously in the text.
+- Mix stores: Etsy for handmade, personalized and vintage, Amazon for mass-market basics. Keep either store \
+under about 70% of the picks (Etsy's affiliate program rejects sites that mostly promote Etsy items).
+- Never state a price for an Amazon pick in the text; Amazon allows only prices pulled live from its API. \
+Leave price_hint as a rough band; the site hides it for Amazon.
 - Quality bar: every pick earns its place with a specific reason and an honest skip_if (the catch, or who it's \
 wrong for). No filler picks, no two blurbs alike, nothing that could describe any product. Follow the structure \
 given in the brief.
