@@ -1,0 +1,79 @@
+"""Shapes Claude fills in (structured output) and the pipeline passes around."""
+from __future__ import annotations
+
+from typing import Literal, Optional
+
+from pydantic import BaseModel, Field
+
+Store = Literal["etsy", "amazon"]
+
+
+class ProductPick(BaseModel):
+    name: str = Field(description="Short product name as a reader would search it, e.g. 'Hand-stamped brass name necklace'. No brand trademarks unless the brand itself sells it.")
+    why: str = Field(description="1-3 sentences on why it fits this reader. No claims of having owned or tested it.")
+    store: Store = Field(description="Where it is most likely sold: 'etsy' for handmade/personalized/vintage, 'amazon' for mass-market items.")
+    search_query: str = Field(description="Search terms that find good listings of this item on that store.")
+    price_hint: str = Field(description="Typical price band, e.g. '$25-$40'. Empty string if unsure.")
+    catalog_id: str = Field(description="id of an item from the curated catalog if you used one, else empty string.")
+
+
+class Section(BaseModel):
+    heading: str
+    body_md: str = Field(description="Markdown body: short paragraphs, optional bullet lists. No headings inside.")
+    products: list[ProductPick] = Field(description="Products featured in this section, in reading order. Empty for non-product sections.")
+
+
+class FaqItem(BaseModel):
+    q: str
+    a: str
+
+
+class PinVariant(BaseModel):
+    overlay_text: str = Field(description="Text printed on the pin image. 3-9 words, punchy, readable on a phone.")
+    title: str = Field(description="Pinterest pin title, up to 100 characters, keyword first.")
+    description: str = Field(description="Pinterest description, 200-450 characters, natural keywords, no hashtags spam (max 3).")
+
+
+class Article(BaseModel):
+    title: str
+    slug: str = Field(description="URL slug, lowercase-hyphenated, 3-7 words, keyword first.")
+    meta_description: str = Field(description="SEO meta description, 140-155 characters.")
+    focus_keyword: str
+    intro_md: str = Field(description="Intro in markdown, 80-150 words. Speaks to the reader's situation.")
+    sections: list[Section]
+    closing_md: str = Field(description="Short closing paragraph in markdown.")
+    faq: list[FaqItem] = Field(description="2-4 FAQ items answering real search questions.")
+    your_take_prompts: list[str] = Field(description="2-3 specific questions only the site owner can answer from their own life (e.g. 'Which of these have you given or received, and how did it go?'). These become [[YOUR TAKE]] markers.")
+    photo_slots: list[str] = Field(description="2-4 original photos the owner should take or add, each a one-line shot description.")
+    review_notes: list[str] = Field(description="Facts, dates, prices or claims the human must verify before publishing.")
+    pin_variants: list[PinVariant] = Field(description="6 distinct pin ideas for this post.")
+    pinterest_board: str = Field(description="Best-fit Pinterest board name for this post.")
+
+
+class EditResult(BaseModel):
+    article: Article
+    changes_summary: str = Field(description="2-4 sentences on what the edit changed.")
+
+
+class TopicIdea(BaseModel):
+    title: str
+    category: str
+    focus_keyword: str
+    event: str = Field(description="Seasonal event it targets, or 'evergreen'.")
+    publish_by: str = Field(description="ISO date by which it should be live, or empty for evergreen.")
+    why: str
+
+
+class TopicIdeas(BaseModel):
+    ideas: list[TopicIdea]
+
+
+class Draft(BaseModel):
+    """What is saved in data/drafts/<id>.json."""
+    topic_id: str
+    article: Article
+    edit_summary: str = ""
+    wp_id: Optional[int] = None
+    wp_link: str = ""
+    created_at: str
+    pushed_at: str = ""

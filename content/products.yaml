@@ -1,0 +1,13 @@
+# Curated products you have checked yourself. The writer prefers these when they fit a topic.
+# Add items as you find good listings. Specific listing URLs beat search links: they convert better.
+#
+#   - id: unique-id
+#     name: Brass Moroccan lantern, hand-pierced
+#     store: etsy            # etsy | amazon
+#     url: https://www.etsy.com/listing/123456789/...   # for amazon you can use asin instead
+#     asin: B0XXXXXXX
+#     price_hint: "$40-$60"
+#     tags: [moroccan-decor, ramadan, lanterns]
+#     note: Seller in Marrakech, ships worldwide in about 10 days
+
+products: []
