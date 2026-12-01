@@ -1,0 +1,201 @@
+# Content queue. The pipeline drafts topics with status "queued", top to bottom.
+# You own this file: add, reorder, or set status: hold to skip one.
+# Progress (drafted / sent to WordPress) is tracked in data/state.json, not here.
+#
+# Fields: id (unique, short), title, category (WordPress category slug),
+# keyword (main search term), board (Pinterest board), publish_by (date it should be live),
+# items (target number of picks for list posts), notes (anything the writer should know).
+
+topics:
+  - id: vday-gifts-her
+    title: "Valentine's Day Gifts for Her: 30 Thoughtful Handmade Picks"
+    category: gift-guides
+    keyword: valentines day gifts for her
+    board: Valentine's Gift Ideas
+    publish_by: 2026-12-20
+    items: 30
+    status: queued
+    notes: Lean on Etsy handmade and personalized items. Mix price points; include a few under $25.
+
+  - id: vday-gifts-him
+    title: "Valentine's Day Gifts for Him He'll Actually Use"
+    category: gift-guides
+    keyword: valentines gifts for him
+    board: Valentine's Gift Ideas
+    publish_by: 2026-12-20
+    items: 25
+    status: queued
+    notes: Practical, useful gifts. Mix Amazon (gadgets, grooming) and Etsy (personalized leather, engraved items).
+
+  - id: ramadan-decor
+    title: "Ramadan Decor Ideas for a Warm, Glowing Home"
+    category: seasonal-decor
+    keyword: ramadan decor ideas
+    board: Ramadan Decor Ideas
+    publish_by: 2026-12-28
+    items: 20
+    status: queued
+    notes: Ramadan 2027 starts around Feb 8 (confirm). Lanterns, crescent garlands, iftar table, entryway. Owner lives in Morocco and can add real photos.
+
+  - id: moroccan-living-room
+    title: "Moroccan Living Room Ideas That Feel Warm and Collected"
+    category: moroccan-decor
+    keyword: moroccan living room ideas
+    board: Moroccan Living Room Ideas
+    publish_by: 2026-12-31
+    items: 25
+    status: queued
+    notes: Evergreen. Poufs, Beni Ourain rugs, brass trays, lanterns, zellige, layered textiles. Owner has real souk/riad photos.
+
+  - id: galentines-under-30
+    title: "Galentine's Day Gift Ideas Under $30"
+    category: gift-guides
+    keyword: galentines day gift ideas
+    board: Valentine's Gift Ideas
+    publish_by: 2027-01-05
+    items: 25
+    status: queued
+
+  - id: vday-table-decor
+    title: "Valentine's Table Decor Ideas for a Cozy Dinner at Home"
+    category: seasonal-decor
+    keyword: valentines table decor
+    board: Valentine's Decor
+    publish_by: 2027-01-05
+    items: 20
+    status: queued
+
+  - id: ramadan-calendar-kids
+    title: "Ramadan Calendar Ideas for Kids (Plus a Free Printable)"
+    category: printables
+    keyword: ramadan calendar for kids
+    board: Ramadan Decor Ideas
+    publish_by: 2027-01-08
+    items: 15
+    status: queued
+    notes: Mention the free printable as [[ADD PRINTABLE]]; the owner will design it.
+
+  - id: pen-pal-gifts
+    title: "Pen Pal and Snail Mail Gift Ideas: Stationery, Stamps and Wax Seals"
+    category: gift-guides
+    keyword: snail mail gift ideas
+    board: Gift Ideas for Her
+    publish_by: 2027-01-10
+    items: 25
+    status: queued
+    notes: Pinterest Predicts 2026 trend (snail mail gifts +110%).
+
+  - id: beni-ourain-styling
+    title: "Beni Ourain Rug Styling: 20 Rooms Done Right"
+    category: moroccan-decor
+    keyword: beni ourain rug living room
+    board: Moroccan Living Room Ideas
+    publish_by: 2027-01-15
+    items: 20
+    status: queued
+    notes: Explain how to spot a real handwoven rug vs machine-made. Owner can add souk photos.
+
+  - id: personalized-jewelry-gifts
+    title: "Personalized Jewelry Gifts: Name Necklaces, Birthstones and Brooches"
+    category: gift-guides
+    keyword: personalized jewelry gifts
+    board: Gift Ideas for Her
+    publish_by: 2027-01-20
+    items: 25
+    status: queued
+
+  - id: eid-gifts-family
+    title: "Eid Gift Ideas for the Whole Family"
+    category: gift-guides
+    keyword: eid gift ideas
+    board: Eid Gift Ideas
+    publish_by: 2027-01-25
+    items: 30
+    status: queued
+    notes: Eid al-Fitr 2027 around Mar 10 (confirm). Sections for kids, parents, hosts, friends.
+
+  - id: afrohemian-decor
+    title: "Afrohemian Decor: How to Mix African and Boho Style"
+    category: home-decor
+    keyword: afrohemian decor
+    board: Boho Home Decor
+    publish_by: 2027-01-30
+    items: 20
+    status: queued
+    notes: Pinterest Predicts 2026 trend (afrobohemian home decor +220%). Be respectful about cultural origins; credit makers.
+
+  - id: moroccan-lanterns
+    title: "Moroccan Lanterns: Ways to Style Them Indoors and Out"
+    category: moroccan-decor
+    keyword: moroccan lanterns
+    board: Moroccan Decor
+    publish_by: 2027-02-05
+    items: 20
+    status: queued
+
+  - id: easter-baskets-adults
+    title: "Easter Basket Ideas for Adults"
+    category: gift-guides
+    keyword: easter basket ideas for adults
+    board: Easter Ideas
+    publish_by: 2027-02-10
+    items: 30
+    status: queued
+
+  - id: spring-mantel
+    title: "Spring Mantel Decor Ideas"
+    category: seasonal-decor
+    keyword: spring mantel decor
+    board: Spring Decor
+    publish_by: 2027-02-15
+    items: 20
+    status: queued
+
+  - id: perfume-layering-gifts
+    title: "Perfume Layering Gift Sets and Gifts for Scent Lovers"
+    category: gift-guides
+    keyword: perfume layering gift set
+    board: Gift Ideas for Her
+    publish_by: 2027-02-20
+    items: 20
+    status: queued
+    notes: Pinterest Predicts 2026 (niche perfume collection +500%). Explain layering basics.
+
+  - id: mothers-day-personalized
+    title: "Mother's Day Gifts: 35 Personalized Ideas"
+    category: gift-guides
+    keyword: personalized mothers day gifts
+    board: Mother's Day Gift Ideas
+    publish_by: 2027-03-01
+    items: 35
+    status: queued
+    notes: US Mother's Day is May 9, 2027.
+
+  - id: housewarming-gifts
+    title: "Housewarming Gifts for New Homeowners"
+    category: gift-guides
+    keyword: housewarming gifts for new homeowners
+    board: Gift Ideas
+    publish_by: 2027-03-05
+    items: 30
+    status: queued
+
+  - id: neo-deco-bar-cart
+    title: "Neo Deco Bar Cart Styling Ideas"
+    category: home-decor
+    keyword: bar cart styling ideas
+    board: Home Decor Ideas
+    publish_by: 2027-03-10
+    items: 20
+    status: queued
+    notes: Pinterest Predicts 2026 (antique bar cart +100%).
+
+  - id: christmas-gifts-her-2027
+    title: "Christmas Gifts for Her 2027"
+    category: gift-guides
+    keyword: christmas gifts for her
+    board: Christmas Gift Ideas
+    publish_by: 2027-03-15
+    items: 35
+    status: queued
+    notes: Seed post to age into Christmas 2027; refresh products in August.

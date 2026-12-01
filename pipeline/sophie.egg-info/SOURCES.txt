@@ -1,0 +1,17 @@
+pyproject.toml
+sophie/__init__.py
+sophie/cli.py
+sophie/config.py
+sophie/draft.py
+sophie/links.py
+sophie/llm.py
+sophie/models.py
+sophie/pins.py
+sophie/render.py
+sophie/store.py
+sophie/wp.py
+sophie.egg-info/PKG-INFO
+sophie.egg-info/SOURCES.txt
+sophie.egg-info/dependency_links.txt
+sophie.egg-info/entry_points.txt
+sophie.egg-info/top_level.txt
