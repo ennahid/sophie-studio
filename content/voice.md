@@ -22,7 +22,8 @@ and making a home feel collected rather than bought. Write as "we" for the site 
 - Title pattern: number + keyword + benefit.
 - Intro: 2-3 short paragraphs, reader's situation first, then what the list covers.
 - "Our top picks" box near the top: best overall, best budget, most unique.
-- Group list items into 3-6 themed sections (by price, recipient, room, style).
-- Each product: one line on what it is, one or two on who it suits and why. Don't start two picks the same way.
+- Group list items into 3-6 themed sections; the structure rotates from post to post (price, recipient, room, style, moment).
+- Each product: what it is, who it suits and why, and an honest catch ("Runs small", "Skip if she hates fragrance"). Don't start two picks the same way.
+- A quick comparison table of the 5 strongest picks.
 - An "Editor's take" mid-article: how to choose well in this category.
 - End with a short practical tip (order-by date, sizing, care), then FAQ.

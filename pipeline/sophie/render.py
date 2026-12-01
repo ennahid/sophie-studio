@@ -76,6 +76,16 @@ def render(d: Draft, *, review: bool = True) -> tuple[str, list[str]]:
         blocks.append(_h("Our top picks", 3))
         blocks += markdown_blocks(a.top_picks_md)
         blocks.append("</div>\n<!-- /wp:group -->")
+    if a.comparison:
+        rows = "".join(
+            f"<tr><td>{html.escape(r.pick)}</td><td>{html.escape(r.best_for)}</td><td>{html.escape(r.price)}</td><td>{html.escape(r.standout)}</td></tr>"
+            for r in a.comparison
+        )
+        blocks.append(
+            '<!-- wp:table {"className":"sophie-compare"} -->\n<figure class="wp-block-table sophie-compare"><table>'
+            "<thead><tr><th>Pick</th><th>Best for</th><th>Price (approx.)</th><th>Why it stands out</th></tr></thead>"
+            f"<tbody>{rows}</tbody></table><figcaption class=\"wp-element-caption\">Quick comparison</figcaption></figure>\n<!-- /wp:table -->"
+        )
     if inline:
         blocks.append(_image(inline.pop(0)))
 
@@ -106,6 +116,8 @@ def render(d: Draft, *, review: bool = True) -> tuple[str, list[str]]:
                 '<div class="sophie-product">'
                 f"<h3>{n}. {html.escape(pick.name)}</h3>"
                 f"<p>{html.escape(pick.why)}</p>"
+                + (f'<p class="sophie-skip"><strong>The catch:</strong> {html.escape(pick.skip_if)}</p>' if pick.skip_if else "")
+                + 
                 f'<p><a class="sophie-btn" href="{html.escape(url)}" target="_blank" rel="sponsored nofollow noopener">'
                 f"Shop on {store_name}</a>{price}</p>"
                 "</div>"

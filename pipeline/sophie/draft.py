@@ -7,7 +7,7 @@ from typing import Any
 
 import yaml
 
-from . import llm, store
+from . import llm, quality, store
 from .config import settings
 from .models import Article, Draft, EditResult, TopicIdeas
 
@@ -47,6 +47,9 @@ curated catalog item (then set catalog_id). Do not invent shop names, listing ti
 - Opinions come from reasoning about the product (materials, price, use, who it suits), never from invented \
 personal experience. Do not claim you or anyone bought, tested, gave or received anything.
 - Dates and prices you are unsure of go into review_notes and are phrased cautiously in the text.
+- Quality bar: every pick earns its place with a specific reason and an honest skip_if (the catch, or who it's \
+wrong for). No filler picks, no two blurbs alike, nothing that could describe any product. Follow the structure \
+given in the brief.
 """
 
 EDITOR_SYSTEM = """You are the line editor for {site}. You receive a draft article as JSON and return an improved \
@@ -69,7 +72,8 @@ uncertain stays cautious in the text and goes into review_notes. Remove any inve
 one heading, and every pin title and description. The title must make a specific, clickable promise (number + \
 keyword + benefit) that the post delivers in its first screen. Keep paragraphs to 1-3 sentences for phone reading. \
 meta_description 140-155 characters (Pinterest shows it in rich pins). Slug 3-7 words.
-5. top_picks_md and editors_take_md must state real opinions with reasons.
+5. top_picks_md and editors_take_md must state real opinions with reasons. Every pick has an honest skip_if. The \
+comparison table covers the 5 strongest picks across different budgets and recipients.
 6. Pins: 6 distinct pin_variants with different angles (budget, recipient, style, number, urgency, how-to), each with its \
 own specific image_prompt (different scene, composition and props per pin). overlay_text is what earns the click: \
 specific and curiosity-driven ("Gifts She'll Actually Use", "Under $25 and Still Thoughtful"), never generic \
@@ -104,6 +108,7 @@ def _brief(topic: dict[str, Any]) -> str:
         f"Pinterest board: {topic.get('board') or settings.default_board}",
         f"Should be live by: {topic.get('publish_by', 'evergreen')}",
         f"Notes from the owner: {topic.get('notes', 'none')}",
+        quality.variation(topic["id"]),
     ]
     if catalog:
         lines.append("Curated catalog items you may use (set catalog_id when you do):\n" + yaml.safe_dump(catalog, sort_keys=False))
@@ -115,12 +120,18 @@ def draft_topic(topic: dict[str, Any]) -> Draft:
     voice = store.voice()
     print(f"  drafting: {topic['title']}")
     article = llm.generate(WRITER_SYSTEM.format(site=site, voice=voice), _brief(topic), Article)
-    print("  editing")
+    issues = quality.lint(article, int(topic.get("items", 20)))
+    print(f"  editing ({len(issues)} quality issues to fix)")
+    fix = ("\n\nAutomated quality check found these problems in the draft. Fix every one:\n- " + "\n- ".join(issues)) if issues else ""
     edit = llm.generate(
         EDITOR_SYSTEM.format(site=site, voice=voice),
-        "Brief:\n" + _brief(topic) + "\n\nDraft JSON:\n" + article.model_dump_json(indent=1),
+        "Brief:\n" + _brief(topic) + fix + "\n\nDraft JSON:\n" + article.model_dump_json(indent=1),
         EditResult,
     )
+    left = quality.lint(edit.article, int(topic.get("items", 20)))
+    if left:
+        edit.article.review_notes.extend(f"Quality check: {x}" for x in left)
+        print(f"  {len(left)} quality issues remain (noted for review)")
     d = Draft(topic_id=topic["id"], article=edit.article, edit_summary=edit.changes_summary, created_at=store.now_iso())
     store.save_draft(d)
     store.mark(topic["id"], drafted_at=d.created_at, slug=d.article.slug)
