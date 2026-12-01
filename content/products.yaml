@@ -2,19 +2,18 @@
 # Add items as you find good listings. Specific listing URLs beat search links: they convert better.
 #
 #   - id: unique-id
-#     name: Brass Moroccan lantern, hand-pierced
-#     store: etsy            # etsy | amazon
-#     url: https://www.etsy.com/listing/123456789/...   # for amazon you can use asin instead
+#     name: Ribbed glass bud vase set
+#     store: amazon
 #     asin: B0XXXXXXX
 #     price_hint: "$40-$60"
-#     tags: [moroccan-decor, ramadan, lanterns]
-#     note: Seller in Marrakech, ships worldwide in about 10 days
-#     image: photos/products/brass-lantern.jpg   # optional, a file in /opt/sophie/data/ (or an https URL)
-#     image_credit: "Photo: LanternHouse on Etsy, used with permission"   # required with image
+#     tags: [home-decor, vases]
+#     note: Prime shipping, set of 3
+#     image: photos/products/bud-vases.jpg   # optional, a file in /opt/sophie/data/ (or an https URL)
+#     image_credit: "Photo: our own"   # required with image
 #
 # Product photos: only add an image you have the right to use. That means your own photo of the item, or a
-# seller's photo they agreed to in writing (an Etsy message is enough). Do not copy Etsy or Amazon listing
-# photos: sellers own them, and Amazon only allows its images through its Creators API after 10 sales a month.
+# seller's photo they agreed to in writing. Do not copy Amazon listing
+# photos: Amazon only allows its images through its Creators API after 10 sales a month.
 # Cards without an image stay text-only, which is fine.
 
 products: []

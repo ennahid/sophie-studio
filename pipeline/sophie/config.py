@@ -30,6 +30,21 @@ class Settings:
     # true: posts go live straight away. false: they wait in WordPress as Pending Review.
     auto_publish: bool = field(default_factory=lambda: _env("AUTO_PUBLISH", "false").lower() in ("1", "true", "yes", "on"))
     pexels_key: str = field(default_factory=lambda: _env("PEXELS_API_KEY"))
+    # AI images (Kie.ai). IMAGE_SOURCE: ai | pexels | none. Default: ai when KIE_API_KEY is set, else pexels if keyed.
+    kie_key: str = field(default_factory=lambda: _env("KIE_API_KEY"))
+    image_model: str = field(default_factory=lambda: _env("KIE_IMAGE_MODEL", "z-image"))
+    image_source_env: str = field(default_factory=lambda: _env("IMAGE_SOURCE").lower())
+    kie_usd_per_credit: float = field(default_factory=lambda: float(_env("KIE_USD_PER_CREDIT", "0.005") or 0.005))
+    image_style: str = field(default_factory=lambda: _env(
+        "IMAGE_STYLE",
+        "Photorealistic editorial interior photograph, natural daylight, realistic proportions and textures, "
+        "styled like a home magazine, no text, no letters, no logos, no brand names, no visible faces"))
+
+    @property
+    def image_source(self) -> str:
+        if self.image_source_env in ("ai", "pexels", "none"):
+            return self.image_source_env
+        return "ai" if self.kie_key else ("pexels" if self.pexels_key else "none")
 
     def require_wp(self) -> None:
         missing = [n for n, v in [("WP_URL", self.wp_url), ("WP_PIPELINE_APP_PASSWORD", self.wp_app_password)] if not v]

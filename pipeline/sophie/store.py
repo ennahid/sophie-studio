@@ -112,8 +112,11 @@ def load_draft(topic_id: str) -> Draft:
     art.setdefault("editors_take_md", "")
     art.setdefault("photo_queries", [])
     art.setdefault("comparison", [])
+    art.setdefault("image_prompts", [])
     for sec in art.get("sections", []):
         sec.setdefault("photo_query", "")
+        sec.setdefault("image_prompt", "")
         for pick in sec.get("products", []):
             pick.setdefault("skip_if", "")
+            pick["store"] = "amazon"  # the site is Amazon-only since the ads-first switch
     return Draft.model_validate(raw)

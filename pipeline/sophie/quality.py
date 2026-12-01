@@ -75,15 +75,15 @@ def lint(a: Article, target_items: int, fmt: str = "picks") -> list[str]:
     if fmt == "ideas":
         if len(a.sections) < int(target_items * 0.8):
             issues.append(f"Only {len(a.sections)} ideas; the brief asks for about {target_items}.")
-        no_photo = sum(1 for s in a.sections if not s.photo_query.strip())
-        if no_photo:
-            issues.append(f"{no_photo} ideas have no photo_query; every idea needs one.")
+        no_img = sum(1 for s in a.sections if len(s.image_prompt.split()) < 12)
+        if no_img:
+            issues.append(f"{no_img} ideas have no proper image_prompt (12+ words showing that exact idea).")
         thin = [s.heading for s in a.sections if len(s.body_md.split()) < 60]
         if thin:
             issues.append(f"{len(thin)} ideas are under 60 words, e.g. '{thin[0]}'; give each 70-110 words.")
-        bare = sum(1 for s in a.sections if not s.products)
-        if bare > len(a.sections) // 4:
-            issues.append(f"{bare} ideas have no get-the-look products; give most ideas 1-3.")
+        heavy = sum(1 for s in a.sections if len(s.products) > 2)
+        if heavy:
+            issues.append(f"{heavy} ideas have more than 2 product links; keep it to 0-2 per idea.")
     else:
         if len(picks) < int(target_items * 0.8):
             issues.append(f"Only {len(picks)} picks; the brief asks for about {target_items}.")
@@ -97,12 +97,8 @@ def lint(a: Article, target_items: int, fmt: str = "picks") -> list[str]:
                   if len(re.findall(r"[.!?](\s|$)", para)) > 4]
     if long_paras:
         issues.append(f"{len(long_paras)} paragraphs are longer than 4 sentences; split them for phone reading.")
-    if picks:
-        etsy = sum(1 for p in picks if p.store == "etsy")
-        share = max(etsy, len(picks) - etsy) / len(picks)
-        if share > 0.75:
-            side = "Etsy" if etsy * 2 > len(picks) else "Amazon"
-            issues.append(f"{round(share * 100)}% of picks are {side}; swap some so neither store is over about 70%.")
+    if len([p for p in a.image_prompts if p.strip()]) < 1:
+        issues.append("image_prompts is empty; the post needs at least the featured image prompt.")
     if fmt == "picks" and not a.comparison:
         issues.append("The comparison table is empty.")
     return issues

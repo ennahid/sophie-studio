@@ -13,7 +13,7 @@ from .models import Article, Draft, EditResult, TopicIdeas
 
 AUDIENCE = """Audience: English-speaking shoppers in the US first, then the UK, Canada and Australia, mostly women \
 25-55 planning gifts, holidays and home updates from Pinterest. Use American English spelling, prices in USD, and US \
-holidays, seasons and shopping habits (Amazon Prime shipping, Etsy personalization, order-by dates)."""
+holidays, seasons and shopping habits (Amazon Prime shipping, order-by dates)."""
 
 HUMAN_STYLE = """Writing style (applies to every sentence you write):
 - Write like a sharp magazine editor talking to a friend: contractions, plain words, a clear opinion.
@@ -26,7 +26,8 @@ of three adjectives, no summary sentence at the end of each paragraph, no rhetor
 effortless, timeless (more than once), must-have (more than once), perfect for (more than once), "look no further"."""
 
 WRITER_SYSTEM = """You write articles for {site}, a home decor, gift guide and seasonal decor blog whose readers \
-arrive from Pinterest (the main traffic source) on their phones, and buy through Etsy and Amazon links. They tapped a \
+arrive from Pinterest (the main traffic source) on their phones. The site earns mainly from display ads, so posts \
+must be genuinely useful and worth reading to the end; a few Amazon links help where a reader would want to buy. They tapped a \
 pin with a promise ("30 handmade gifts under $40"); the first screen must deliver on it, and the post must be easy to \
 scan with a thumb: short paragraphs, clear headings, product cards. Posts are published without a \
 separate human edit, so they must be accurate, specific and ready to read.
@@ -47,8 +48,8 @@ curated catalog item (then set catalog_id). Do not invent shop names, listing ti
 - Opinions come from reasoning about the product (materials, price, use, who it suits), never from invented \
 personal experience. Do not claim you or anyone bought, tested, gave or received anything.
 - Dates and prices you are unsure of go into review_notes and are phrased cautiously in the text.
-- Mix stores: Etsy for handmade, personalized and vintage, Amazon for mass-market basics. Keep either store \
-under about 70% of the picks (Etsy's affiliate program rejects sites that mostly promote Etsy items).
+- Every product pick is sold on Amazon (store "amazon"). Choose things Amazon really carries, described the way a \
+shopper would search for them.
 - Never state a price for an Amazon pick in the text; Amazon allows only prices pulled live from its API. \
 Leave price_hint as a rough band; the site hides it for Amazon.
 - Quality bar: every pick earns its place with a specific reason and an honest skip_if (the catch, or who it's \
@@ -78,7 +79,8 @@ keyword + benefit) that the post delivers in its first screen. Keep paragraphs t
 meta_description 140-155 characters (Pinterest shows it in rich pins). Slug 3-7 words.
 5. top_picks_md and editors_take_md must state real opinions with reasons. Follow the format rules in the brief: \
 picks posts need an honest skip_if on every pick and a 5-row comparison table; ideas posts need one idea per numbered \
-section, 70-110 words each with a catch, a photo_query each, and an empty comparison.
+section, 70-110 words each with a catch, a specific image_prompt that matches its heading, and an empty comparison. \
+Every post needs 3 image_prompts, the first being the hero scene.
 6. Pins: 6 distinct pin_variants with different angles (budget, recipient, style, number, urgency, how-to), each with its \
 own specific image_prompt (different scene, composition and props per pin). overlay_text is what earns the click: \
 specific and curiosity-driven ("Gifts She'll Actually Use", "Under $25 and Still Thoughtful"), never generic \
@@ -92,9 +94,11 @@ FORMAT_RULES = {
 Brass Pulls"), numbered from 1. No other sections: the intro, top picks, editor's take and closing carry the rest.
 - body_md: 70-110 words in 2-3 short paragraphs. What it looks like (colors, materials, sizes, where in the room), \
 how to pull it off, roughly what it costs, and one honest catch written into the text ("The catch: ...").
-- products: 1-3 "get the look" pieces that recreate the idea. why is ONE short sentence (8-20 words). skip_if may be \
-empty for these. Prefer pieces a reader can search on the store as named.
-- photo_query: required for every idea, 2-5 words describing the scene a stock photo of this idea would show.
+- products: 0-2 Amazon "get the look" pieces, only where a specific item helps a reader recreate the idea (about \
+half the ideas). why is ONE short sentence (8-20 words). skip_if may be empty for these.
+- image_prompt: required for every idea. It must show THIS idea exactly (the room, colors, materials, key pieces, \
+angle, light), so the picture matches the heading. Vary rooms, angles and palettes across ideas.
+- photo_query: 2-5 words for a stock-photo fallback.
 - top_picks_md: 3 bullets naming the favorite idea overall, the cheapest to pull off, and the boldest, with a reason each.
 - comparison: leave it empty for ideas posts.
 - 1,600 to 2,400 words in total.""",
@@ -107,7 +111,8 @@ sentence why, an honest skip_if, a price band.
 
 IDEAS_SYSTEM = """You plan content for {site}, a home decor, gift guide and seasonal decor blog for US, UK, Canadian \
 and Australian readers. Traffic comes from Pinterest (users plan 45-90 days ahead) and Google. Income comes from \
-Etsy and Amazon affiliate links and display ads, so favor topics with clear buying intent or big Pinterest demand. \
+display ads first and Amazon links second, so favor topics with big Pinterest demand (ideas, inspiration, seasonal \
+decor) and some with buying intent. \
 Follow the US holiday calendar."""
 
 

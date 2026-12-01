@@ -16,7 +16,7 @@ topics:
     publish_by: 2026-12-20
     items: 30
     status: queued
-    notes: Lean on Etsy handmade and personalized items. Mix price points; include a few under $25.
+    notes: Mix price points; include a few under $25.
 
   - id: vday-gifts-him
     title: "Valentine's Day Gifts for Him He'll Actually Use"
@@ -26,7 +26,7 @@ topics:
     publish_by: 2026-12-20
     items: 25
     status: queued
-    notes: Practical, useful gifts. Mix Amazon (gadgets, grooming) and Etsy (personalized leather, engraved items).
+    notes: Practical, useful gifts (gadgets, grooming, leather goods).
 
   - id: vday-home-decor
     title: "Valentine's Day Decor Ideas for a Cozy, Romantic Home"
@@ -36,7 +36,7 @@ topics:
     publish_by: 2026-12-28
     items: 25
     status: queued
-    notes: Mantel, entryway, bedroom and table. Mix Etsy handmade with easy Amazon basics (string lights, vases).
+    notes: Mantel, entryway, bedroom and table. Easy, affordable pieces (string lights, vases, garlands).
 
   - id: cozy-winter-living-room
     title: "Cozy Living Room Ideas to Get You Through Winter"

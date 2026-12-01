@@ -8,7 +8,7 @@
   sophie ideas --count 20       propose new topics into data/ideas-<date>.yaml for you to approve
   sophie pins                   pin images + Pinterest bulk CSV for posts you published
   sophie check-links            report broken affiliate links in published posts
-  sophie cost                   Claude spend so far and per post (from data/usage.csv)
+  sophie cost                   Claude + AI image spend so far and per post
 """
 from __future__ import annotations
 
@@ -62,12 +62,17 @@ def _push(topic_id: str) -> None:
     t = store.topic(topic_id)
     wp = WP()
     fmt = post_format(t)
-    if not d.media and settings.pexels_key:
+    src = settings.image_source
+    if src == "ai" and not d.media and not d.section_media:
+        from . import ai_images
+        d.media, d.section_media = ai_images.for_post(wp, d, fmt)
+        store.save_draft(d)
+    if src == "pexels" and not d.media and settings.pexels_key:
         # Ideas posts get one featured image here; each idea gets its own vertical photo below.
         d.media = (photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug, want=1)
                    if fmt == "ideas" else photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug))
         store.save_draft(d)
-    if fmt == "ideas" and not d.section_media and settings.pexels_key:
+    if src == "pexels" and fmt == "ideas" and not d.section_media and settings.pexels_key:
         d.section_media = photos.fetch_for_sections(wp, d.article.sections, d.article.slug)
         store.save_draft(d)
     from . import product_images
@@ -234,10 +239,9 @@ PRICES = {
 
 def cmd_cost(_a) -> None:
     path = DATA / "usage.csv"
-    if not path.exists():
-        print("No usage logged yet.")
-        return
-    rows = list(csv.DictReader(path.open()))
+    rows = list(csv.DictReader(path.open())) if path.exists() else []
+    if not rows:
+        print("  No Claude usage logged yet.")
     total, drafts, unknown = 0.0, 0, set()
     for r in rows:
         key = next((k for k in PRICES if r["model"].startswith(k)), None)
@@ -247,11 +251,20 @@ def cmd_cost(_a) -> None:
         pi, po, pr, pw = PRICES[key]
         total += (int(r["input"]) * pi + int(r["output"]) * po + int(r["cache_read"]) * pr + int(r["cache_write"]) * pw) / 1e6
         drafts += r["step"] == "EditResult"
-    print(f"  {len(rows)} Claude calls, {drafts} finished drafts, about ${total:.2f} in total")
+    print(f"  Claude: {len(rows)} calls, {drafts} finished drafts, about ${total:.2f} in total")
     if drafts:
-        print(f"  about ${total / drafts:.2f} per post")
+        print(f"  Claude: about ${total / drafts:.2f} per post")
     if unknown:
         print(f"  (no price table for: {', '.join(sorted(unknown))})")
+    img_path = DATA / "image_usage.csv"
+    if img_path.exists():
+        imgs = list(csv.DictReader(img_path.open()))
+        credits = sum(float(r["credits"] or 0) for r in imgs)
+        usd = credits * settings.kie_usd_per_credit
+        print(f"  AI images: {len(imgs)} images, {credits:g} credits, about ${usd:.2f} "
+              f"(at ${settings.kie_usd_per_credit}/credit; set KIE_USD_PER_CREDIT if your plan differs)")
+        if drafts:
+            print(f"  Total: about ${(total + usd) / drafts:.2f} per post")
 
 
 def main(argv: list[str] | None = None) -> None:
