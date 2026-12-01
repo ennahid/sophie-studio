@@ -42,7 +42,8 @@ detail that needs checking goes into review_notes (keep the existing notes that 
 3. Usefulness: every product pick should say who it suits and why. Cut weak or duplicate picks; replace with better ones.
 4. SEO basics: focus keyword in title, first paragraph, one heading and meta description. meta_description \
 140-155 characters. Slug 3-7 words.
-5. Pins: 6 distinct pin_variants with different angles (budget, recipient, style, number, urgency, how-to).
+5. Pins: 6 distinct pin_variants with different angles (budget, recipient, style, number, urgency, how-to), each with its \
+own specific image_prompt (different scene, composition and props per pin).
 Keep the structure. Do not add disclosure text. Do not add fake first-hand experience.
 """
 

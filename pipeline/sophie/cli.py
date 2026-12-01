@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import re
 import sys
 from datetime import date, timedelta
@@ -68,6 +69,11 @@ def _push(topic_id: str) -> None:
         categories=wp.category_ids([t.get("category", "")]),
         meta_description=d.article.meta_description,
         focus_keyword=d.article.focus_keyword,
+        pins_json=json.dumps({
+            "board": t.get("board") or d.article.pinterest_board or settings.default_board,
+            "keyword": d.article.focus_keyword,
+            "pins": [v.model_dump() for v in d.article.pin_variants],
+        }),
     )
     d.wp_id, d.wp_link, d.pushed_at = post["id"], post.get("link", ""), store.now_iso()
     store.save_draft(d)

@@ -32,6 +32,7 @@ class PinVariant(BaseModel):
     overlay_text: str = Field(description="Text printed on the pin image. 3-9 words, punchy, readable on a phone.")
     title: str = Field(description="Pinterest pin title, up to 100 characters, keyword first.")
     description: str = Field(description="Pinterest description, 200-450 characters, natural keywords, no hashtags spam (max 3).")
+    image_prompt: str = Field(description="Prompt for an image generator (e.g. ChatGPT) for this pin's background picture: vertical 2:3, a realistic styled interior or flat-lay scene matching this angle, natural light, warm palette, empty calm area in the top or bottom third for the title text. No text, letters, logos, brand names or recognizable people in the image.")
 
 
 class Article(BaseModel):
