@@ -13,8 +13,8 @@ AFFILIATE_DISCLOSURE = (
     "This post contains affiliate links. If you buy through them, we may earn a small commission at no extra cost "
     "to you. As an Amazon Associate we earn from qualifying purchases. "
 )
-AI_DISCLOSURE_REVIEWED = "We use AI tools to help research and draft our posts; every post is edited and checked by a person before it goes live."
-AI_DISCLOSURE_AUTO = "We use AI tools to help research and write our posts."
+AI_DISCLOSURE_REVIEWED = "We use AI tools to help research and draft our posts and to create our images; every post is checked by a person before it goes live."
+AI_DISCLOSURE_AUTO = "We use AI tools to help research and write our posts and to create our images."
 
 
 def _p(text_html: str, cls: str = "") -> str:
@@ -96,7 +96,7 @@ def _get_the_look(picks: list, catalog: dict, start: int) -> tuple[str, int, set
             missing.add(pick.store)
         if not specific:
             generic += 1
-        store_name = "Etsy" if pick.store == "etsy" else "Amazon"
+        store_name = "Amazon"
         items.append(
             f'<li><a href="{html.escape(url)}" target="_blank" rel="sponsored nofollow noopener">{html.escape(pick.name)}</a>'
             f' <span class="sophie-store">({store_name})</span>'
@@ -111,7 +111,6 @@ def render(d: Draft, *, review: bool = True, fmt: str = "picks") -> tuple[str, l
     """Returns (post_content, review_notes). With review=False nothing needs a human: no [[...]] markers."""
     a: Article = d.article
     catalog = catalog_by_id()
-    amazon_names = {p.name.strip().lower() for sec in a.sections for p in sec.products if p.store == "amazon"}
     inline = [] if fmt == "ideas" else list(d.media[1:])  # media[0] is the featured image
     disclosure = AFFILIATE_DISCLOSURE + (AI_DISCLOSURE_REVIEWED if review else AI_DISCLOSURE_AUTO)
     blocks: list[str] = [_p(html.escape(disclosure), "sophie-disclosure")]
@@ -124,12 +123,12 @@ def render(d: Draft, *, review: bool = True, fmt: str = "picks") -> tuple[str, l
         blocks.append("</div>\n<!-- /wp:group -->")
     if a.comparison:
         rows = "".join(
-            f"<tr><td>{html.escape(r.pick)}</td><td>{html.escape(r.best_for)}</td><td>{"See Amazon" if r.pick.strip().lower() in amazon_names else html.escape(r.price)}</td><td>{html.escape(r.standout)}</td></tr>"
+            f"<tr><td>{html.escape(r.pick)}</td><td>{html.escape(r.best_for)}</td><td>{html.escape(r.standout)}</td></tr>"
             for r in a.comparison
         )
         blocks.append(
             '<!-- wp:table {"className":"sophie-compare"} -->\n<figure class="wp-block-table sophie-compare"><table>'
-            "<thead><tr><th>Pick</th><th>Best for</th><th>Price (approx.)</th><th>Why it stands out</th></tr></thead>"
+            "<thead><tr><th>Pick</th><th>Best for</th><th>Why it stands out</th></tr></thead>"
             f"<tbody>{rows}</tbody></table><figcaption class=\"wp-element-caption\">Quick comparison</figcaption></figure>\n<!-- /wp:table -->"
         )
     if inline:
@@ -171,7 +170,7 @@ def render(d: Draft, *, review: bool = True, fmt: str = "picks") -> tuple[str, l
             # Amazon only allows prices that come from its API (with a timestamp), so Amazon cards show none.
             price = (f'<span class="sophie-price">{html.escape(pick.price_hint)} (approx.)</span>'
                      if pick.price_hint and pick.store != "amazon" else "")
-            store_name = "Etsy" if pick.store == "etsy" else "Amazon"
+            store_name = "Amazon"
             photo = d.product_media.get(pick.catalog_id or "")
             card = (
                 '<div class="sophie-product' + (' has-photo' if photo else '') + '">'

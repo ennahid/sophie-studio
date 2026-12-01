@@ -1,15 +1,15 @@
 # Sophie Studio
 
 A home decor, gift guide and seasonal decor blog for US, UK, Canadian and Australian readers, plus the
-pipeline that writes its posts and pins. Traffic comes from Pinterest first, and income from Etsy and
-Amazon affiliate links, then display ads.
+pipeline that writes its posts and pins. Traffic comes from Pinterest first. Income comes from display ads first
+(Journey by Mediavine once traffic allows) and a few Amazon affiliate links per post.
 
 Strategy: https://claude.ai/artifact/3zr3mFsxWbgEBedKypd4Zu
 
 ## How a post gets made
 
 ```
-content/calendar.yaml ─► sophie run ─► Claude draft ─► Claude edit ─► affiliate links + Pexels photos
+content/calendar.yaml ─► sophie run ─► Claude draft ─► Claude edit ─► Amazon links + AI images
                                                                               │
                                     AUTO_PUBLISH=true ─► live on the blog ◄───┤
                                     AUTO_PUBLISH=false ─► WordPress "Pending Review" (you publish)
@@ -20,8 +20,8 @@ content/calendar.yaml ─► sophie run ─► Claude draft ─► Claude edit �
 The writer and editor follow `content/voice.md`: Pinterest-first titles, scannable posts, an "Our top picks"
 box and an "Editor's take" with real opinions grounded in reasons, and humanizer-style rules (varied rhythm,
 plain words, a banned-phrase list). Neither invents personal experiences such as "we tested" or "my sister loved it". Each post gets 3
-free-license photos from Pexels, credited in the caption, and the first one becomes the featured image and
-the pin background.
+AI images from Kie.ai (one per idea plus a featured image, captioned "AI-generated image"), or Pexels photos as a
+fallback when only `PEXELS_API_KEY` is set.
 
 ### Publishing modes
 - **Auto-publish** (`bash scripts/set-auto-publish.sh on`): posts go live as soon as they're written. Things
@@ -31,7 +31,7 @@ the pin background.
 
 Either way, a must-use plugin (`wordpress/mu-plugins/sophie-review-gate.php`) refuses to publish a post that
 still has `[[...]]` markers, or that has affiliate links but no disclosure box. Every post carries an
-affiliate + AI disclosure line at the top. Etsy's affiliate policy requires AI use to be disclosed.
+affiliate + AI disclosure line at the top.
 
 ## Daily use (on the server)
 
@@ -74,6 +74,17 @@ ChatGPT, each with a Copy button. Make the picture, drop it into your pin templa
 Pinterest, and move the card along. Posts you wrote by hand get one basic card. `sophie pins` (template images +
 bulk CSV) still works if you'd rather not make images by hand.
 
+### Images
+Set `KIE_API_KEY` in `.env` (from kie.ai, under API keys) and each post gets AI images: a featured image plus one tall
+image per idea on decor posts, or 3 scene images on gift guides. `KIE_IMAGE_MODEL` picks the model (default `z-image`,
+the cheapest), `IMAGE_STYLE` sets the look added to every prompt, and `IMAGE_SOURCE=pexels|none` switches them off.
+`sophie cost` shows the image credits next to the Claude spend (`KIE_USD_PER_CREDIT`, default 0.005).
+
+### Ads
+Posts are built for in-content ads: 1,600-2,400 words in plain paragraphs, one heading and image per idea, and no
+manual ad slots, because Journey/Mediavine place their own ads between paragraphs. When you're approved, add their
+ads.txt line and turn on a right sidebar for posts (Customize > Posts) for the sticky sidebar ad.
+
 ### Model
 Default is `claude-sonnet-5-5` for both the draft and edit passes. Set `CLAUDE_MODEL=claude-opus-5-5` in `.env` for
 the strongest writer at roughly twice the cost. Each run prints its token usage to the log.
@@ -83,18 +94,16 @@ the strongest writer at roughly twice the cost. Each run prints its token usage 
 - `content/products.yaml`: specific listings you've checked. The writer prefers these over generic store
   searches, and specific listings convert better.
 - Post formats: gift guides use product cards ("picks"). Home decor, seasonal decor and entertaining topics use
-  "ideas": 15-25 numbered ideas, each with its own vertical Pexels photo (with a Pinterest Save button on hover) and a
-  short "Get the look" list. Override with `format:` on a topic in `content/calendar.yaml`.
+  "ideas": 15-25 numbered ideas, each with its own tall AI image (with a Pinterest Save button on hover) and a
+  short "Get the look" list of 0-2 Amazon links. Override with `format:` on a topic in `content/calendar.yaml`.
 - Product photos: a card shows a photo only when its `products.yaml` item has `image` + `image_credit` (your own
   photo, or a seller's photo they said you can use). Store photos are never copied. Amazon cards show no price,
   because Amazon only allows prices pulled live from its API.
 - `content/voice.md`: the voice and the hard rules the writer follows (no fake first-hand claims, no invented stats).
 
 ### Affiliate IDs
-Until you add your IDs to `.env`, links go to plain Etsy and Amazon search pages, and the review box says so.
+Until you add `AMAZON_TAG` to `.env`, links go to plain Amazon search pages, and the review notes say so.
 - `AMAZON_TAG`: your Associates tracking ID (e.g. `sophiestudio-20`).
-- `RAKUTEN_ID` + `ETSY_RAKUTEN_MID`: Etsy's program runs on Rakuten Advertising. Links are built as
-  Rakuten deep links (`click.linksynergy.com/deeplink?id=…&mid=…&murl=…`).
 
 After adding them, re-push unpublished drafts with `sophie push --all` or `sophie push <id>`.
 

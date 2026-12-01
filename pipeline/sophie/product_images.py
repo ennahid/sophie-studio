@@ -1,11 +1,11 @@
 """Product photos on product cards, only from sources you have the rights to.
 
-Store photos can't be copied: Etsy sellers own their listing photos, and Amazon only allows its images
+Store photos can't be copied: Amazon only allows its images
 through the Creators API (10+ qualifying sales in 30 days), hotlinked and never re-hosted. So a card gets
 a photo only when a content/products.yaml item has:
 
     image: photos/products/brass-lantern.jpg   # file under data/ (or a direct https URL to a file you may use)
-    image_credit: "Photo: LanternHouse on Etsy, used with permission"
+    image_credit: "Photo: our own"
 
 Each photo is uploaded to WordPress once and reused (state["product_images"]). Without both fields the
 card stays text-only.

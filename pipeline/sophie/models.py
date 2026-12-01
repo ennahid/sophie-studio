@@ -5,13 +5,13 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
-Store = Literal["etsy", "amazon"]
+Store = Literal["amazon"]
 
 
 class ProductPick(BaseModel):
     name: str = Field(description="Short product name as a reader would search it, e.g. 'Hand-stamped brass name necklace'. No brand trademarks unless the brand itself sells it.")
     why: str = Field(description="1-3 sentences on why it fits this reader. No claims of having owned or tested it.")
-    store: Store = Field(description="Where it is most likely sold: 'etsy' for handmade/personalized/vintage, 'amazon' for mass-market items.")
+    store: Store = Field(description="Always 'amazon'.")
     search_query: str = Field(description="Search terms that find good listings of this item on that store.")
     price_hint: str = Field(description="Typical price band, e.g. '$25-$40'. Empty string if unsure.")
     catalog_id: str = Field(description="id of an item from the curated catalog if you used one, else empty string.")
@@ -30,6 +30,7 @@ class Section(BaseModel):
     body_md: str = Field(description="Markdown body: short paragraphs, optional bullet lists. No headings inside.")
     products: list[ProductPick] = Field(description="Products featured in this section, in reading order. Empty for non-product sections.")
     photo_query: str = Field(description="Ideas posts only: a 2-5 word stock-photo search that shows this idea, e.g. 'green kitchen open shelves'. Scenes, no brands. Empty string for gift-guide posts.")
+    image_prompt: str = Field(description="Ideas posts only: a 25-60 word prompt for an AI image that shows exactly this idea in a real-looking room: the space, colors, materials, key pieces, camera angle and light. No text, logos, brand names or faces. Empty string for gift-guide posts.")
 
 
 class FaqItem(BaseModel):
@@ -57,6 +58,7 @@ class Article(BaseModel):
     comparison: list[ComparisonRow] = Field(description="Quick comparison table of the 5 strongest picks across different budgets and recipients.")
     editors_take_md: str = Field(description="A short 'Editor's take' paragraph (60-120 words) placed mid-article: a clear opinion on how to choose well in this category (what matters, what to skip), grounded in reasons, not invented personal stories.")
     photo_queries: list[str] = Field(description="3 stock-photo search queries (2-5 words each) for real photos that fit the article, e.g. 'valentines gift wrapping', 'cozy bedroom linen'. Scenes and moods, no brand names, no specific products.")
+    image_prompts: list[str] = Field(description="3 prompts (25-60 words each) for AI images for the post. The first is the featured image: the hero scene of the whole post. The others are styled mood scenes for gift guides (a wrapped gift on a table, a cozy reading corner). Real-looking rooms and objects; never a specific branded product; no text, logos or faces.")
     review_notes: list[str] = Field(description="Facts, dates, prices or claims the human must verify before publishing.")
     pin_variants: list[PinVariant] = Field(description="6 distinct pin ideas for this post.")
     pinterest_board: str = Field(description="Best-fit Pinterest board name for this post.")
