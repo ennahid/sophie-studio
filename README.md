@@ -48,6 +48,7 @@ docker compose run --rm pipeline sophie push ramadan-decor     # re-send a draft
 docker compose run --rm pipeline sophie ideas --count 20       # new topic ideas -> data/ideas-<date>.yaml
 docker compose run --rm pipeline sophie pins             # pins for posts published since last run
 docker compose run --rm pipeline sophie check-links      # broken affiliate links report
+docker compose run --rm pipeline sophie cost             # Claude spend so far and per post
 ```
 
 The cron jobs installed by `setup-vps.sh` (server time):

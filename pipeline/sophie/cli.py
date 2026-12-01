@@ -8,6 +8,7 @@
   sophie ideas --count 20       propose new topics into data/ideas-<date>.yaml for you to approve
   sophie pins                   pin images + Pinterest bulk CSV for posts you published
   sophie check-links            report broken affiliate links in published posts
+  sophie cost                   Claude spend so far and per post (from data/usage.csv)
 """
 from __future__ import annotations
 
@@ -197,6 +198,36 @@ def cmd_check_links(_a) -> None:
     print(f"  {len(bad)} broken links -> {report}")
 
 
+# $ per million tokens: (input, output, cache read, cache write). Check current prices before relying on these.
+PRICES = {
+    "claude-sonnet-5-5": (2.0, 10.0, 0.10, 2.50),
+    "claude-opus-5-5": (4.0, 20.0, 0.20, 5.00),
+    "claude-haiku-5-5": (0.10, 0.50, 0.01, 0.125),
+}
+
+
+def cmd_cost(_a) -> None:
+    path = DATA / "usage.csv"
+    if not path.exists():
+        print("No usage logged yet.")
+        return
+    rows = list(csv.DictReader(path.open()))
+    total, drafts, unknown = 0.0, 0, set()
+    for r in rows:
+        key = next((k for k in PRICES if r["model"].startswith(k)), None)
+        if not key:
+            unknown.add(r["model"])
+            continue
+        pi, po, pr, pw = PRICES[key]
+        total += (int(r["input"]) * pi + int(r["output"]) * po + int(r["cache_read"]) * pr + int(r["cache_write"]) * pw) / 1e6
+        drafts += r["step"] == "EditResult"
+    print(f"  {len(rows)} Claude calls, {drafts} finished drafts, about ${total:.2f} in total")
+    if drafts:
+        print(f"  about ${total / drafts:.2f} per post")
+    if unknown:
+        print(f"  (no price table for: {', '.join(sorted(unknown))})")
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="sophie", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -221,6 +252,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--per-day", type=int, default=8)
     p.set_defaults(fn=cmd_pins)
     sub.add_parser("check-links").set_defaults(fn=cmd_check_links)
+    sub.add_parser("cost").set_defaults(fn=cmd_cost)
     a = ap.parse_args(argv)
     a.fn(a)
 
