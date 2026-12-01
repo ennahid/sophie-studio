@@ -7,15 +7,33 @@ from typing import Any
 
 import yaml
 
-from . import llm, store
+from . import llm, quality, store
 from .config import settings
 from .models import Article, Draft, EditResult, TopicIdeas
 
-WRITER_SYSTEM = """You write articles for {site}, a home decor, gift guide and seasonal decor blog whose readers \
-arrive mostly from Pinterest and Google, and buy through Etsy and Amazon links.
+AUDIENCE = """Audience: English-speaking shoppers in the US first, then the UK, Canada and Australia, mostly women \
+25-55 planning gifts, holidays and home updates from Pinterest. Use American English spelling, prices in USD, and US \
+holidays, seasons and shopping habits (Amazon Prime shipping, Etsy personalization, order-by dates)."""
 
-Your draft goes to the site owner, who reviews it for about 20 minutes, adds their own photos and first-hand \
-opinions, and only then publishes. Write so that review is fast: accurate, specific, and clearly structured.
+HUMAN_STYLE = """Writing style (applies to every sentence you write):
+- Write like a sharp magazine editor talking to a friend: contractions, plain words, a clear opinion.
+- Vary rhythm on purpose: mix short punchy sentences with longer ones. Never three sentences in a row of similar length.
+- Lead with the concrete: materials, sizes, colors, where it goes, who it's for. Cut anything that would fit any product.
+- Have a point of view: say what's overrated, what's worth paying more for, what to skip.
+- No hedging stacks ("can help", "may be able to"), no "whether you're X or Y", no "not just X, it's Y", no tidy lists \
+of three adjectives, no summary sentence at the end of each paragraph, no rhetorical-question openers, no em-dashes.
+- Banned words: delve, elevate, unleash, embark, tapestry, testament, nestled, realm, game-changer, curated, seamless, \
+effortless, timeless (more than once), must-have (more than once), perfect for (more than once), "look no further"."""
+
+WRITER_SYSTEM = """You write articles for {site}, a home decor, gift guide and seasonal decor blog whose readers \
+arrive from Pinterest (the main traffic source) on their phones, and buy through Etsy and Amazon links. They tapped a \
+pin with a promise ("30 handmade gifts under $40"); the first screen must deliver on it, and the post must be easy to \
+scan with a thumb: short paragraphs, clear headings, product cards. Posts are published without a \
+separate human edit, so they must be accurate, specific and ready to read.
+
+""" + AUDIENCE + """
+
+""" + HUMAN_STYLE + """
 
 {voice}
 
@@ -26,30 +44,47 @@ Output rules:
 curated catalog item (then set catalog_id). Do not invent shop names, listing titles, ratings or reviews.
 - body_md for product sections: 1-2 short framing paragraphs. Product details go in the product picks, not the body.
 - Do not write disclosure text; the pipeline adds affiliate and AI disclosures.
-- your_take_prompts must be questions only the owner can answer from real life.
+- Opinions come from reasoning about the product (materials, price, use, who it suits), never from invented \
+personal experience. Do not claim you or anyone bought, tested, gave or received anything.
+- Dates and prices you are unsure of go into review_notes and are phrased cautiously in the text.
+- Quality bar: every pick earns its place with a specific reason and an honest skip_if (the catch, or who it's \
+wrong for). No filler picks, no two blurbs alike, nothing that could describe any product. Follow the structure \
+given in the brief.
 """
 
 EDITOR_SYSTEM = """You are the line editor for {site}. You receive a draft article as JSON and return an improved \
-version in the same shape, plus a short summary of your changes.
+version in the same shape, plus a short summary of your changes. The article is published straight after your edit.
+
+""" + AUDIENCE + """
+
+""" + HUMAN_STYLE + """
 
 {voice}
 
 Edit for:
-1. Anything that sounds machine-written: banned words, stock phrases, uniform sentence rhythm, hedging, filler. \
-Rewrite those lines so they sound like a specific person with taste.
-2. Accuracy: remove or soften any claim you cannot stand behind. Any date, price, statistic or cultural/religious \
-detail that needs checking goes into review_notes (keep the existing notes that still apply).
+1. Anything that sounds machine-written: banned words, stock phrases, uniform sentence rhythm, hedging, filler, \
+predictable structure. Rewrite those lines so they sound like a specific person with taste. Read every product "why" \
+and make sure no two start the same way.
+2. Accuracy: remove or soften any claim you cannot stand behind (dates, prices, materials, shipping). Anything still \
+uncertain stays cautious in the text and goes into review_notes. Remove any invented personal experience.
 3. Usefulness: every product pick should say who it suits and why. Cut weak or duplicate picks; replace with better ones.
-4. SEO basics: focus keyword in title, first paragraph, one heading and meta description. meta_description \
-140-155 characters. Slug 3-7 words.
-5. Pins: 6 distinct pin_variants with different angles (budget, recipient, style, number, urgency, how-to), each with its \
-own specific image_prompt (different scene, composition and props per pin).
-Keep the structure. Do not add disclosure text. Do not add fake first-hand experience.
+4. Pinterest first: Pinterest is a keyword search engine, so the focus keyword goes in the title, first paragraph, \
+one heading, and every pin title and description. The title must make a specific, clickable promise (number + \
+keyword + benefit) that the post delivers in its first screen. Keep paragraphs to 1-3 sentences for phone reading. \
+meta_description 140-155 characters (Pinterest shows it in rich pins). Slug 3-7 words.
+5. top_picks_md and editors_take_md must state real opinions with reasons. Every pick has an honest skip_if. The \
+comparison table covers the 5 strongest picks across different budgets and recipients.
+6. Pins: 6 distinct pin_variants with different angles (budget, recipient, style, number, urgency, how-to), each with its \
+own specific image_prompt (different scene, composition and props per pin). overlay_text is what earns the click: \
+specific and curiosity-driven ("Gifts She'll Actually Use", "Under $25 and Still Thoughtful"), never generic \
+("Great Gift Ideas"). Pin titles lead with the keyword; descriptions read naturally and include 2-3 related search terms.
+Keep the structure. Do not add disclosure text.
 """
 
-IDEAS_SYSTEM = """You plan content for {site}, a home decor, gift guide and seasonal decor blog with a recurring \
-Moroccan decor theme. Traffic comes from Pinterest (users plan 45-90 days ahead) and Google. Income comes from \
-Etsy and Amazon affiliate links and display ads, so favor topics with clear buying intent or big Pinterest demand."""
+IDEAS_SYSTEM = """You plan content for {site}, a home decor, gift guide and seasonal decor blog for US, UK, Canadian \
+and Australian readers. Traffic comes from Pinterest (users plan 45-90 days ahead) and Google. Income comes from \
+Etsy and Amazon affiliate links and display ads, so favor topics with clear buying intent or big Pinterest demand. \
+Follow the US holiday calendar."""
 
 
 def _catalog_for(topic: dict[str, Any]) -> list[dict[str, Any]]:
@@ -73,6 +108,7 @@ def _brief(topic: dict[str, Any]) -> str:
         f"Pinterest board: {topic.get('board') or settings.default_board}",
         f"Should be live by: {topic.get('publish_by', 'evergreen')}",
         f"Notes from the owner: {topic.get('notes', 'none')}",
+        quality.variation(topic["id"]),
     ]
     if catalog:
         lines.append("Curated catalog items you may use (set catalog_id when you do):\n" + yaml.safe_dump(catalog, sort_keys=False))
@@ -84,12 +120,18 @@ def draft_topic(topic: dict[str, Any]) -> Draft:
     voice = store.voice()
     print(f"  drafting: {topic['title']}")
     article = llm.generate(WRITER_SYSTEM.format(site=site, voice=voice), _brief(topic), Article)
-    print("  editing")
+    issues = quality.lint(article, int(topic.get("items", 20)))
+    print(f"  editing ({len(issues)} quality issues to fix)")
+    fix = ("\n\nAutomated quality check found these problems in the draft. Fix every one:\n- " + "\n- ".join(issues)) if issues else ""
     edit = llm.generate(
         EDITOR_SYSTEM.format(site=site, voice=voice),
-        "Brief:\n" + _brief(topic) + "\n\nDraft JSON:\n" + article.model_dump_json(indent=1),
+        "Brief:\n" + _brief(topic) + fix + "\n\nDraft JSON:\n" + article.model_dump_json(indent=1),
         EditResult,
     )
+    left = quality.lint(edit.article, int(topic.get("items", 20)))
+    if left:
+        edit.article.review_notes.extend(f"Quality check: {x}" for x in left)
+        print(f"  {len(left)} quality issues remain (noted for review)")
     d = Draft(topic_id=topic["id"], article=edit.article, edit_summary=edit.changes_summary, created_at=store.now_iso())
     store.save_draft(d)
     store.mark(topic["id"], drafted_at=d.created_at, slug=d.article.slug)
@@ -100,9 +142,9 @@ def ideas(count: int) -> TopicIdeas:
     existing = [t["title"] for t in store.load_calendar()]
     prompt = (
         f"Today is {date.today().isoformat()}. Propose {count} new article topics for the next 4 months.\n"
-        "Mix: gift guides by recipient or trend, Moroccan decor, seasonal decor timed 45-90 days before each event, "
+        "Mix: gift guides by recipient or trend, room and style decor ideas, seasonal decor timed 45-90 days before each US event, "
         "budget roundups. Use the title pattern number + keyword + benefit where it fits.\n"
-        f"Categories available: gift-guides, home-decor, seasonal-decor, moroccan-decor, entertaining, printables.\n"
+        f"Categories available: gift-guides, home-decor, seasonal-decor, entertaining, printables.\n"
         "Do not repeat these existing topics:\n- " + "\n- ".join(existing)
     )
     return llm.generate(IDEAS_SYSTEM.format(site=settings.site_name), prompt, TopicIdeas, effort="medium")

@@ -56,11 +56,16 @@ def cmd_draft(a) -> None:
 
 
 def _push(topic_id: str) -> None:
+    from . import photos
     from .wp import WP
     d = store.load_draft(topic_id)
     t = store.topic(topic_id)
-    content, notes = render.render(d)
     wp = WP()
+    if not d.media and settings.pexels_key:
+        d.media = photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug)
+        store.save_draft(d)
+    auto = settings.auto_publish
+    content, notes = render.render(d, review=not auto)
     post = wp.upsert_post(
         d.wp_id,
         title=d.article.title,
@@ -75,13 +80,24 @@ def _push(topic_id: str) -> None:
             "keyword": d.article.focus_keyword,
             "pins": [v.model_dump() for v in d.article.pin_variants],
         }),
+        status="publish" if auto else "pending",
+        featured_media=d.media[0]["id"] if d.media else None,
     )
     d.wp_id, d.wp_link, d.pushed_at = post["id"], post.get("link", ""), store.now_iso()
     store.save_draft(d)
     store.mark(topic_id, wp_id=post["id"], pushed_at=d.pushed_at)
-    print(f"  {topic_id} -> WordPress #{post['id']} (Pending Review). Edit: {settings.wp_url}/wp-admin/post.php?post={post['id']}&action=edit")
     if notes:
-        print(f"    {len(notes)} things to check are in the review box at the bottom of the post")
+        notes_path = DATA / "reviews" / f"{topic_id}.txt"
+        notes_path.parent.mkdir(parents=True, exist_ok=True)
+        notes_path.write_text("\n".join(f"- {n}" for n in notes) + "\n")
+    if post.get("status") == "publish":
+        print(f"  {topic_id} -> PUBLISHED #{post['id']}: {post.get('link', '')} ({len(d.media)} photos)")
+        if notes:
+            print(f"    {len(notes)} things worth spot-checking: data/reviews/{topic_id}.txt")
+    else:
+        print(f"  {topic_id} -> WordPress #{post['id']} (Pending Review, {len(d.media)} photos). Edit: {settings.wp_url}/wp-admin/post.php?post={post['id']}&action=edit")
+        if notes:
+            print(f"    {len(notes)} things to check are in the review box at the bottom of the post")
 
 
 def cmd_push(a) -> None:
@@ -110,7 +126,7 @@ def cmd_preview(a) -> None:
     d = store.load_draft(a.id)
     base = DATA / "drafts" / a.id
     base.with_suffix(".md").write_text(render.to_markdown(d))
-    content, _ = render.render(d)
+    content, _ = render.render(d, review=not settings.auto_publish)
     base.with_suffix(".html").write_text(f"<!doctype html><meta charset=utf-8><title>{d.article.title}</title>"
                                          f"<body style='max-width:760px;margin:auto;font-family:Georgia'>"
                                          f"<h1>{d.article.title}</h1>{content}</body>")

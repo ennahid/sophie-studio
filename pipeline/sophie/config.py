@@ -27,6 +27,9 @@ class Settings:
     rakuten_id: str = field(default_factory=lambda: _env("RAKUTEN_ID"))
     etsy_mid: str = field(default_factory=lambda: _env("ETSY_RAKUTEN_MID"))
     default_board: str = field(default_factory=lambda: _env("PINTEREST_DEFAULT_BOARD", "Home Decor Ideas"))
+    # true: posts go live straight away. false: they wait in WordPress as Pending Review.
+    auto_publish: bool = field(default_factory=lambda: _env("AUTO_PUBLISH", "false").lower() in ("1", "true", "yes", "on"))
+    pexels_key: str = field(default_factory=lambda: _env("PEXELS_API_KEY"))
 
     def require_wp(self) -> None:
         missing = [n for n, v in [("WP_URL", self.wp_url), ("WP_PIPELINE_APP_PASSWORD", self.wp_app_password)] if not v]

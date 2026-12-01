@@ -37,7 +37,7 @@ wp plugin install seo-by-rank-math cache-enabler --activate || echo "  WARNING: 
 
 
 # Categories used by the pipeline (slug = what content/calendar.yaml refers to)
-for pair in "gift-guides:Gift Guides" "home-decor:Home Decor" "seasonal-decor:Seasonal Decor" "moroccan-decor:Moroccan Decor" "entertaining:Entertaining" "printables:Printables"; do
+for pair in "gift-guides:Gift Guides" "home-decor:Home Decor" "seasonal-decor:Seasonal Decor" "entertaining:Entertaining" "printables:Printables"; do
   slug="${pair%%:*}"; name="${pair#*:}"
   wp term get category "$slug" --by=slug >/dev/null 2>&1 || wp term create category "$name" --slug="$slug" >/dev/null
 done
@@ -59,6 +59,8 @@ if ! wp user get "${WP_PIPELINE_USER}" >/dev/null 2>&1; then
   wp user create "${WP_PIPELINE_USER}" "pipeline@${DOMAIN}" --role=sophie_pipeline \
     --user_pass="$(openssl rand -hex 24)" --display_name="Pipeline" >/dev/null
 fi
+# Byline shown on posts
+wp user update "${WP_PIPELINE_USER}" --display_name="${AUTHOR_NAME:-${SITE_NAME} Editors}" >/dev/null
 if ! grep -qE '^WP_PIPELINE_APP_PASSWORD=.+' .env; then
   pw=$(wp user application-password create "${WP_PIPELINE_USER}" sophie-pipeline --porcelain | tr -d '\r\n')
   sed -i "s|^WP_PIPELINE_APP_PASSWORD=.*|WP_PIPELINE_APP_PASSWORD=${pw}|" .env

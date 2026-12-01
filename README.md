@@ -1,40 +1,37 @@
 # Sophie Studio
 
-A home decor, gift guide and seasonal decor blog (with a recurring Moroccan decor theme), plus the
-pipeline that drafts its posts and pin images. Traffic comes from Pinterest and Google, and income from
-Etsy and Amazon affiliate links, then display ads.
+A home decor, gift guide and seasonal decor blog for US, UK, Canadian and Australian readers, plus the
+pipeline that writes its posts and pins. Traffic comes from Pinterest first, and income from Etsy and
+Amazon affiliate links, then display ads.
 
 Strategy: https://claude.ai/artifact/3zr3mFsxWbgEBedKypd4Zu
 
 ## How a post gets made
 
 ```
-content/calendar.yaml ─► sophie run ─► Claude draft ─► Claude edit ─► affiliate links ─► WordPress "Pending Review"
-                                                                                              │
-                                                       you: ~20 min in wp-admin  ◄────────────┘
-                                                       (photos, your take, fact checks, humanize)
-                                                              │ Publish
-                                                              ▼
-                                   sophie pins ─► 6 pin images + Pinterest bulk-upload CSV
+content/calendar.yaml ─► sophie run ─► Claude draft ─► Claude edit ─► affiliate links + Pexels photos
+                                                                              │
+                                    AUTO_PUBLISH=true ─► live on the blog ◄───┤
+                                    AUTO_PUBLISH=false ─► WordPress "Pending Review" (you publish)
+                                                                              │
+                                    Pin Board (wp-admin) / sophie pins ─► Pinterest
 ```
 
-**Nothing publishes itself.** The pipeline logs in as a `pipeline` WordPress user that can save posts
-for review but cannot publish. A must-use plugin (`wordpress/mu-plugins/sophie-review-gate.php`) also
-refuses to publish any post that still has `[[...]]` markers, or that has affiliate links but no
-disclosure box. Each draft arrives with:
+The writer and editor follow `content/voice.md`: Pinterest-first titles, scannable posts, an "Our top picks"
+box and an "Editor's take" with real opinions grounded in reasons, and humanizer-style rules (varied rhythm,
+plain words, a banned-phrase list). Neither invents personal experiences such as "we tested" or "my sister loved it". Each post gets 3
+free-license photos from Pexels, credited in the caption, and the first one becomes the featured image and
+the pin background.
 
-- `[[YOUR TAKE: ...]]`: questions only you can answer. Write 2 to 4 sentences from your own life.
-- `[[ADD PHOTO: ...]]`: shots to take or add. Your own photos matter most on Moroccan posts.
-- `[[REVIEW CHECKLIST]]`: facts, dates and prices to verify, and which links are still generic store searches.
+### Publishing modes
+- **Auto-publish** (`bash scripts/set-auto-publish.sh on`): posts go live as soon as they're written. Things
+  worth a spot check are listed in `data/reviews/<topic>.txt`.
+- **Review** (`bash scripts/set-auto-publish.sh off`): posts wait as Pending Review with a checklist box at
+  the bottom. The pipeline account loses its publish permission again.
 
-Delete each marker once it's handled, then click Publish.
-
-### Why the review step matters
-Etsy's affiliate policy rejects sites with content that is "entirely AI-written" and requires AI use to
-be disclosed. Amazon requires "significant commentary". Google's spam policy targets mass-produced pages
-that add no value. A humanizer only changes the wording, so on its own it fixes none of this. What counts
-is what you add: your photos, your opinions, and accurate details. Every post carries an affiliate + AI
-disclosure line at the top for the same reason.
+Either way, a must-use plugin (`wordpress/mu-plugins/sophie-review-gate.php`) refuses to publish a post that
+still has `[[...]]` markers, or that has affiliate links but no disclosure box. Every post carries an
+affiliate + AI disclosure line at the top. Etsy's affiliate policy requires AI use to be disclosed.
 
 ## Daily use (on the server)
 
@@ -42,9 +39,9 @@ disclosure line at the top for the same reason.
 cd /opt/sophie
 docker compose run --rm pipeline sophie status          # queue and progress
 docker compose run --rm pipeline sophie run --next 3    # draft 3 topics -> Pending Review
-docker compose run --rm pipeline sophie run ramadan-decor   # a specific topic
-docker compose run --rm pipeline sophie preview ramadan-decor  # Markdown + HTML copy for a humanizer tool
-docker compose run --rm pipeline sophie push ramadan-decor     # re-send a draft (only while still unpublished)
+docker compose run --rm pipeline sophie run vday-home-decor   # a specific topic
+docker compose run --rm pipeline sophie preview vday-home-decor  # Markdown + HTML copy for a humanizer tool
+docker compose run --rm pipeline sophie push vday-home-decor     # re-send a draft (only while still unpublished)
 docker compose run --rm pipeline sophie ideas --count 20       # new topic ideas -> data/ideas-<date>.yaml
 docker compose run --rm pipeline sophie pins             # pins for posts published since last run
 docker compose run --rm pipeline sophie check-links      # broken affiliate links report
