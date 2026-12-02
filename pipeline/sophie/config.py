@@ -30,7 +30,8 @@ class Settings:
     # true: posts go live straight away. false: they wait in WordPress as Pending Review.
     auto_publish: bool = field(default_factory=lambda: _env("AUTO_PUBLISH", "false").lower() in ("1", "true", "yes", "on"))
     pexels_key: str = field(default_factory=lambda: _env("PEXELS_API_KEY"))
-    # AI images (Kie.ai). IMAGE_SOURCE: ai | pexels | none. Default: ai when KIE_API_KEY is set, else pexels if keyed.
+    pixabay_key: str = field(default_factory=lambda: _env("PIXABAY_API_KEY"))
+    # AI images (Kie.ai). IMAGE_SOURCE: ai | stock | none. Default: ai when KIE_API_KEY is set, else stock if a stock key is set.
     # Photos on product cards: "stock" = a free Pexels photo of that kind of item (needs PEXELS_API_KEY), "off" = none.
     product_photos: str = field(default_factory=lambda: _env("PRODUCT_PHOTOS", "stock").lower())
     kie_key: str = field(default_factory=lambda: _env("KIE_API_KEY"))
@@ -44,9 +45,16 @@ class Settings:
 
     @property
     def image_source(self) -> str:
-        if self.image_source_env in ("ai", "pexels", "none"):
+        if self.image_source_env in ("ai", "none"):
             return self.image_source_env
-        return "ai" if self.kie_key else ("pexels" if self.pexels_key else "none")
+        if self.image_source_env in ("stock", "pexels", "pixabay"):
+            return "stock"
+        return "ai" if self.kie_key else ("stock" if self.stock_key else "none")
+
+    @property
+    def stock_key(self) -> str:
+        """Any free stock-photo key (Pexels or Pixabay)."""
+        return self.pexels_key or self.pixabay_key
 
     def require_wp(self) -> None:
         missing = [n for n, v in [("WP_URL", self.wp_url), ("WP_PIPELINE_APP_PASSWORD", self.wp_app_password)] if not v]

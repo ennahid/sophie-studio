@@ -96,7 +96,7 @@ the strongest writer at roughly twice the cost. Each run prints its token usage 
 - Post formats: gift guides use product cards ("picks"). Home decor, seasonal decor and entertaining topics use
   "ideas": 15-25 numbered ideas, each with its own tall AI image (with a Pinterest Save button on hover) and a
   short "Get the look" list of 0-2 Amazon links. Override with `format:` on a topic in `content/calendar.yaml`.
-- Card photos: with `PEXELS_API_KEY` set, each gift-guide product card gets a free Pexels photo of that kind of item
+- Card photos: with `PIXABAY_API_KEY` (or `PEXELS_API_KEY`) set, each gift-guide product card gets a free stock photo of that kind of item
   (credited; it shows the type of product, not the exact listing). `PRODUCT_PHOTOS=off` removes them.
 - Product photos: a card shows a photo only when its `products.yaml` item has `image` + `image_credit` (your own
   photo, or a seller's photo they said you can use). Store photos are never copied. Amazon cards show no price,

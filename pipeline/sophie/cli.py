@@ -67,15 +67,15 @@ def _push(topic_id: str) -> None:
         from . import ai_images
         d.media, d.section_media = ai_images.for_post(wp, d, fmt)
         store.save_draft(d)
-    if src == "pexels" and not d.media and settings.pexels_key:
+    if src == "stock" and not d.media and settings.stock_key:
         # Ideas posts get one featured image here; each idea gets its own vertical photo below.
         d.media = (photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug, want=1)
                    if fmt == "ideas" else photos.fetch_and_upload(wp, d.article.photo_queries, d.article.slug))
         store.save_draft(d)
-    if src == "pexels" and fmt == "ideas" and not d.section_media and settings.pexels_key:
+    if src == "stock" and fmt == "ideas" and not d.section_media and settings.stock_key:
         d.section_media = photos.fetch_for_sections(wp, d.article.sections, d.article.slug)
         store.save_draft(d)
-    if fmt == "picks" and settings.product_photos == "stock" and not d.pick_media and settings.pexels_key:
+    if fmt == "picks" and settings.product_photos == "stock" and not d.pick_media and settings.stock_key:
         d.pick_media = photos.fetch_for_picks(wp, d.article.sections, d.article.slug)
         store.save_draft(d)
     from . import product_images
