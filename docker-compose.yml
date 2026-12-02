@@ -37,6 +37,7 @@ services:
     volumes:
       - wp:/var/www/html
       - ./wordpress/mu-plugins:/var/www/html/wp-content/mu-plugins:ro
+      - ./wordpress/themes/sophie:/var/www/html/wp-content/themes/sophie:ro
       - ./wordpress/php/uploads.ini:/usr/local/etc/php/conf.d/uploads.ini:ro
 
   caddy:
@@ -68,6 +69,7 @@ services:
     volumes:
       - wp:/var/www/html
       - ./wordpress/mu-plugins:/var/www/html/wp-content/mu-plugins:ro
+      - ./wordpress/themes/sophie:/var/www/html/wp-content/themes/sophie:ro
 
   pipeline:
     build: ./pipeline

@@ -31,8 +31,9 @@ wp post delete 1 --force 2>/dev/null || true
 wp post delete 2 --force 2>/dev/null || true
 wp plugin delete hello akismet 2>/dev/null || true
 
-# Fast lightweight theme + SEO (sitemaps, schema, Pinterest rich pin metadata) + caching
-wp theme install kadence --activate || echo "  WARNING: could not install the Kadence theme (re-run this script later)"
+# The site's own theme (wordpress/themes/sophie, mounted from the repo) + SEO (sitemaps, schema,
+# Pinterest rich pin metadata) + caching
+wp theme activate sophie
 wp plugin install seo-by-rank-math cache-enabler --activate || echo "  WARNING: could not install plugins (re-run this script later)"
 
 
