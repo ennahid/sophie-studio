@@ -4,7 +4,7 @@ A small classic WordPress theme for the blog, kept in the repo and mounted read-
 (see `docker-compose.yml`). No page builder and no settings to lose: change the look here and deploy.
 
 - **Colours and fonts** come from the logo: cream ground, cocoa type, blush bow. They're CSS variables at the
-  top of `style.css`. Fonts (Cormorant Garamond for headings, Jost for text) are self-hosted in `assets/fonts`.
+  top of `style.css`. Fonts (Lora for headings, Nunito Sans for text, chosen for easy reading) are self-hosted in `assets/fonts`.
 - **Logo**: `assets/img/logo.png` (bow over the wordmark, the circle removed). To use a different one, upload it in
   Appearance > Customize > Site Identity > Logo; that overrides the built-in file.
 - **Menu**: by default it lists the categories that have posts, plus About once that page is published. To control

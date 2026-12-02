@@ -1,6 +1,6 @@
 /* Block editor: same fonts and colours as the site, so drafts look like the live post. */
-@font-face { font-family: "Jost"; font-weight: 300 700; src: url("fonts/jost-latin-wght-normal.woff2") format("woff2"); }
-@font-face { font-family: "Cormorant Garamond"; font-weight: 600; src: url("fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
-body { font: 400 18px/1.8 "Jost", Arial, sans-serif; color: #4a3a33; background: #fbf7f4; }
-h1, h2, h3, h4, .editor-post-title__input { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; color: #5e4034; }
-a { color: #9a5a4d; }
+@font-face { font-family: "Nunito Sans"; font-weight: 300 800; src: url("fonts/nunito-sans-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-weight: 400 700; src: url("fonts/lora-latin-wght-normal.woff2") format("woff2"); }
+body { font: 400 19px/1.8 "Nunito Sans", Arial, sans-serif; color: #3b2f2a; background: #fdfaf8; }
+h1, h2, h3, h4, .editor-post-title__input { font-family: "Lora", Georgia, serif; font-weight: 600; color: #5e4034; }
+a { color: #94524a; }

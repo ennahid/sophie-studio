@@ -9,27 +9,26 @@ Text Domain: sophie
 */
 
 /* ---------- Fonts (self-hosted, OFL) ---------- */
-@font-face { font-family: "Jost"; font-style: normal; font-weight: 300 700; font-display: swap; src: url("assets/fonts/jost-latin-wght-normal.woff2") format("woff2"); }
-@font-face { font-family: "Jost"; font-style: italic; font-weight: 300 700; font-display: swap; src: url("assets/fonts/jost-latin-wght-italic.woff2") format("woff2"); }
-@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url("assets/fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-style: normal; font-weight: 300 800; font-display: swap; src: url("assets/fonts/nunito-sans-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-style: italic; font-weight: 300 800; font-display: swap; src: url("assets/fonts/nunito-sans-latin-wght-italic.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("assets/fonts/lora-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-style: italic; font-weight: 400 700; font-display: swap; src: url("assets/fonts/lora-latin-wght-italic.woff2") format("woff2"); }
 
 /* ---------- Tokens (from the logo: cream ground, cocoa type, blush bow, rose heart) ---------- */
 :root {
-  --bg: #fbf7f4;
+  --bg: #fdfaf8;
   --surface: #ffffff;
   --blush-50: #f6ebe7;
   --blush-100: #efdcd6;
   --blush: #d9afa7;
   --rose: #bc8575;
-  --rose-ink: #9a5a4d;
+  --rose-ink: #94524a;
   --cocoa: #5e4034;
-  --text: #4a3a33;
-  --muted: #84716a;
-  --line: #ecdfd9;
-  --serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
-  --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --text: #3b2f2a;
+  --muted: #6e5d56;
+  --line: #eee2dc;
+  --serif: "Lora", Georgia, "Times New Roman", serif;
+  --sans: "Nunito Sans", "Helvetica Neue", Arial, sans-serif;
   --wrap: 1180px;
   --gutter: 16px;
   --radius: 14px;
@@ -271,3 +270,64 @@ a.kicker:hover { color: var(--cocoa); }
    Their script inserts ads itself. Keep inserted units centred and give them breathing room
    so they read as separate from the text. */
 .entry-content .mv-ad-box, .entry-content [class*="adthrive"], .entry-content .adunit { margin: 2em auto !important; clear: both; }
+
+/* ---------- Readability pass ----------
+   Lora headings and Nunito Sans text (both sturdier than the old display serif), darker text,
+   bigger labels, a ~70-character line in posts, and a clear break between numbered ideas. */
+body { font-size: 17.5px; line-height: 1.7; }
+h1, h2, h3, h4 { letter-spacing: 0; line-height: 1.25; }
+.eyebrow, .kicker { font: 700 12.5px/1.4 var(--sans); letter-spacing: .12em; }
+.btn, .text-link, .share a, .pill-list a { font-weight: 700; letter-spacing: .08em; }
+.site-nav a { font-weight: 700; letter-spacing: .12em; }
+@media (min-width: 900px) { .site-nav a { font-size: 13.5px; } .site-nav .menu { gap: 4px 30px; } }
+.intro-line { font: italic 400 18px/1.5 var(--serif); }
+
+.section-title { font-size: 26px; font-weight: 600; }
+@media (min-width: 700px) { .section-title { font-size: 30px; } }
+.grid { gap: 36px 24px; }
+@media (min-width: 900px) { .grid-3 { gap: 48px 32px; } .grid-4 { gap: 40px 24px; } }
+.card-media { border-radius: 10px; }
+.card:hover .card-media img { transform: none; opacity: .92; }
+.card-media img { transition: opacity .2s; }
+.card-body { padding-top: 14px; }
+.card .kicker { font-size: 11.5px; margin-bottom: 6px; }
+.card-title { font-size: 20px; line-height: 1.3; font-weight: 600; }
+.card-excerpt { font-size: 15.5px; line-height: 1.6; color: var(--muted); margin-top: 8px; }
+.card-hero .card-title { font-size: 26px; }
+@media (min-width: 900px) { .card-hero .card-title { font-size: 32px; } .card-hero .card-excerpt { font-size: 17px; } }
+.cat-name { font-weight: 700; letter-spacing: .1em; }
+.page-title { font-size: 34px; }
+@media (min-width: 700px) { .page-title { font-size: 42px; } }
+
+/* Posts */
+.post-article { max-width: 700px; }
+.entry-title { font-size: 32px; line-height: 1.2; }
+@media (min-width: 700px) { .entry-title { font-size: 42px; } }
+.entry-meta { font-size: 14.5px; }
+.entry-content { font-size: 19px; line-height: 1.8; color: var(--text); }
+.entry-content > * { margin-bottom: 1.25em; }
+.entry-content p { max-width: 68ch; }
+.entry-content a { color: var(--rose-ink); font-weight: 600; }
+.entry-content h2 { font-size: 27px; line-height: 1.3; margin: 2.4em 0 .7em; padding-top: 1.3em; border-top: 1px solid var(--line); }
+.entry-content h3 { font-size: 22px; line-height: 1.35; margin: 1.8em 0 .5em; }
+@media (min-width: 700px) { .entry-content h2 { font-size: 30px; } .entry-content h3 { font-size: 23px; } }
+.entry-content blockquote { font: italic 400 21px/1.6 var(--serif); }
+.entry-content figcaption, .entry-hero figcaption { font-size: 13px; }
+.entry-content .sophie-disclosure { font-size: 15px; color: var(--muted); }
+.entry-content .sophie-top-picks h3, .entry-content .sophie-editors-take h3 { font-size: 22px; }
+.entry-content .sophie-look { padding: 16px 20px; margin-top: 1.4em; }
+.entry-content .sophie-look .sophie-look-h { font: 700 12.5px/1.4 var(--sans); letter-spacing: .12em; }
+.entry-content .sophie-look li { font-size: 17px; line-height: 1.6; }
+.entry-content .sophie-idea-photo { margin: 1.2em 0 1.4em; }
+.author-box p { font-size: 16px; }
+.author-box .author-name { font-size: 19px; }
+.widget-title { font-size: 21px; }
+.mini-list a { font: 600 16px/1.35 var(--serif); }
+.widget-about p { font-size: 16px; }
+.about-inner h2 { font-size: 28px; }
+.site-footer { font-size: 16px; }
+.footer-h { font-weight: 700; letter-spacing: .12em; }
+
+.entry-content strong { font-weight: 700; }
+.entry-content p.sophie-disclosure { max-width: none; }
+@media (max-width: 599px) { .entry-content { font-size: 18px; line-height: 1.75; } }

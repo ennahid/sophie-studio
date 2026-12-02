@@ -54,7 +54,7 @@ add_action('wp_enqueue_scripts', function () {
 
 /** Preload the two fonts used above the fold, and the favicon when no Site Icon is set. */
 add_action('wp_head', function () {
-    foreach (['jost-latin-wght-normal.woff2', 'cormorant-garamond-latin-600-normal.woff2'] as $f) {
+    foreach (['nunito-sans-latin-wght-normal.woff2', 'lora-latin-wght-normal.woff2'] as $f) {
         printf('<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>' . "\n", esc_url(SOPHIE_THEME_URI . '/assets/fonts/' . $f));
     }
     if (!has_site_icon()) {
