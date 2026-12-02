@@ -238,3 +238,26 @@ add_filter('image_editor_output_format', function ($formats) {
 add_filter('wp_editor_set_quality', function ($quality, $mime) {
     return $mime === 'image/webp' ? 78 : $quality;
 }, 10, 2);
+
+/**
+ * Once photos are converted to WebP (`wp media regenerate` with the filter above), the media library points at
+ * photo.webp while posts written earlier still link photo.jpg. Point those links at the WebP file so the
+ * srcset filter in mu-plugins/sophie-review-gate.php (priority 11) can find the image and serve phones a
+ * small copy. Runs at priority 10, before it.
+ */
+add_filter('the_content', function ($content) {
+    if (strpos($content, 'sophie-idea-photo') === false && strpos($content, 'sophie-product-photo') === false) {
+        return $content;
+    }
+    return preg_replace_callback(
+        '#(<figure class="sophie-(?:idea|product)-photo"[^>]*>(?:\s*<a [^>]*>)?\s*<img [^>]*?src=")([^"]+\.(?:jpe?g|png))(")#i',
+        function ($m) {
+            if (attachment_url_to_postid($m[2])) {
+                return $m[0];
+            }
+            $webp = preg_replace('/\.(jpe?g|png)$/i', '.webp', $m[2]);
+            return attachment_url_to_postid($webp) ? $m[1] . $webp . $m[3] : $m[0];
+        },
+        $content
+    );
+}, 10);
