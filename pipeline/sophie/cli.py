@@ -4,6 +4,7 @@
   sophie run --next 3           draft + edit + send the next 3 topics to WordPress (Pending Review)
   sophie draft <id> | --next N  draft + edit only (saved in data/drafts/)
   sophie push <id> | --all      send drafts to WordPress as Pending Review
+  sophie import <id> [--push]   load a hand-written post from content/handwritten/<id>.json (no API calls)
   sophie preview <id>           write the draft as Markdown + HTML to data/drafts/ (for humanizer tools)
   sophie ideas --count 20       propose new topics into data/ideas-<date>.yaml for you to approve
   sophie pins                   pin images + Pinterest bulk CSV for posts you published
@@ -130,6 +131,29 @@ def cmd_push(a) -> None:
             _push(i)
         except Exception as e:  # noqa: BLE001
             print(f"  FAILED {i}: {e}", file=sys.stderr)
+
+
+def cmd_import(a) -> None:
+    """Load hand-written posts from content/handwritten/<id>.json (Article JSON): no API calls."""
+    from . import quality
+    from .config import CONTENT, post_format
+    from .models import Article, Draft
+    for i in a.ids:
+        path = CONTENT / "handwritten" / f"{i}.json"
+        t = store.topic(i)
+        art = Article.model_validate(json.loads(path.read_text()))
+        issues = quality.lint(art, int(t.get("items", 20)), post_format(t))
+        for x in issues:
+            print(f"  lint {i}: {x}")
+        d = Draft(topic_id=i, article=art, edit_summary="Hand-written (no API)", created_at=store.now_iso())
+        store.save_draft(d)
+        store.mark(i, drafted_at=d.created_at, slug=art.slug)
+        print(f"  imported {i}: {sum(len(s.products) for s in art.sections)} picks, {len(art.sections)} sections")
+        if a.push:
+            try:
+                _push(i)
+            except Exception as e:  # noqa: BLE001
+                print(f"  FAILED push {i}: {e}", file=sys.stderr)
 
 
 def cmd_run(a) -> None:
@@ -279,6 +303,10 @@ def main(argv: list[str] | None = None) -> None:
         p.add_argument("ids", nargs="*")
         p.add_argument("--next", type=int, default=None)
         p.set_defaults(fn=fn)
+    p = sub.add_parser("import")
+    p.add_argument("ids", nargs="+")
+    p.add_argument("--push", action="store_true")
+    p.set_defaults(fn=cmd_import)
     p = sub.add_parser("push")
     p.add_argument("ids", nargs="*")
     p.add_argument("--all", action="store_true")
