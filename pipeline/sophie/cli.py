@@ -133,11 +133,12 @@ def cmd_push(a) -> None:
             print(f"  FAILED {i}: {e}", file=sys.stderr)
 
 
-def _release_old_photos(topic_id: str) -> None:
+def _release_old_photos(topic_id: str) -> int | None:
+    """Free the old draft's stock photo ids for reuse; return its WordPress post id so re-import updates that post."""
     try:
         old = store.load_draft(topic_id)
     except Exception:  # noqa: BLE001  (no earlier draft)
-        return
+        return None
     ids = {str(m.get("stock_id")) for m in [*old.media, *old.section_media.values(), *old.pick_media.values()]
            if m.get("stock_id")}
     if ids:
@@ -145,6 +146,7 @@ def _release_old_photos(topic_id: str) -> None:
         used = state.setdefault("photos", {}).setdefault("used_pexels_ids", [])
         state["photos"]["used_pexels_ids"] = [x for x in used if str(x) not in ids]
         store.save_state(state)
+    return old.wp_id
 
 
 def cmd_import(a) -> None:
@@ -159,8 +161,10 @@ def cmd_import(a) -> None:
         issues = quality.lint(art, int(t.get("items", 20)), post_format(t))
         for x in issues:
             print(f"  lint {i}: {x}")
-        _release_old_photos(i)  # re-import fetches fresh photos; let the old ones be picked again if they still fit
-        d = Draft(topic_id=i, article=art, edit_summary="Hand-written (no API)", created_at=store.now_iso())
+        # Re-import fetches fresh photos (old ones may be picked again if they still fit) and updates the same post.
+        old_wp_id = _release_old_photos(i) or store.topic(i).get("wp_id")
+        d = Draft(topic_id=i, article=art, edit_summary="Hand-written (no API)", created_at=store.now_iso(),
+                  wp_id=old_wp_id)
         store.save_draft(d)
         store.mark(i, drafted_at=d.created_at, slug=art.slug)
         print(f"  imported {i}: {sum(len(s.products) for s in art.sections)} picks, {len(art.sections)} sections")

@@ -16,6 +16,7 @@ class ProductPick(BaseModel):
     price_hint: str = Field(description="Typical price band, e.g. '$25-$40'. Empty string if unsure.")
     catalog_id: str = Field(description="id of an item from the curated catalog if you used one, else empty string.")
     photo_query: str = Field(description="2-4 words to find a free stock photo of this kind of item, e.g. 'brass candle holders', 'linen throw pillow'. Generic item words, no brands.")
+    photo_id: str = ""  # hand-picked stock photo ("pb123" = Pixabay 123), or "none" for no photo
     skip_if: str = Field(description="One short, honest catch: who should skip it or what to watch for, e.g. 'Skip if she has a nickel allergy' or 'Runs small; size up'.")
 
 
@@ -31,6 +32,7 @@ class Section(BaseModel):
     body_md: str = Field(description="Markdown body: short paragraphs, optional bullet lists. No headings inside.")
     products: list[ProductPick] = Field(description="Products featured in this section, in reading order. Empty for non-product sections.")
     photo_query: str = Field(description="Ideas posts only: a 2-5 word stock-photo search that shows this idea, e.g. 'green kitchen open shelves'. Scenes, no brands. Empty string for gift-guide posts.")
+    photo_id: str = ""  # hand-picked stock photo ("pb123" = Pixabay 123), or "none" for no photo
     image_prompt: str = Field(description="Ideas posts only: a 25-60 word prompt for an AI image that shows exactly this idea in a real-looking room: the space, colors, materials, key pieces, camera angle and light. No text, logos, brand names or faces. Empty string for gift-guide posts.")
 
 

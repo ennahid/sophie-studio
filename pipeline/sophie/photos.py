@@ -123,13 +123,26 @@ def _pixabay(query: str, used: set[str], orientation: str) -> dict | None:
     return None
 
 
+def _pixabay_by_id(pid: str) -> dict | None:
+    r = requests.get(PIXABAY, timeout=30, params={"key": settings.pixabay_key, "id": pid.removeprefix("pb")})
+    r.raise_for_status()
+    hits = r.json().get("hits", [])
+    if not hits:
+        return None
+    h = hits[0]
+    return {"id": f"pb{h['id']}", "src": h["largeImageURL"], "alt": (h.get("tags") or "").replace(",", ""),
+            "author": h["user"], "author_url": f"https://pixabay.com/users/{h['user']}-{h['user_id']}/",
+            "page": h["pageURL"], "site": "Pixabay"}
+
+
 def _search(query: str, used: set[str], orientation: str = "landscape") -> dict | None:
     return (_pexels if settings.pexels_key else _pixabay)(query, used, orientation)
 
 
-def _one(wp, q: str, used: set[str], name: str, orientation: str, alt_hint: str = "") -> dict | None:
+def _one(wp, q: str, used: set[str], name: str, orientation: str, alt_hint: str = "", pin: str = "") -> dict | None:
+    """pin: a hand-picked Pixabay id ("pb123" or the page URL's number) that skips the search."""
     try:
-        p = _search(q, used, orientation)
+        p = _pixabay_by_id(pin) if pin and settings.pixabay_key else _search(q, used, orientation)
         if not p:
             return None
         img = requests.get(p["src"], timeout=60)
@@ -182,8 +195,10 @@ def fetch_for_sections(wp, sections: list, slug: str) -> dict[int, dict]:
     state, used = _used()
     out: dict[int, dict] = {}
     for i, s in enumerate(sections):
-        if s.photo_query.strip():
-            m = _one(wp, s.photo_query, used, f"{slug}-idea-{i + 1}", "portrait", alt_hint=re.sub(r"^\d+\.\s*", "", s.heading))
+        pin = s.photo_id.strip()
+        if pin.lower() != "none" and (s.photo_query.strip() or pin):
+            m = _one(wp, s.photo_query, used, f"{slug}-idea-{i + 1}", "portrait",
+                     alt_hint=re.sub(r"^\d+\.\s*", "", s.heading), pin=pin)
             if m:
                 out[i] = m
     _save_used(state, used)
@@ -201,7 +216,10 @@ def fetch_for_picks(wp, sections: list, slug: str) -> dict[int, dict]:
         for pick in s.products:
             n += 1
             q = (pick.photo_query or pick.name).strip()
-            m = _one(wp, q, used, f"{slug}-pick-{n}", "landscape", alt_hint=pick.name)
+            pin = pick.photo_id.strip()
+            if pin.lower() == "none":
+                continue
+            m = _one(wp, q, used, f"{slug}-pick-{n}", "landscape", alt_hint=pick.name, pin=pin)
             if m:
                 # Plain-text credit for the card caption (the media library keeps the linked one).
                 m["credit"] = re.sub(r"<[^>]+>", "", m["credit"])
