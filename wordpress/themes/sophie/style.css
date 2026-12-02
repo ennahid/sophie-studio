@@ -180,7 +180,7 @@ a.kicker:hover { color: var(--cocoa); }
 .rank-math-breadcrumb a:hover { color: var(--rose-ink); }
 .page-head .rank-math-breadcrumb { margin-bottom: 18px; }
 .entry-hero { margin: 0 0 30px; }
-.entry-hero img { width: 100%; border-radius: var(--radius); display: block; }
+.entry-hero img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); display: block; }
 .entry-hero figcaption, .entry-content figcaption { font-size: 12.5px; color: var(--muted); text-align: center; margin-top: 6px; }
 
 /* Reading column: long posts with in-content ads, so generous spacing and short measures. */
@@ -215,7 +215,16 @@ a.kicker:hover { color: var(--cocoa); }
 .entry-content .sophie-look { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--blush); border-radius: 10px; padding: 14px 18px; }
 .entry-content .sophie-look .sophie-look-h { font: 500 12px/1.4 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--rose-ink); margin-bottom: 6px; }
 .entry-content .sophie-look li { font-size: 16px; }
-.entry-content .sophie-idea-photo img { border-radius: var(--radius); max-width: 600px; }
+/* Every photo of a kind has the same shape, whatever the source image's ratio: cropped, never stretched. */
+.entry-content .sophie-idea-photo img { width: 100%; max-width: 480px; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: var(--radius); margin: 0 auto; display: block; }
+.entry-content .sophie-product-photo img { width: 100%; height: auto; max-height: none; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; display: block; }
+.entry-content .sophie-product-photo { margin: 0 0 14px; }
+@media (min-width: 700px) {
+  .entry-content .sophie-product.has-photo { display: grid; grid-template-columns: 240px 1fr; column-gap: 24px; align-items: start; }
+  .entry-content .sophie-product.has-photo .sophie-product-photo { grid-row: 1 / span 5; margin: 0; }
+  .entry-content .sophie-product.has-photo .sophie-product-photo img { aspect-ratio: 1 / 1; }
+  .entry-content .sophie-product.has-photo > :not(figure) { grid-column: 2; }
+}
 .entry-content .sophie-compare th { background: var(--blush-50); color: var(--cocoa); font-weight: 600; }
 
 .entry-footer { margin-top: 40px; }
