@@ -13,5 +13,6 @@ A small classic WordPress theme for the blog, kept in the repo and mounted read-
 - **Posts**: a 740px reading column with a 320px sidebar on wide screens (`single.php`, `sidebar.php`). Journey
   by Mediavine places in-content ads by itself and puts its sticky ad at the bottom of the sidebar. Widgets added
   under Appearance > Widgets > Post sidebar replace the default sidebar.
+- **Photos**: resized copies are saved as WebP (`functions.php`). After deploying this the first time, run `docker compose run --rm wpcli wp media regenerate --yes` once to convert existing photos. Idea photos are 2:3 on wide screens and square on phones.
 - **Pipeline boxes** (disclosure, Our top picks, Editor's take, Get the look, product cards) are restyled in the
   "Boxes the pipeline writes" section of `style.css`. Their class names come from `pipeline/sophie/render.py`.

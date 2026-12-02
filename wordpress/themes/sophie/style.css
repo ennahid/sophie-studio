@@ -340,3 +340,11 @@ h1, h2, h3, h4 { letter-spacing: 0; line-height: 1.25; }
 .entry-content strong { font-weight: 700; }
 .entry-content p.sophie-disclosure { max-width: none; }
 @media (max-width: 599px) { .entry-content { font-size: 18px; line-height: 1.75; } }
+
+/* Photos: a soft placeholder while they load, and square idea photos on phones to save scrolling. */
+.entry-content .sophie-idea-photo img, .entry-content .sophie-product-photo img, .entry-hero img, .card-media img { background: var(--blush-50); }
+@media (max-width: 599px) {
+  .entry-content .sophie-idea-photo img { aspect-ratio: 1 / 1; max-width: 100%; }
+  .entry-hero img { aspect-ratio: 4 / 3; }
+}
+

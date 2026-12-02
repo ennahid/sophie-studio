@@ -223,3 +223,18 @@ add_filter('get_the_excerpt', function ($text, $post) {
     $content = strip_shortcodes(excerpt_remove_blocks((string) $content));
     return wp_trim_words(wp_strip_all_tags($content), (int) apply_filters('excerpt_length', 22), '…');
 }, 9, 2);
+
+
+/**
+ * Smaller photos: resized copies WordPress makes are saved as WebP (much smaller than JPEG at the same
+ * quality); the uploaded original stays as it is. Existing photos get WebP copies after
+ * `wp media regenerate --yes`. Responsive srcset for photos inside posts is handled in
+ * mu-plugins/sophie-review-gate.php (pipeline side).
+ */
+add_filter('image_editor_output_format', function ($formats) {
+    $formats['image/jpeg'] = 'image/webp';
+    return $formats;
+});
+add_filter('wp_editor_set_quality', function ($quality, $mime) {
+    return $mime === 'image/webp' ? 78 : $quality;
+}, 10, 2);
