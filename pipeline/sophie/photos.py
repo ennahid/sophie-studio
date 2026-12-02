@@ -90,3 +90,23 @@ def fetch_for_sections(wp, sections: list, slug: str) -> dict[int, dict]:
                 out[i] = m
     _save_used(state, used)
     return out
+
+
+def fetch_for_picks(wp, sections: list, slug: str) -> dict[int, dict]:
+    """Product cards: a free Pexels photo of each kind of item (not the exact listing), keyed by card number."""
+    if not settings.pexels_key:
+        return {}
+    state, used = _used()
+    out: dict[int, dict] = {}
+    n = 0
+    for s in sections:
+        for pick in s.products:
+            n += 1
+            q = (pick.photo_query or pick.name).strip()
+            m = _one(wp, q, used, f"{slug}-pick-{n}", "landscape", alt_hint=pick.name)
+            if m:
+                # Plain-text credit for the card caption (the media library keeps the linked one).
+                m["credit"] = re.sub(r"<[^>]+>", "", m["credit"])
+                out[n] = m
+    _save_used(state, used)
+    return out

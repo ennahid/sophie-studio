@@ -7,6 +7,7 @@ import re
 import markdown as md
 
 from . import links, store
+from .config import settings
 from .models import Article, Draft
 
 AFFILIATE_DISCLOSURE = (
@@ -171,7 +172,8 @@ def render(d: Draft, *, review: bool = True, fmt: str = "picks") -> tuple[str, l
             price = (f'<span class="sophie-price">{html.escape(pick.price_hint)} (approx.)</span>'
                      if pick.price_hint and pick.store != "amazon" else "")
             store_name = "Amazon"
-            photo = d.product_media.get(pick.catalog_id or "")
+            photo = d.product_media.get(pick.catalog_id or "") or (
+                d.pick_media.get(n) if settings.product_photos == "stock" else None)
             card = (
                 '<div class="sophie-product' + (' has-photo' if photo else '') + '">'
                 + (_product_photo(photo, url) if photo else "")

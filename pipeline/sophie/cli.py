@@ -75,6 +75,9 @@ def _push(topic_id: str) -> None:
     if src == "pexels" and fmt == "ideas" and not d.section_media and settings.pexels_key:
         d.section_media = photos.fetch_for_sections(wp, d.article.sections, d.article.slug)
         store.save_draft(d)
+    if fmt == "picks" and settings.product_photos == "stock" and not d.pick_media and settings.pexels_key:
+        d.pick_media = photos.fetch_for_picks(wp, d.article.sections, d.article.slug)
+        store.save_draft(d)
     from . import product_images
     picks = [p for sec in d.article.sections for p in sec.products]
     d.product_media, photo_notes = product_images.ensure_uploaded(wp, picks, render.catalog_by_id())

@@ -31,6 +31,8 @@ class Settings:
     auto_publish: bool = field(default_factory=lambda: _env("AUTO_PUBLISH", "false").lower() in ("1", "true", "yes", "on"))
     pexels_key: str = field(default_factory=lambda: _env("PEXELS_API_KEY"))
     # AI images (Kie.ai). IMAGE_SOURCE: ai | pexels | none. Default: ai when KIE_API_KEY is set, else pexels if keyed.
+    # Photos on product cards: "stock" = a free Pexels photo of that kind of item (needs PEXELS_API_KEY), "off" = none.
+    product_photos: str = field(default_factory=lambda: _env("PRODUCT_PHOTOS", "stock").lower())
     kie_key: str = field(default_factory=lambda: _env("KIE_API_KEY"))
     image_model: str = field(default_factory=lambda: _env("KIE_IMAGE_MODEL", "z-image"))
     image_source_env: str = field(default_factory=lambda: _env("IMAGE_SOURCE").lower())

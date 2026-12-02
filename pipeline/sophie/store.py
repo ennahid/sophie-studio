@@ -118,5 +118,6 @@ def load_draft(topic_id: str) -> Draft:
         sec.setdefault("image_prompt", "")
         for pick in sec.get("products", []):
             pick.setdefault("skip_if", "")
+            pick.setdefault("photo_query", "")
             pick["store"] = "amazon"  # the site is Amazon-only since the ads-first switch
     return Draft.model_validate(raw)
