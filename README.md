@@ -83,7 +83,7 @@ the cheapest), `IMAGE_STYLE` sets the look added to every prompt, and `IMAGE_SOU
 ### Ads
 Posts are built for in-content ads: 1,600-2,400 words in plain paragraphs, one heading and image per idea, and no
 manual ad slots, because Journey/Mediavine place their own ads between paragraphs. When you're approved, add their
-ads.txt line and turn on a right sidebar for posts (Customize > Posts) for the sticky sidebar ad.
+ads.txt line. Posts already have a 320px sidebar on wide screens, where Journey puts its sticky sidebar ad. The look of the site lives in `wordpress/themes/sophie` (see its README).
 
 ### Model
 Default is `claude-sonnet-5-5` for both the draft and edit passes. Set `CLAUDE_MODEL=claude-opus-5-5` in `.env` for
@@ -118,7 +118,7 @@ nano .env    # add ANTHROPIC_API_KEY (and affiliate IDs when you have them)
 ```
 
 This installs Docker, opens only ports 22/80/443, and starts WordPress, MariaDB and Caddy (automatic
-HTTPS). It then installs the Kadence theme and Rank Math, creates the categories and draft
+HTTPS). It then activates the Sophie Studio theme (`wordpress/themes/sophie`) and installs Rank Math, creates the categories and draft
 About/Contact/Privacy/Disclosure pages, and creates the no-publish `pipeline` user with an application
 password. All generated passwords go into `.env`, which is never committed.
 
