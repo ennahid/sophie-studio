@@ -137,7 +137,7 @@ def _release_old_photos(topic_id: str) -> int | None:
     """Free the old draft's stock photo ids for reuse; return its WordPress post id so re-import updates that post."""
     try:
         old = store.load_draft(topic_id)
-    except Exception:  # noqa: BLE001  (no earlier draft)
+    except (Exception, SystemExit):  # noqa: BLE001  (no earlier draft: load_draft exits)
         return None
     ids = {str(m.get("stock_id")) for m in [*old.media, *old.section_media.values(), *old.pick_media.values()]
            if m.get("stock_id")}
