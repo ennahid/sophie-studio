@@ -10,6 +10,18 @@ import tempfile
 from pathlib import Path
 
 import requests
+from PIL import Image
+
+MAX_PX = 1200  # longest side; WordPress makes the smaller sizes phones load from this
+
+
+def shrink(data: bytes, max_px: int = MAX_PX, quality: int = 82) -> bytes:
+    """Resize to at most max_px on the longest side and re-save as a progressive JPEG."""
+    im = Image.open(io.BytesIO(data)).convert("RGB")
+    im.thumbnail((max_px, max_px), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=quality, optimize=True, progressive=True)
+    return buf.getvalue()
 
 from . import store
 from .config import settings
@@ -63,7 +75,7 @@ def _one(wp, q: str, used: set[str], name: str, orientation: str, alt_hint: str 
         alt = (alt_hint or p.get("alt") or q).strip()[:120]
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / (re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") + ".jpg")
-            path.write_bytes(img.content)
+            path.write_bytes(shrink(img.content))
             up = wp.upload(path, alt=alt)
         credit = (f'Photo: <a href="{p["author_url"]}" rel="nofollow noopener" target="_blank">{p["author"]}</a> '
                   f'on <a href="{p["page"]}" rel="nofollow noopener" target="_blank">{p["site"]}</a>')

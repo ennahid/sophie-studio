@@ -70,7 +70,7 @@ def catalog_by_id() -> dict[str, dict]:
 def _product_photo(m: dict, href: str) -> str:
     return (
         f'<figure class="sophie-product-photo"><a href="{html.escape(href)}" target="_blank" rel="sponsored nofollow noopener">'
-        f'<img src="{html.escape(m["url"])}" alt="{html.escape(m["alt"])}" loading="lazy"/></a>'
+        f'<img class="wp-image-{int(m["id"])}" src="{html.escape(m["url"])}" alt="{html.escape(m["alt"])}" loading="lazy"/></a>'
         f'<figcaption>{html.escape(m["credit"])}</figcaption></figure>'
     )
 
@@ -83,7 +83,7 @@ def _idea_image(m: dict, pin_desc: str) -> str:
     # Plain HTML (not a core image block) so the Pinterest attributes survive the block editor.
     return (
         '<!-- wp:html -->\n<figure class="sophie-idea-photo">'
-        f'<img src="{html.escape(m["url"])}" alt="{html.escape(m["alt"])}" loading="lazy"{_pin_attrs(pin_desc)}/>'
+        f'<img class="wp-image-{int(m["id"])}" src="{html.escape(m["url"])}" alt="{html.escape(m["alt"])}" loading="lazy"{_pin_attrs(pin_desc)}/>'
         f'<figcaption>{m["credit"]}</figcaption></figure>\n<!-- /wp:html -->'
     )
 

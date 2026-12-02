@@ -102,9 +102,8 @@ def generate(jobs: list[tuple[str, str, list[str]]], timeout_s: int = 600) -> di
                     url = json.loads(data.get("resultJson") or "{}").get("resultUrls", [None])[0]
                     img = requests.get(url, timeout=120)
                     img.raise_for_status()
-                    buf = io.BytesIO()
-                    Image.open(io.BytesIO(img.content)).convert("RGB").save(buf, "JPEG", quality=84, optimize=True, progressive=True)
-                    out[key] = buf.getvalue()
+                    from .photos import shrink
+                    out[key] = shrink(img.content)
                     _log(data.get("model") or settings.image_model, float(data.get("creditsConsumed") or 0), key)
                 except (requests.RequestException, ValueError, OSError, TypeError) as e:
                     print(f"    image '{key}' download failed: {e}", file=sys.stderr)
