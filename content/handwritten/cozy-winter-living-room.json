@@ -16,7 +16,7 @@
      "search_query": "washable runner rug 2.5 x 8 neutral",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "runner rug hallway",
+     "photo_query": "hallway runner rug",
      "skip_if": ""
     }
    ],
@@ -34,11 +34,11 @@
      "search_query": "rubber boot tray 30 inch",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "boot tray entryway",
+     "photo_query": "winter boots",
      "skip_if": ""
     }
    ],
-   "photo_query": "boots tray entryway winter",
+   "photo_query": "entryway boots",
    "image_prompt": "A front hall in winter with a black rubber boot tray filled with grey river stones holding two pairs of snow boots, a small wooden bench and a woven basket, warm lamp light"
   },
   {
@@ -52,11 +52,11 @@
      "search_query": "wooden peg coat rack wall mounted",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "wooden coat rack wall",
+     "photo_query": "wooden coat rack",
      "skip_if": ""
     }
    ],
-   "photo_query": "wooden coat rack scarves",
+   "photo_query": "coat rack",
    "image_prompt": "A white wall with a natural oak peg rail holding a camel wool coat and two chunky cream knit scarves, morning light, minimalist Scandinavian entry"
   },
   {
@@ -70,18 +70,18 @@
      "search_query": "large arched wall mirror gold metal frame",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "arched mirror living room",
+     "photo_query": "arched mirror",
      "skip_if": ""
     }
    ],
-   "photo_query": "arched mirror living room",
+   "photo_query": "arched mirror",
    "image_prompt": "A living room in winter with a tall brass arched mirror reflecting a bright window, a cream sofa below, pale afternoon light filling the room"
   },
   {
    "heading": "5. Paint One Wall a Warm, Muddy Color",
    "body_md": "Cool gray walls feel colder when the sky is gray too. Repainting just the wall behind the sofa in a muddy terracotta, olive or mushroom shade warms the whole room without the commitment of doing all four.\n\nTest three sample pots on the actual wall and look at them at 4 p.m., when winter light is at its weakest. Eggshell finish hides dents better than matte.\n\nThe catch: deep colors need two coats plus a primer if you are going over white. Budget a full weekend.",
    "products": [],
-   "photo_query": "terracotta painted living room wall",
+   "photo_query": "terracotta wall",
    "image_prompt": "A living room with one wall painted muddy terracotta behind a linen sofa, wool throw, ceramic lamp, soft late-afternoon winter light"
   },
   {
@@ -95,11 +95,11 @@
      "search_query": "wood picture frames 11x14 set of 3",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "wood picture frames wall",
+     "photo_query": "wall picture frames",
      "skip_if": ""
     }
    ],
-   "photo_query": "art above sofa warm tones",
+   "photo_query": "sofa wall art",
    "image_prompt": "Three vintage landscape prints in oak frames hung low above a rust velvet sofa, warm lamp light, cozy winter living room"
   },
   {
@@ -113,25 +113,25 @@
      "search_query": "battery picture light brass remote",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "picture light art wall",
+     "photo_query": "framed painting",
      "skip_if": ""
     }
    ],
-   "photo_query": "picture light over painting",
+   "photo_query": "gallery wall painting",
    "image_prompt": "A brass picture light glowing over an oil painting of a winter landscape on a dark green wall, evening, warm light"
   },
   {
    "heading": "8. Try Plaster-Look Paint for Texture",
    "body_md": "Flat walls bounce light harshly. A lime-wash or plaster-effect paint gives a soft, cloudy texture that looks warmer under lamps and hides imperfections in older walls.\n\nIt goes on with a wide brush in crisscross strokes, so it is very forgiving for beginners. Warm whites and sandy beiges are the safest first try.\n\nThe catch: lime wash needs a mineral-friendly primer on painted walls, and it can rub off slightly on light clothing for a few days.",
    "products": [],
-   "photo_query": "limewash wall texture living room",
+   "photo_query": "plaster wall living room",
    "image_prompt": "A living room wall with soft sand-colored limewash texture, a wooden bench, dried pampas grass in a vase, warm side light"
   },
   {
    "heading": "9. Pull the Furniture Away From the Walls",
    "body_md": "Pushing every piece against the walls leaves a cold empty middle. Floating the sofa a foot or two out, with a console or low shelf behind it, creates a smaller conversation zone that feels sheltered.\n\nAim for seating within about 8 feet of each other so people can talk without raising their voices.\n\nThe catch: this eats floor space. In small rooms, try just angling one armchair toward the sofa instead.",
    "products": [],
-   "photo_query": "cozy living room seating arrangement",
+   "photo_query": "cozy living room",
    "image_prompt": "A cozy living room with a sofa floated away from the wall, two armchairs facing it, a round coffee table and a wool rug, evening lamp light"
   },
   {
@@ -145,7 +145,7 @@
      "search_query": "boucle accent chair",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "boucle armchair",
+     "photo_query": "cream armchair",
      "skip_if": ""
     },
     {
@@ -159,7 +159,7 @@
      "skip_if": ""
     }
    ],
-   "photo_query": "reading chair by window",
+   "photo_query": "window reading chair",
    "image_prompt": "A cream boucle armchair beside a frosty window with a knit throw, a small round wooden side table with a mug, soft winter daylight"
   },
   {
@@ -173,11 +173,11 @@
      "search_query": "stretch sofa slipcover separate cushion covers",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "sofa slipcover",
+     "photo_query": "linen sofa",
      "skip_if": ""
     }
    ],
-   "photo_query": "oatmeal sofa slipcover living room",
+   "photo_query": "beige sofa",
    "image_prompt": "A three-seat sofa with an oatmeal slipcover, rust and cream pillows, a chunky knit throw over the arm, winter afternoon light"
   },
   {
@@ -191,11 +191,11 @@
      "search_query": "large storage ottoman upholstered",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "storage ottoman living room",
+     "photo_query": "living room ottoman",
      "skip_if": ""
     }
    ],
-   "photo_query": "storage ottoman blankets",
+   "photo_query": "pouf ottoman",
    "image_prompt": "A large linen storage ottoman with its lid open showing folded wool throws, in front of a sofa, cozy winter living room"
   },
   {
@@ -209,11 +209,11 @@
      "search_query": "jute area rug 8x10",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "jute rug living room",
+     "photo_query": "jute rug",
      "skip_if": ""
     }
    ],
-   "photo_query": "layered rugs living room",
+   "photo_query": "living room rug",
    "image_prompt": "A living room floor with a large natural jute rug and a smaller faded red vintage-style wool rug layered on top, sofa legs, warm light"
   },
   {
@@ -237,11 +237,11 @@
      "search_query": "waffle weave cotton throw blanket",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "waffle blanket sofa",
+     "photo_query": "sofa blanket",
      "skip_if": ""
     }
    ],
-   "photo_query": "throw blankets sofa winter",
+   "photo_query": "sofa throw blanket",
    "image_prompt": "A sofa with three throws in cream chunky knit, camel wool and rust waffle cotton, winter living room, soft natural light"
   },
   {
@@ -255,11 +255,11 @@
      "search_query": "velvet throw pillow covers 20x20",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "velvet pillows sofa",
+     "photo_query": "velvet cushion",
      "skip_if": ""
     }
    ],
-   "photo_query": "velvet pillows sofa winter",
+   "photo_query": "sofa cushions",
    "image_prompt": "Velvet pillows in rust, forest green and mustard on a cream linen sofa, a wool throw, warm winter living room"
   },
   {
@@ -273,11 +273,11 @@
      "search_query": "velvet thermal lined curtains",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "velvet curtains living room",
+     "photo_query": "velvet curtains",
      "skip_if": ""
     }
    ],
-   "photo_query": "velvet curtains living room",
+   "photo_query": "velvet curtains",
    "image_prompt": "Floor-length moss green velvet curtains framing a window in a cozy living room at dusk, a lamp glowing, warm light"
   },
   {
@@ -291,11 +291,11 @@
      "search_query": "faux sheepskin rug white 2x3",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "sheepskin chair",
+     "photo_query": "chair sheepskin",
      "skip_if": ""
     }
    ],
-   "photo_query": "sheepskin on wooden chair",
+   "photo_query": "sheepskin rug",
    "image_prompt": "A white faux sheepskin draped over a wooden spindle chair beside a fireplace, winter evening, warm light"
   },
   {
@@ -309,11 +309,11 @@
      "search_query": "large wooden serving tray handles",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "wooden tray coffee table",
+     "photo_query": "coffee table tray",
      "skip_if": ""
     }
    ],
-   "photo_query": "coffee table tray styling",
+   "photo_query": "wooden tray",
    "image_prompt": "A round wooden coffee table with a large walnut tray holding a candle, two stacked art books and a small vase of dried eucalyptus, cozy living room"
   },
   {
@@ -327,18 +327,18 @@
      "search_query": "snake plant indoor live ceramic pot",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "snake plant living room",
+     "photo_query": "snake plant",
      "skip_if": ""
     }
    ],
-   "photo_query": "winter houseplants living room",
+   "photo_query": "living room houseplants",
    "image_prompt": "A group of snake plant, pothos and ZZ plant in terracotta pots on a wooden plant stand by a window, winter light, cozy living room"
   },
   {
    "heading": "20. Fill a Shelf With Books by Color",
    "body_md": "Bookshelves read as cozy when they look lived in. Group spines in warm color runs, mix in a few objects like ceramics or a framed photo, and leave a little empty space on each shelf.\n\nTop a horizontal stack with a small candle or a brass bookend. Lean some books, stack others horizontally. It breaks up the straight lines.\n\nThe catch: color sorting makes books harder to find. If you actually reread, sort by author and only style the top shelf.",
    "products": [],
-   "photo_query": "bookshelf styling cozy",
+   "photo_query": "cozy bookshelf",
    "image_prompt": "A wooden bookshelf with books grouped by warm colors, small ceramic vases, a framed photo and a trailing plant, warm lamp light"
   },
   {
@@ -352,11 +352,11 @@
      "search_query": "tall ceramic vase 16 inch",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "ceramic vase branches",
+     "photo_query": "vase branches",
      "skip_if": ""
     }
    ],
-   "photo_query": "branches in vase winter",
+   "photo_query": "ceramic vase",
    "image_prompt": "Bare winter branches and eucalyptus in a tall cream ceramic vase on a wooden console table, soft daylight"
   },
   {
@@ -370,11 +370,11 @@
      "search_query": "linen shade floor lamp",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "floor lamp living room",
+     "photo_query": "living room floor lamp",
      "skip_if": ""
     }
    ],
-   "photo_query": "layered lighting living room",
+   "photo_query": "living room lamp",
    "image_prompt": "A cozy living room at night lit by a linen floor lamp, a ceramic table lamp and candles, warm golden light, no overhead light on"
   },
   {
@@ -388,11 +388,11 @@
      "search_query": "dimmable led bulbs 2700k a19 6 pack",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "warm light bulb",
+     "photo_query": "edison light bulb",
      "skip_if": ""
     }
    ],
-   "photo_query": "warm light bulb lamp",
+   "photo_query": "edison bulb",
    "image_prompt": "A ceramic table lamp with a warm 2700K glow on a side table beside a sofa, winter evening, cozy"
   },
   {
@@ -406,11 +406,11 @@
      "search_query": "flameless pillar candles timer real wax",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "candles windowsill",
+     "photo_query": "windowsill candles",
      "skip_if": ""
     }
    ],
-   "photo_query": "candles on windowsill winter",
+   "photo_query": "winter candles",
    "image_prompt": "Three ivory pillar candles glowing on a wooden windowsill with frost on the glass, winter evening, warm light"
   },
   {
@@ -424,11 +424,11 @@
      "search_query": "warm white copper fairy lights timer battery",
      "price_hint": "",
      "catalog_id": "",
-     "photo_query": "fairy lights lantern",
+     "photo_query": "lantern fairy lights",
      "skip_if": ""
     }
    ],
-   "photo_query": "fairy lights in lantern",
+   "photo_query": "lantern lights",
    "image_prompt": "Warm white copper fairy lights coiled inside a large glass lantern on a wooden floor beside a sofa, winter evening, cozy glow"
   }
  ],

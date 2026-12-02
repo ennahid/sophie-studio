@@ -16,7 +16,7 @@
      "search_query": "mulberry silk scrunchies set",
      "price_hint": "$12-$20",
      "catalog_id": "",
-     "photo_query": "silk scrunchies",
+     "photo_query": "scrunchies",
      "skip_if": "Skip it for anyone with very short hair."
     },
     {
@@ -26,7 +26,7 @@
      "search_query": "pimple patches cute case",
      "price_hint": "$10-$15",
      "catalog_id": "",
-     "photo_query": "skincare gift",
+     "photo_query": "skincare",
      "skip_if": "Feels too practical as a solo gift, so pair it with something pretty."
     },
     {
@@ -46,7 +46,7 @@
      "search_query": "heart trinket dish ceramic",
      "price_hint": "$10-$18",
      "catalog_id": "",
-     "photo_query": "trinket dish jewelry",
+     "photo_query": "jewelry dish",
      "skip_if": "Breaks if dropped on tile, so wrap it well if you ship it."
     },
     {
@@ -66,7 +66,7 @@
      "search_query": "novelty socks women gift",
      "price_hint": "$12-$18",
      "catalog_id": "",
-     "photo_query": "cozy socks",
+     "photo_query": "wool socks",
      "skip_if": "Sizes run small on most packs, so go up if she wears a 9 or bigger."
     }
    ],
@@ -104,7 +104,7 @@
      "search_query": "matching best friend mugs",
      "price_hint": "$18-$28",
      "catalog_id": "",
-     "photo_query": "matching mugs",
+     "photo_query": "coffee mugs",
      "skip_if": "Ceramic can break in the mail, so choose sellers that ship with foam."
     },
     {
@@ -114,7 +114,7 @@
      "search_query": "pressed flower phone case",
      "price_hint": "$15-$25",
      "catalog_id": "",
-     "photo_query": "flower phone case",
+     "photo_query": "phone case",
      "skip_if": "Check the exact phone model before buying; cases are not cross-compatible."
     },
     {
@@ -152,7 +152,7 @@
      "search_query": "acrylic stemless champagne flutes set",
      "price_hint": "$15-$25",
      "catalog_id": "",
-     "photo_query": "champagne glasses brunch",
+     "photo_query": "champagne glasses",
      "skip_if": "They feel lightweight, so not the pick for a formal dinner."
     },
     {
@@ -172,7 +172,7 @@
      "search_query": "conversation card game friends",
      "price_hint": "$15-$25",
      "catalog_id": "",
-     "photo_query": "card game friends",
+     "photo_query": "playing cards",
      "skip_if": "Some decks are spicy; read reviews if the group includes coworkers."
     },
     {
@@ -182,7 +182,7 @@
      "search_query": "heart ice cube mold silicone",
      "price_hint": "$8-$14",
      "catalog_id": "",
-     "photo_query": "heart ice cubes",
+     "photo_query": "ice cubes",
      "skip_if": "Large molds take a full day to freeze, so make them the night before."
     },
     {
@@ -202,7 +202,7 @@
      "search_query": "pink party napkins straws set",
      "price_hint": "$10-$15",
      "catalog_id": "",
-     "photo_query": "pink party table",
+     "photo_query": "party table",
      "skip_if": "Single-use, so skip it if your group is trying to cut waste."
     }
    ],
@@ -220,7 +220,7 @@
      "search_query": "engraved tumbler personalized women",
      "price_hint": "$20-$30",
      "catalog_id": "",
-     "photo_query": "personalized tumbler",
+     "photo_query": "tumbler cup",
      "skip_if": "Engraving can add a few days to delivery; order early."
     },
     {
@@ -230,7 +230,7 @@
      "search_query": "small jewelry travel case",
      "price_hint": "$15-$25",
      "catalog_id": "",
-     "photo_query": "jewelry box travel",
+     "photo_query": "jewelry box",
      "skip_if": "Too small for chunky necklaces."
     },
     {
@@ -260,7 +260,7 @@
      "search_query": "heart candle jar gift",
      "price_hint": "$15-$25",
      "catalog_id": "",
-     "photo_query": "candle gift",
+     "photo_query": "candle",
      "skip_if": "Skip scented picks for friends with migraines or allergies."
     },
     {
@@ -270,7 +270,7 @@
      "search_query": "birth flower necklace personalized",
      "price_hint": "$20-$30",
      "catalog_id": "",
-     "photo_query": "flower necklace",
+     "photo_query": "necklace",
      "skip_if": "Plated chains can tarnish; store it dry and away from perfume."
     },
     {

@@ -46,16 +46,78 @@ def _pexels(query: str, used: set[str], orientation: str) -> dict | None:
     return None
 
 
-def _pixabay(query: str, used: set[str], orientation: str) -> dict | None:
+_STOP = {"a", "an", "and", "the", "of", "on", "in", "with", "for", "to", "at", "by", "set", "cozy", "photo",
+         "styled", "small", "large", "big", "little", "modern", "cute", "pretty", "simple", "home", "decor"}
+_PEOPLE = {"woman", "women", "man", "men", "girl", "boy", "person", "people", "portrait", "model", "child",
+           "children", "kid", "baby", "face", "lady", "female", "male", "beauty", "fashion"}
+
+
+# Words that mean something else on their own ("cream" -> ice cream, "case" -> suitcase); never searched alone.
+_AMBIGUOUS = {"cream", "light", "lights", "case", "list", "box", "mask", "art", "dish", "table", "glasses", "set", "board",
+              "cup", "game", "tray", "frame", "frames", "wall", "room", "plant", "bulb", "gift"}
+
+
+def _words(text: str) -> list[str]:
+    return [w for w in re.findall(r"[a-z]+", text.lower()) if w not in _STOP and len(w) > 2]
+
+
+def _stem(w: str) -> str:
+    return w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+
+
+def _relevance(query: str, tags: str) -> float:
+    """How well a Pixabay hit's tags match the query. The last word is the thing itself ("hand cream",
+    "boot tray"): a hit whose tags never mention it scores 0 and is skipped. People shots lose points
+    unless the query asks for them, because Pixabay ranks models and portraits high for almost anything."""
+    q = _words(query)
+    if not q:
+        return 1.0
+    raw = re.findall(r"[a-z]+", tags.lower())
+    tag_words = set(raw) | {_stem(w) for w in raw}
+    tag_text = " " + " ".join(re.findall(r"[a-z]+", tags.lower())) + " "
+    head = _stem(q[-1])
+    if head not in tag_words and q[-1] not in tag_words:
+        return 0.0
+    score = 2.0 + sum(1 for w in q[:-1] if _stem(w) in tag_words)
+    if len(q) >= 2 and f" {q[-2]} {q[-1]} " in tag_text:
+        score += 2  # exact two-word tag such as "hand cream"
+    if (tag_words & _PEOPLE) and not (set(q) & _PEOPLE):
+        score -= 2.5
+    return score
+
+
+def _pixabay_hits(query: str, orientation: str) -> list[dict]:
     r = requests.get(PIXABAY, timeout=30, params={
-        "key": settings.pixabay_key, "q": query[:100], "image_type": "photo", "safesearch": "true", "per_page": 20,
+        "key": settings.pixabay_key, "q": query[:100], "image_type": "photo", "safesearch": "true", "per_page": 50,
         "orientation": "horizontal" if orientation == "landscape" else "vertical", "min_width": 1000,
     })
     r.raise_for_status()
-    for h in r.json().get("hits", []):
-        pid = f"pb{h['id']}"
-        if pid not in used:
-            return {"id": pid, "src": h["largeImageURL"], "alt": (h.get("tags") or "").replace(",", ""),
+    return r.json().get("hits", [])
+
+
+def _pixabay(query: str, used: set[str], orientation: str) -> dict | None:
+    """Best unused hit by tag relevance. Tries the full query, then shorter tails of it ("chunky knit throw"
+    -> "knit throw" -> "throw"); returns None rather than a photo of the wrong thing."""
+    words = _words(query)
+    tries = [query] + [" ".join(words[i:]) for i in range(1, len(words))] if words else [query]
+    tries = [q for q in tries if len(q.split()) > 1 or q not in _AMBIGUOUS]
+    seen: set[str] = set()
+    for q in tries:
+        if not q or q in seen:
+            continue
+        seen.add(q)
+        best, best_score = None, 0.0
+        for h in _pixabay_hits(q, orientation):
+            pid = f"pb{h['id']}"
+            if pid in used:
+                continue
+            sc = _relevance(query if q == query else q, h.get("tags") or "")
+            if sc > best_score:
+                best, best_score = h, sc
+        need = 3.0 if len(_words(q)) > 1 else 2.0  # multi-word: the item plus at least one describing word
+        if best is not None and best_score >= need:
+            h = best
+            return {"id": f"pb{h['id']}", "src": h["largeImageURL"], "alt": (h.get("tags") or "").replace(",", ""),
                     "author": h["user"], "author_url": f"https://pixabay.com/users/{h['user']}-{h['user_id']}/",
                     "page": h["pageURL"], "site": "Pixabay"}
     return None

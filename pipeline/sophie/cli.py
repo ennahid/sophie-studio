@@ -133,6 +133,20 @@ def cmd_push(a) -> None:
             print(f"  FAILED {i}: {e}", file=sys.stderr)
 
 
+def _release_old_photos(topic_id: str) -> None:
+    try:
+        old = store.load_draft(topic_id)
+    except Exception:  # noqa: BLE001  (no earlier draft)
+        return
+    ids = {str(m.get("stock_id")) for m in [*old.media, *old.section_media.values(), *old.pick_media.values()]
+           if m.get("stock_id")}
+    if ids:
+        state = store.load_state()
+        used = state.setdefault("photos", {}).setdefault("used_pexels_ids", [])
+        state["photos"]["used_pexels_ids"] = [x for x in used if str(x) not in ids]
+        store.save_state(state)
+
+
 def cmd_import(a) -> None:
     """Load hand-written posts from content/handwritten/<id>.json (Article JSON): no API calls."""
     from . import quality
@@ -145,6 +159,7 @@ def cmd_import(a) -> None:
         issues = quality.lint(art, int(t.get("items", 20)), post_format(t))
         for x in issues:
             print(f"  lint {i}: {x}")
+        _release_old_photos(i)  # re-import fetches fresh photos; let the old ones be picked again if they still fit
         d = Draft(topic_id=i, article=art, edit_summary="Hand-written (no API)", created_at=store.now_iso())
         store.save_draft(d)
         store.mark(i, drafted_at=d.created_at, slug=art.slug)
