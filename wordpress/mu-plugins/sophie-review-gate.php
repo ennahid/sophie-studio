@@ -153,3 +153,22 @@ add_action('transition_post_status', function ($new, $old, $post) {
         }
     }
 }, 10, 3);
+
+
+/**
+ * Responsive photos: give pipeline photos (idea + product card) the wp-image-{id} class so WordPress adds
+ * srcset/sizes and phones download a smaller file. New posts already have it; this covers older ones.
+ */
+add_filter('the_content', function ($content) {
+    if (strpos($content, 'sophie-idea-photo') === false && strpos($content, 'sophie-product-photo') === false) {
+        return $content;
+    }
+    return preg_replace_callback(
+        '#(<figure class="sophie-(?:idea|product)-photo"[^>]*>(?:\s*<a [^>]*>)?\s*)<img (?![^>]*wp-image-)([^>]*?)src="([^"]+)"#',
+        function ($m) {
+            $id = attachment_url_to_postid($m[3]);
+            return $id ? $m[1] . '<img class="wp-image-' . (int) $id . '" ' . $m[2] . 'src="' . $m[3] . '"' : $m[0];
+        },
+        $content
+    );
+}, 11);

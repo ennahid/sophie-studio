@@ -57,6 +57,10 @@ def ensure_uploaded(wp, picks: list, catalog: dict[str, dict]) -> tuple[dict[str
             try:
                 with tempfile.TemporaryDirectory() as tmp:
                     path = _local_or_download(item["image"], Path(tmp), cid)
+                    from .photos import shrink
+                    small = Path(tmp) / (path.stem + "-web.jpg")
+                    small.write_bytes(shrink(path.read_bytes()))
+                    path = small
                     up = wp.upload(path, alt=item.get("name") or pick.name)
                 wp.set_caption(up["id"], credit)
                 done[key] = {"id": up["id"], "url": up["source_url"], "credit": credit}
