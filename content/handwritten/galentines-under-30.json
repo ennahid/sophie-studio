@@ -120,7 +120,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "phone case",
-     "skip_if": "Check the exact phone model before buying; cases are not cross-compatible."
+     "skip_if": "Check the exact phone model before buying; cases are not cross-compatible.",
+     "photo_id": "none"
     },
     {
      "name": "Sheet mask variety pack",

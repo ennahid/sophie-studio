@@ -217,7 +217,8 @@
      "price_hint": "$12-$22",
      "catalog_id": "",
      "photo_query": "friendship bracelets",
-     "skip_if": "Takes some patience to learn; show them one pattern to start."
+     "skip_if": "Takes some patience to learn; show them one pattern to start.",
+     "photo_id": "none"
     },
     {
      "name": "Mini waffle maker with heart plates",

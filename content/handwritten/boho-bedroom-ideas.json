@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "linen bed terracotta",
-   "image_prompt": "A boho bedroom with a bed made in rumpled terracotta and oatmeal washed linen bedding, rattan headboard, plants and warm morning light"
+   "image_prompt": "A boho bedroom with a bed made in rumpled terracotta and oatmeal washed linen bedding, rattan headboard, plants and warm morning light",
+   "photo_id": "pb10509569"
   },
   {
    "heading": "2. Pile On Pillows in Mixed Patterns",
@@ -75,7 +76,8 @@
     }
    ],
    "photo_query": "rattan headboard",
-   "image_prompt": "A natural rattan headboard behind a bed with linen bedding and boho pillows, a plant beside it and warm morning light"
+   "image_prompt": "A natural rattan headboard behind a bed with linen bedding and boho pillows, a plant beside it and warm morning light",
+   "photo_id": "none"
   },
   {
    "heading": "5. Hang a Canopy or Sheer Curtain Above the Bed",
@@ -93,7 +95,8 @@
     }
    ],
    "photo_query": "bed canopy",
-   "image_prompt": "A bed with a soft cream sheer canopy draped from the ceiling, linen bedding, boho bedroom, soft morning light"
+   "image_prompt": "A bed with a soft cream sheer canopy draped from the ceiling, linen bedding, boho bedroom, soft morning light",
+   "photo_id": "pb2446534"
   },
   {
    "heading": "6. Hang a Macrame Wall Piece Above the Bed",
@@ -111,7 +114,8 @@
     }
    ],
    "photo_query": "macrame wall hanging",
-   "image_prompt": "A large cream macrame wall hanging above a bed with linen bedding and boho pillows, warm daylight, boho bedroom"
+   "image_prompt": "A large cream macrame wall hanging above a bed with linen bedding and boho pillows, warm daylight, boho bedroom",
+   "photo_id": "pb4855823"
   },
   {
    "heading": "7. Try a Wall of Woven Baskets",
@@ -129,14 +133,16 @@
     }
    ],
    "photo_query": "basket wall decor",
-   "image_prompt": "A cluster of flat woven baskets in different sizes hung on a white bedroom wall above a bed, boho style, soft daylight"
+   "image_prompt": "A cluster of flat woven baskets in different sizes hung on a white bedroom wall above a bed, boho style, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "8. Paint the Walls a Warm Clay or Sand Color",
    "body_md": "Stark white can look cold with boho textiles. A warm clay, sand or soft terracotta wall makes rattan and linen glow.\n\nIf painting the whole room feels like a lot, try just the wall behind the bed. Look at sample patches at different times of day before choosing.\n\nThe catch: warm colors look very different in north-facing rooms. Test the sample on the actual wall first.",
    "products": [],
    "photo_query": "terracotta bedroom wall",
-   "image_prompt": "A boho bedroom with warm clay-colored walls, a rattan headboard, linen bedding and a plant, soft afternoon light"
+   "image_prompt": "A boho bedroom with warm clay-colored walls, a rattan headboard, linen bedding and a plant, soft afternoon light",
+   "photo_id": "pb7215148"
   },
   {
    "heading": "9. Prop a Big Mirror Against the Wall",
@@ -154,7 +160,8 @@
     }
    ],
    "photo_query": "rattan mirror",
-   "image_prompt": "A tall rattan-framed floor mirror leaning against a bedroom wall beside a plant, boho bedroom, warm daylight"
+   "image_prompt": "A tall rattan-framed floor mirror leaning against a bedroom wall beside a plant, boho bedroom, warm daylight",
+   "photo_id": "none"
   },
   {
    "heading": "10. Frame Botanical Prints in Wood",
@@ -172,7 +179,8 @@
     }
    ],
    "photo_query": "botanical prints",
-   "image_prompt": "Three botanical prints in simple wood frames hung above a rattan dresser in a boho bedroom, plants and soft daylight"
+   "image_prompt": "Three botanical prints in simple wood frames hung above a rattan dresser in a boho bedroom, plants and soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "11. Layer a Jute Rug Under a Patterned One",
@@ -190,7 +198,8 @@
     }
    ],
    "photo_query": "layered rugs bedroom",
-   "image_prompt": "A large jute rug layered with a faded red patterned rug beside a bed in a boho bedroom, soft morning light"
+   "image_prompt": "A large jute rug layered with a faded red patterned rug beside a bed in a boho bedroom, soft morning light",
+   "photo_id": "pb4896870"
   },
   {
    "heading": "12. Add a Pouf or Floor Cushion",
@@ -208,7 +217,8 @@
     }
    ],
    "photo_query": "pouf bedroom",
-   "image_prompt": "A woven jute pouf beside a bed on a patterned rug, boho bedroom, warm morning light"
+   "image_prompt": "A woven jute pouf beside a bed on a patterned rug, boho bedroom, warm morning light",
+   "photo_id": "pb8323850"
   },
   {
    "heading": "13. Use a Bench at the End of the Bed",
@@ -244,7 +254,8 @@
     }
    ],
    "photo_query": "monstera plant bedroom",
-   "image_prompt": "A large monstera plant in a woven basket in the corner of a boho bedroom beside a rattan chair, soft daylight"
+   "image_prompt": "A large monstera plant in a woven basket in the corner of a boho bedroom beside a rattan chair, soft daylight",
+   "photo_id": "pb7367379"
   },
   {
    "heading": "15. Hang Plants From the Ceiling",
@@ -262,7 +273,8 @@
     }
    ],
    "photo_query": "hanging plants macrame",
-   "image_prompt": "Three macrame plant hangers with trailing pothos at different heights near a bedroom window, boho style, soft daylight"
+   "image_prompt": "Three macrame plant hangers with trailing pothos at different heights near a bedroom window, boho style, soft daylight",
+   "photo_id": "pb6576645"
   },
   {
    "heading": "16. Fill a Vase With Dried Pampas Grass",
@@ -280,7 +292,8 @@
     }
    ],
    "photo_query": "pampas grass vase",
-   "image_prompt": "Tall dried pampas grass in a ceramic floor vase in the corner of a boho bedroom, warm afternoon light"
+   "image_prompt": "Tall dried pampas grass in a ceramic floor vase in the corner of a boho bedroom, warm afternoon light",
+   "photo_id": "pb4494596"
   },
   {
    "heading": "17. Display Natural Finds on Your Nightstand",
@@ -305,7 +318,8 @@
     }
    ],
    "photo_query": "rattan pendant light",
-   "image_prompt": "A woven rattan pendant light glowing above a bed at night, casting patterned shadows on the walls, boho bedroom"
+   "image_prompt": "A woven rattan pendant light glowing above a bed at night, casting patterned shadows on the walls, boho bedroom",
+   "photo_id": "pb7607173"
   },
   {
    "heading": "19. Add Warm Bedside Lamps",
@@ -341,7 +355,8 @@
     }
    ],
    "photo_query": "fairy lights bed",
-   "image_prompt": "Warm white fairy lights woven through a rattan headboard above a bed with linen bedding at night, boho bedroom, cozy glow"
+   "image_prompt": "Warm white fairy lights woven through a rattan headboard above a bed with linen bedding at night, boho bedroom, cozy glow",
+   "photo_id": "none"
   },
   {
    "heading": "21. Light Candles in Lanterns",
@@ -359,7 +374,8 @@
     }
    ],
    "photo_query": "lanterns bedroom",
-   "image_prompt": "Two wooden lanterns with glowing candles on a rug beside a bed in a boho bedroom, evening, warm light"
+   "image_prompt": "Two wooden lanterns with glowing candles on a rug beside a bed in a boho bedroom, evening, warm light",
+   "photo_id": "pb354231"
   },
   {
    "heading": "22. Store Things in Woven Baskets",
@@ -377,7 +393,8 @@
     }
    ],
    "photo_query": "woven storage baskets",
-   "image_prompt": "Three woven storage baskets with handles on a shelf in a boho bedroom, folded blankets inside, soft daylight"
+   "image_prompt": "Three woven storage baskets with handles on a shelf in a boho bedroom, folded blankets inside, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "23. Choose a Rattan or Wood Nightstand",
@@ -395,7 +412,8 @@
     }
    ],
    "photo_query": "rattan nightstand",
-   "image_prompt": "A rattan nightstand with a drawer beside a bed with linen bedding, a lamp and a small plant on top, boho bedroom, soft light"
+   "image_prompt": "A rattan nightstand with a drawer beside a bed with linen bedding, a lamp and a small plant on top, boho bedroom, soft light",
+   "photo_id": "pb4358347"
   },
   {
    "heading": "24. Add a Hanging Chair if You Have the Space",
@@ -413,7 +431,8 @@
     }
    ],
    "photo_query": "hanging chair bedroom",
-   "image_prompt": "A rattan hanging egg chair with a cushion and sheepskin in the corner of a boho bedroom, plants nearby, soft daylight"
+   "image_prompt": "A rattan hanging egg chair with a cushion and sheepskin in the corner of a boho bedroom, plants nearby, soft daylight",
+   "photo_id": "pb2451365"
   },
   {
    "heading": "25. Finish With Something Handmade",
