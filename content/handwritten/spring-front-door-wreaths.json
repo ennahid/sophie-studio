@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "boxwood wreath door",
-   "image_prompt": "A round green boxwood wreath with a pale yellow ribbon hanging on a navy front door, potted plants beside it, spring daylight"
+   "image_prompt": "A round green boxwood wreath with a pale yellow ribbon hanging on a navy front door, potted plants beside it, spring daylight",
+   "photo_id": "pb350936"
   },
   {
    "heading": "2. Try a Eucalyptus Wreath for a Softer Green",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "eucalyptus wreath",
-   "image_prompt": "A loose, natural eucalyptus wreath on a white front door, a woven doormat below, soft spring morning light"
+   "image_prompt": "A loose, natural eucalyptus wreath on a white front door, a woven doormat below, soft spring morning light",
+   "photo_id": "pb798998"
   },
   {
    "heading": "3. Hang an Olive Branch Wreath",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "olive wreath",
-   "image_prompt": "An olive branch wreath with silvery green leaves hanging on a black front door, a terracotta pot beside it, soft spring light"
+   "image_prompt": "An olive branch wreath with silvery green leaves hanging on a black front door, a terracotta pot beside it, soft spring light",
+   "photo_id": "pb2598777"
   },
   {
    "heading": "4. Make a Half Wreath or Swag",
@@ -75,7 +78,8 @@
     }
    ],
    "photo_query": "hoop wreath",
-   "image_prompt": "A modern gold hoop wreath with greenery and white flowers on one side, hanging on a white front door, spring light"
+   "image_prompt": "A modern gold hoop wreath with greenery and white flowers on one side, hanging on a white front door, spring light",
+   "photo_id": "none"
   },
   {
    "heading": "5. Choose a Tulip Wreath for Classic Spring",
@@ -93,7 +97,8 @@
     }
    ],
    "photo_query": "tulip wreath",
-   "image_prompt": "A spring wreath of pink and white tulips with greenery on a white front door, soft daylight"
+   "image_prompt": "A spring wreath of pink and white tulips with greenery on a white front door, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "6. Try a Hydrangea Wreath",
@@ -111,7 +116,8 @@
     }
    ],
    "photo_query": "hydrangea wreath",
-   "image_prompt": "A full wreath of pale blue and white hydrangeas on a gray front door with a potted hydrangea beside it, spring light"
+   "image_prompt": "A full wreath of pale blue and white hydrangeas on a gray front door with a potted hydrangea beside it, spring light",
+   "photo_id": "pb846256"
   },
   {
    "heading": "7. Add Cherry Blossoms",
@@ -129,7 +135,8 @@
     }
    ],
    "photo_query": "cherry blossom wreath",
-   "image_prompt": "A wreath of pink cherry blossom branches on a dark green front door, soft spring light"
+   "image_prompt": "A wreath of pink cherry blossom branches on a dark green front door, soft spring light",
+   "photo_id": "pb6153384"
   },
   {
    "heading": "8. Go Bold With Lemons and Greenery",
@@ -147,7 +154,8 @@
     }
    ],
    "photo_query": "lemon wreath",
-   "image_prompt": "A bright wreath of yellow lemons and green leaves on a white front door, sunny spring morning"
+   "image_prompt": "A bright wreath of yellow lemons and green leaves on a white front door, sunny spring morning",
+   "photo_id": "pb8594421"
   },
   {
    "heading": "9. Use Dried Flowers and Grasses",
@@ -183,7 +191,8 @@
     }
    ],
    "photo_query": "wildflower wreath",
-   "image_prompt": "A loose wreath of daisies, cornflowers and greenery on a pale blue cottage front door, spring sunlight"
+   "image_prompt": "A loose wreath of daisies, cornflowers and greenery on a pale blue cottage front door, spring sunlight",
+   "photo_id": "none"
   },
   {
    "heading": "11. Add a Ribbon and Eggs for Easter",
@@ -201,7 +210,8 @@
     }
    ],
    "photo_query": "easter wreath",
-   "image_prompt": "A green wreath with speckled pastel Easter eggs and a pale blue ribbon on a white front door, soft spring light"
+   "image_prompt": "A green wreath with speckled pastel Easter eggs and a pale blue ribbon on a white front door, soft spring light",
+   "photo_id": "pb4916560"
   },
   {
    "heading": "12. Hang a Moss Wreath With Bunny Ears",
@@ -219,7 +229,8 @@
     }
    ],
    "photo_query": "moss wreath",
-   "image_prompt": "A round green moss wreath with simple bunny ears on a pale front door, soft spring light"
+   "image_prompt": "A round green moss wreath with simple bunny ears on a pale front door, soft spring light",
+   "photo_id": "none"
   },
   {
    "heading": "13. Use an Over-the-Door Hanger",
@@ -237,7 +248,8 @@
     }
    ],
    "photo_query": "front door",
-   "image_prompt": "A front door with a spring wreath hung on a slim black over-the-door hanger, soft daylight"
+   "image_prompt": "A front door with a spring wreath hung on a slim black over-the-door hanger, soft daylight",
+   "photo_id": "pb236277"
   },
   {
    "heading": "14. Hang the Wreath With a Long Ribbon",
@@ -255,14 +267,16 @@
     }
    ],
    "photo_query": "wreath ribbon",
-   "image_prompt": "A green wreath hung from a long cream linen ribbon with a bow at the top of a navy front door, soft spring light"
+   "image_prompt": "A green wreath hung from a long cream linen ribbon with a bow at the top of a navy front door, soft spring light",
+   "photo_id": "pb764642"
   },
   {
    "heading": "15. Hang a Wreath on Each Double Door",
    "body_md": "If you have double doors, hang two matching wreaths, one on each side, at the same height.\n\nSmaller wreaths, about 14 to 16 inches, look balanced on narrow double doors. Measure from the top of each door so the wreaths sit at exactly the same height, about 60 inches from the ground to the center. A matching bow on each keeps them looking like a pair.\n\nThe catch: two wreaths cost twice as much. Buy two simple bases and decorate them yourself to save money.",
    "products": [],
    "photo_query": "double front door wreaths",
-   "image_prompt": "Two matching green wreaths hung on black double front doors, potted boxwoods on each side, spring light"
+   "image_prompt": "Two matching green wreaths hung on black double front doors, potted boxwoods on each side, spring light",
+   "photo_id": "none"
   },
   {
    "heading": "16. Add Potted Plants Beside the Door",
@@ -316,14 +330,16 @@
     }
    ],
    "photo_query": "wreath storage",
-   "image_prompt": "Wreath storage boxes stacked on a closet shelf, labeled by season, soft light"
+   "image_prompt": "Wreath storage boxes stacked on a closet shelf, labeled by season, soft light",
+   "photo_id": "none"
   },
   {
    "heading": "19. Freshen Faux Wreaths With a Hair Dryer",
    "body_md": "Faux wreaths collect dust and pollen. A hair dryer on the cool setting blows dust off without damaging flowers.\n\nRefresh crushed petals with a quick blast of steam from a kettle. Do it outdoors so the dust doesn't settle on the floor. For heavily dusty wreaths, a soft makeup brush gets into tight spots, and a quick spray of faux-flower cleaner restores the color.\n\nThe catch: hot air can melt plastic petals. Always use the cool setting.",
    "products": [],
    "photo_query": "faux flowers",
-   "image_prompt": "A spring wreath of faux flowers being refreshed on a table, soft light"
+   "image_prompt": "A spring wreath of faux flowers being refreshed on a table, soft light",
+   "photo_id": "none"
   },
   {
    "heading": "20. Choose One Wreath and Let It Shine",
@@ -352,9 +368,7 @@
  "comparison": [],
  "editors_take_md": "Buy one good base wreath, then dress it up. A quality faux boxwood or eucalyptus wreath will last for years, and a new ribbon or a few flowers change it for every season. Skip cheap fabric flowers that fade by May.",
  "photo_queries": [
-  "spring wreath door",
-  "green wreath front door",
-  "flower wreath"
+  "pb1156830"
  ],
  "image_prompts": [
   "A front door with a green boxwood spring wreath tied with a pale yellow ribbon, potted tulips on the steps and a layered doormat, sunny spring morning"

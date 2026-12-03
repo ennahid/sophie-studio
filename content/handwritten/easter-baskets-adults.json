@@ -17,7 +17,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "bathrobe",
-     "skip_if": "Robes run large; size down if she's between sizes."
+     "skip_if": "Robes run large; size down if she's between sizes.",
+     "photo_id": "pb4480232"
     },
     {
      "name": "Bath salt and soak set",
@@ -37,7 +38,8 @@
      "price_hint": "$12-$22",
      "catalog_id": "",
      "photo_query": "sleep mask",
-     "skip_if": "Some find any mask too warm."
+     "skip_if": "Some find any mask too warm.",
+     "photo_id": "pb4249681"
     },
     {
      "name": "Spring-scented soy candle",
@@ -57,7 +59,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "lotion",
-     "skip_if": "Pick unscented if she's sensitive to fragrance."
+     "skip_if": "Pick unscented if she's sensitive to fragrance.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -95,7 +98,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "apron",
-     "skip_if": "Linen wrinkles; she'll need to like that look."
+     "skip_if": "Linen wrinkles; she'll need to like that look.",
+     "photo_id": "pb707604"
     },
     {
      "name": "Herb garden starter kit",
@@ -105,7 +109,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "herbs",
-     "skip_if": "Needs a sunny windowsill to work."
+     "skip_if": "Needs a sunny windowsill to work.",
+     "photo_id": "pb932079"
     },
     {
      "name": "Gourmet sea salt sampler",
@@ -115,7 +120,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "salt",
-     "skip_if": "Not much use for people who rarely cook."
+     "skip_if": "Not much use for people who rarely cook.",
+     "photo_id": "pb6728600"
     }
    ],
    "photo_query": "",
@@ -133,7 +139,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "flower pot",
-     "skip_if": "Tiny pots dry out quickly; they need frequent watering."
+     "skip_if": "Tiny pots dry out quickly; they need frequent watering.",
+     "photo_id": "pb4279383"
     },
     {
      "name": "Brass plant mister",
@@ -143,7 +150,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "plant spray",
-     "skip_if": "Not needed for cacti and succulents."
+     "skip_if": "Not needed for cacti and succulents.",
+     "photo_id": "none"
     },
     {
      "name": "Gardening gloves with grip",
@@ -163,7 +171,8 @@
      "price_hint": "$8-$12",
      "catalog_id": "",
      "photo_query": "wildflowers",
-     "skip_if": "Not for apartments without outdoor space."
+     "skip_if": "Not for apartments without outdoor space.",
+     "photo_id": "pb2810708"
     },
     {
      "name": "Plant care journal",
@@ -201,7 +210,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "spices",
-     "skip_if": "Not for vegetarians who don't grill."
+     "skip_if": "Not for vegetarians who don't grill.",
+     "photo_id": "pb887348"
     },
     {
      "name": "Leather keychain with initial",
@@ -211,7 +221,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "keychain",
-     "skip_if": "Personalization adds a few days to shipping."
+     "skip_if": "Personalization adds a few days to shipping.",
+     "photo_id": "pb163183"
     },
     {
      "name": "Wool hiking socks",
@@ -259,7 +270,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "bookmark",
-     "skip_if": "Thin metal can bend in heavy books."
+     "skip_if": "Thin metal can bend in heavy books.",
+     "photo_id": "none"
     },
     {
      "name": "Loose-leaf tea sampler",
@@ -289,7 +301,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "wool socks",
-     "skip_if": "Thick socks don't fit in every shoe; these are for home."
+     "skip_if": "Thick socks don't fit in every shoe; these are for home.",
+     "photo_id": "pb1906060"
     }
    ],
    "photo_query": "",
@@ -307,7 +320,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "chocolate",
-     "skip_if": "Melts in the car on warm days."
+     "skip_if": "Melts in the car on warm days.",
+     "photo_id": "pb4044824"
     },
     {
      "name": "Gourmet jelly beans",
@@ -327,7 +341,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "champagne",
-     "skip_if": "Only for adults who drink; swap in sparkling juice otherwise."
+     "skip_if": "Only for adults who drink; swap in sparkling juice otherwise.",
+     "photo_id": "pb2585270"
     },
     {
      "name": "Reusable woven basket",
@@ -337,7 +352,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "wicker basket",
-     "skip_if": "Large baskets cost more to ship."
+     "skip_if": "Large baskets cost more to ship.",
+     "photo_id": "pb805124"
     },
     {
      "name": "Paper shred basket filler",
@@ -347,7 +363,8 @@
      "price_hint": "$6-$10",
      "catalog_id": "",
      "photo_query": "easter basket",
-     "skip_if": "Messy if knocked over."
+     "skip_if": "Messy if knocked over.",
+     "photo_id": "pb16015"
     }
    ],
    "photo_query": "",
@@ -405,8 +422,8 @@
  "editors_take_md": "The best adult Easter baskets have a theme. Pick one interest, choose one main gift that fits it, then add two or three small extras and a little good chocolate. A reusable basket makes the whole thing feel like a gift rather than a pile of candy.",
  "photo_queries": [
   "easter basket",
-  "spring gift basket",
-  "easter eggs basket"
+  "pb2093315",
+  "pb3165469"
  ],
  "image_prompts": [
   "A woven Easter basket for adults filled with a candle, a robe, dark chocolate eggs, a small plant and paper shred on a linen tablecloth, soft spring light"

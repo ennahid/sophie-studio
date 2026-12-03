@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "mudcloth pillow",
-   "image_prompt": "A cream linen sofa with a black and cream Malian mud cloth throw and pillows, a woven basket and a plant, soft daylight, Afrohemian living room"
+   "image_prompt": "A cream linen sofa with a black and cream Malian mud cloth throw and pillows, a woven basket and a plant, soft daylight, Afrohemian living room",
+   "photo_id": "none"
   },
   {
    "heading": "2. Add Kuba Cloth as Wall Art",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "kuba cloth",
-   "image_prompt": "A framed Kuba raffia cloth panel with geometric patterns hanging above a low wooden bench, plants and a woven basket, soft daylight"
+   "image_prompt": "A framed Kuba raffia cloth panel with geometric patterns hanging above a low wooden bench, plants and a woven basket, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "3. Mix in Kente-Inspired Color, Sparingly",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "kente cloth",
-   "image_prompt": "A wooden dining table with a handwoven Ghanaian kente runner in yellow, green and red, a clay bowl and a plant, soft daylight"
+   "image_prompt": "A wooden dining table with a handwoven Ghanaian kente runner in yellow, green and red, a clay bowl and a plant, soft daylight",
+   "photo_id": "pb3576368"
   },
   {
    "heading": "4. Layer a Beni Ourain Rug Over Jute",
@@ -75,7 +78,8 @@
     }
    ],
    "photo_query": "moroccan rug",
-   "image_prompt": "A cream Beni Ourain-style wool rug with black diamond lines layered on a jute rug, a low wooden coffee table and a plant, soft daylight"
+   "image_prompt": "A cream Beni Ourain-style wool rug with black diamond lines layered on a jute rug, a low wooden coffee table and a plant, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "5. Hang a Wall of Woven Bolga Baskets",
@@ -93,7 +97,8 @@
     }
    ],
    "photo_query": "woven baskets wall",
-   "image_prompt": "A cluster of colorful handwoven baskets hung on a white wall above a wooden bench in an Afrohemian living room, soft daylight"
+   "image_prompt": "A cluster of colorful handwoven baskets hung on a white wall above a wooden bench in an Afrohemian living room, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "6. Add a Juju Hat Above the Bed",
@@ -111,7 +116,8 @@
     }
    ],
    "photo_query": "feather wall decor",
-   "image_prompt": "A large white feathered juju hat hanging above a bed with linen bedding and a mud cloth pillow, soft daylight, Afrohemian bedroom"
+   "image_prompt": "A large white feathered juju hat hanging above a bed with linen bedding and a mud cloth pillow, soft daylight, Afrohemian bedroom",
+   "photo_id": "none"
   },
   {
    "heading": "7. Use Senegalese Baskets for Storage",
@@ -129,7 +135,8 @@
     }
    ],
    "photo_query": "basket storage",
-   "image_prompt": "Colorful coiled storage baskets with lids on a wooden shelf beside folded blankets, soft daylight, Afrohemian decor"
+   "image_prompt": "Colorful coiled storage baskets with lids on a wooden shelf beside folded blankets, soft daylight, Afrohemian decor",
+   "photo_id": "none"
   },
   {
    "heading": "8. Bring in Zulu Telephone Wire Bowls",
@@ -147,7 +154,8 @@
     }
    ],
    "photo_query": "wire bowl",
-   "image_prompt": "A colorful woven wire bowl on a wooden coffee table beside a stack of books and a small plant, soft daylight"
+   "image_prompt": "A colorful woven wire bowl on a wooden coffee table beside a stack of books and a small plant, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "9. Choose a Carved Wooden Stool",
@@ -165,7 +173,8 @@
     }
    ],
    "photo_query": "wooden stool",
-   "image_prompt": "A carved dark wooden stool used as a side table beside a cream sofa, holding a plant and a book, soft daylight"
+   "image_prompt": "A carved dark wooden stool used as a side table beside a cream sofa, holding a plant and a book, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "10. Pick a Low Wooden Coffee Table",
@@ -183,7 +192,8 @@
     }
    ],
    "photo_query": "wood coffee table",
-   "image_prompt": "A low round mango wood coffee table on a cream rug with a woven bowl and a plant on top, soft daylight"
+   "image_prompt": "A low round mango wood coffee table on a cream rug with a woven bowl and a plant on top, soft daylight",
+   "photo_id": "pb10505991"
   },
   {
    "heading": "11. Add a Rattan or Leather Accent Chair",
@@ -201,14 +211,16 @@
     }
    ],
    "photo_query": "leather chair",
-   "image_prompt": "A cognac leather sling chair with a mud cloth cushion beside a plant in a warm living room, soft daylight"
+   "image_prompt": "A cognac leather sling chair with a mud cloth cushion beside a plant in a warm living room, soft daylight",
+   "photo_id": "pb3402501"
   },
   {
    "heading": "12. Paint a Wall in Warm Earth Tones",
    "body_md": "Afrohemian rooms lean warm: terracotta, ochre, clay and deep brown. A wall in one of these shades makes woven pieces and wood glow.\n\nA limewash finish adds soft texture, which suits the handmade feel of the style. Pick a shade that leans slightly brown rather than orange, which looks calmer next to black and cream textiles.\n\nThe catch: deep earth tones darken small rooms. Use them on one wall in a space with little natural light.",
    "products": [],
    "photo_query": "terracotta wall",
-   "image_prompt": "A living room with a warm terracotta limewashed wall, a low wooden bench, a mud cloth throw and plants, soft afternoon light"
+   "image_prompt": "A living room with a warm terracotta limewashed wall, a low wooden bench, a mud cloth throw and plants, soft afternoon light",
+   "photo_id": "pb4218877"
   },
   {
    "heading": "13. Hang Art by Contemporary African Artists",
@@ -226,7 +238,8 @@
     }
    ],
    "photo_query": "african art painting",
-   "image_prompt": "A large colorful painting by a contemporary African artist hanging above a cream sofa with a mud cloth pillow, soft daylight"
+   "image_prompt": "A large colorful painting by a contemporary African artist hanging above a cream sofa with a mud cloth pillow, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "14. Display Handmade Pottery",
@@ -244,7 +257,8 @@
     }
    ],
    "photo_query": "clay pottery",
-   "image_prompt": "Three handmade clay pots of different heights on a wooden console, warm afternoon light"
+   "image_prompt": "Three handmade clay pots of different heights on a wooden console, warm afternoon light",
+   "photo_id": "pb4461671"
   },
   {
    "heading": "15. Hang Woven Plates on the Wall",
@@ -262,7 +276,8 @@
     }
    ],
    "photo_query": "basket wall",
-   "image_prompt": "A cluster of flat woven baskets on a white wall above a wooden console, Afrohemian decor, soft daylight"
+   "image_prompt": "A cluster of flat woven baskets on a white wall above a wooden console, Afrohemian decor, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "16. Bring in Big Leafy Plants",
@@ -298,7 +313,8 @@
     }
    ],
    "photo_query": "woven pendant light",
-   "image_prompt": "A woven seagrass pendant light over a wooden dining table with handmade pottery, warm evening light"
+   "image_prompt": "A woven seagrass pendant light over a wooden dining table with handmade pottery, warm evening light",
+   "photo_id": "pb7607173"
   },
   {
    "heading": "18. Add Warm, Low Lamps",
@@ -323,7 +339,8 @@
    "body_md": "The heart of Afrohemian style is respect for the people and traditions behind the pieces. Buying from fair-trade cooperatives and artisan-led shops keeps money with the makers.\n\nLook for sellers who name the artisan group, the country and the technique. Many cooperatives share the names and stories of the weavers, which makes each piece more meaningful.\n\nThe catch: handmade pieces cost more and take longer to arrive. Buy one good piece at a time.",
    "products": [],
    "photo_query": "handmade crafts",
-   "image_prompt": "Handmade woven baskets, pottery and mud cloth textiles displayed together on a wooden shelf, warm daylight"
+   "image_prompt": "Handmade woven baskets, pottery and mud cloth textiles displayed together on a wooden shelf, warm daylight",
+   "photo_id": "pb116690"
   },
   {
    "heading": "20. Balance the Pattern With Plenty of Neutrals",
@@ -352,9 +369,7 @@
  "comparison": [],
  "editors_take_md": "Afrohemian style is about respect as much as looks. Learn where each piece comes from, credit the tradition by name and buy from the makers when you can. Then keep the big pieces neutral and let a few handmade textiles and baskets do the talking.",
  "photo_queries": [
-  "mudcloth pillow",
-  "woven baskets wall",
-  "african decor living room"
+  "pb10499798"
  ],
  "image_prompts": [
   "A warm Afrohemian living room with a cream sofa, a Malian mud cloth throw, a Beni Ourain-style rug on jute, a carved wooden stool, woven baskets on the wall and a tall plant, soft daylight"
