@@ -182,7 +182,8 @@ def fetch_and_upload(wp, queries: list[str], slug: str, want: int = 3, orientati
     for q in (queries or [])[: want + 2]:
         if len(media) >= want:
             break
-        m = _one(wp, q, used, f"{slug}-{len(media) + 1}", orientation)
+        pin = q.strip() if re.fullmatch(r"pb\d+", q.strip()) else ""  # a hand-picked Pixabay id instead of a search
+        m = _one(wp, q, used, f"{slug}-{len(media) + 1}", orientation, pin=pin)
         if m:
             media.append(m)
     _save_used(state, used)

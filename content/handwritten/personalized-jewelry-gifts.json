@@ -17,7 +17,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "silver necklace",
-     "skip_if": "Long names can look crowded; it works best with eight letters or fewer."
+     "skip_if": "Long names can look crowded; it works best with eight letters or fewer.",
+     "photo_id": "pb1049648"
     },
     {
      "name": "Dainty initial disc necklace",
@@ -27,7 +28,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "gold necklace",
-     "skip_if": "Engraving can look shallow on very thin discs; check close-up photos."
+     "skip_if": "Engraving can look shallow on very thin discs; check close-up photos.",
+     "photo_id": "none"
     },
     {
      "name": "Sideways initial pendant",
@@ -37,7 +39,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "pendant",
-     "skip_if": "Some letters, like I and l, look plain on their own."
+     "skip_if": "Some letters, like I and l, look plain on their own.",
+     "photo_id": "pb8473005"
     },
     {
      "name": "Mama necklace with kids' initials",
@@ -47,7 +50,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "charm necklace",
-     "skip_if": "Too many charms tangle; four or fewer stays neat."
+     "skip_if": "Too many charms tangle; four or fewer stays neat.",
+     "photo_id": "pb2255623"
     },
     {
      "name": "Engraved bar necklace with coordinates",
@@ -57,7 +61,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "jewelry",
-     "skip_if": "Double-check the numbers before ordering; a typo is permanent."
+     "skip_if": "Double-check the numbers before ordering; a typo is permanent.",
+     "photo_id": "pb790408"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "earrings",
-     "skip_if": "Tiny studs are easy to lose; pick a pair with screw or locking backs."
+     "skip_if": "Tiny studs are easy to lose; pick a pair with screw or locking backs.",
+     "photo_id": "pb8310858"
     },
     {
      "name": "Family birthstone necklace",
@@ -85,7 +91,8 @@
      "price_hint": "$35-$60",
      "catalog_id": "",
      "photo_query": "gemstone necklace",
-     "skip_if": "With more than five stones it can look busy."
+     "skip_if": "With more than five stones it can look busy.",
+     "photo_id": "pb7237778"
     },
     {
      "name": "Birthstone stacking ring",
@@ -95,7 +102,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "ring",
-     "skip_if": "Ring sizing is tricky as a surprise; choose an adjustable band if unsure."
+     "skip_if": "Ring sizing is tricky as a surprise; choose an adjustable band if unsure.",
+     "photo_id": "pb2920596"
     },
     {
      "name": "Birthstone bracelet on a silk cord",
@@ -105,7 +113,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "bracelet",
-     "skip_if": "Silk cords fray over time and are not waterproof."
+     "skip_if": "Silk cords fray over time and are not waterproof.",
+     "photo_id": "pb3977491"
     },
     {
      "name": "Birth flower and birthstone pendant",
@@ -163,7 +172,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "rings",
-     "skip_if": "Get both ring sizes right before ordering."
+     "skip_if": "Get both ring sizes right before ordering.",
+     "photo_id": "pb3611277"
     },
     {
      "name": "Engraved leather bracelet for him",
@@ -173,7 +183,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "leather bracelet",
-     "skip_if": "Leather wears out if worn in water often."
+     "skip_if": "Leather wears out if worn in water often.",
+     "photo_id": "pb144646"
     }
    ],
    "photo_query": "",
@@ -191,7 +202,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "brooch",
-     "skip_if": "Pin backs can poke through thin fabrics; best on wool or denim."
+     "skip_if": "Pin backs can poke through thin fabrics; best on wool or denim.",
+     "photo_id": "pb3443725"
     },
     {
      "name": "Pet portrait enamel pin",
@@ -201,7 +213,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "enamel pin",
-     "skip_if": "Custom pins take a few weeks to make; order early."
+     "skip_if": "Custom pins take a few weeks to make; order early.",
+     "photo_id": "none"
     },
     {
      "name": "Birth flower brooch",
@@ -211,7 +224,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "flower brooch",
-     "skip_if": "Small pieces can get lost on busy patterns."
+     "skip_if": "Small pieces can get lost on busy patterns.",
+     "photo_id": "pb3221662"
     },
     {
      "name": "Vintage-style cameo with initials",
@@ -221,7 +235,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "cameo",
-     "skip_if": "Cameos suit romantic, vintage tastes more than modern minimalists."
+     "skip_if": "Cameos suit romantic, vintage tastes more than modern minimalists.",
+     "photo_id": "pb8012321"
     },
     {
      "name": "Pearl and crystal statement brooch",
@@ -231,7 +246,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "pearls",
-     "skip_if": "Heavy brooches pull at light fabrics."
+     "skip_if": "Heavy brooches pull at light fabrics.",
+     "photo_id": "pb1981700"
     }
    ],
    "photo_query": "",
@@ -249,7 +265,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "jewelry box",
-     "skip_if": "Wood boxes can scratch if stacked with other items."
+     "skip_if": "Wood boxes can scratch if stacked with other items.",
+     "photo_id": "pb1090711"
     },
     {
      "name": "Personalized travel jewelry case",
@@ -259,7 +276,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "jewelry case",
-     "skip_if": "Small cases fit only a few pieces."
+     "skip_if": "Small cases fit only a few pieces.",
+     "photo_id": "pb2139420"
     },
     {
      "name": "Ring dish with initials",
@@ -269,7 +287,8 @@
      "price_hint": "$12-$25",
      "catalog_id": "",
      "photo_query": "ceramic dish",
-     "skip_if": "Ceramic chips if dropped."
+     "skip_if": "Ceramic chips if dropped.",
+     "photo_id": "none"
     },
     {
      "name": "Necklace stand with engraved base",
@@ -279,7 +298,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "necklace stand",
-     "skip_if": "Takes up more dresser space than a box."
+     "skip_if": "Takes up more dresser space than a box.",
+     "photo_id": "pb1808720"
     },
     {
      "name": "Jewelry cleaning kit",
@@ -289,7 +309,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "silver jewelry",
-     "skip_if": "Not a gift on its own; it's an add-on."
+     "skip_if": "Not a gift on its own; it's an add-on.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -346,6 +367,7 @@
  ],
  "editors_take_md": "With personalized jewelry, the metal matters more than the design. Sterling silver, solid gold or gold vermeil will last for years. Cheap plated brass may tarnish or turn skin green within weeks. Keep the engraving short, double-check the spelling, and choose a style the person already wears.",
  "photo_queries": [
+  "pb1049648",
   "personalized necklace",
   "gold jewelry",
   "jewelry gift box"
