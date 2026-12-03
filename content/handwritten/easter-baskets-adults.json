@@ -1,0 +1,438 @@
+{
+ "title": "30 Easter Basket Ideas for Adults (Not Just Chocolate)",
+ "slug": "easter-basket-ideas-for-adults",
+ "meta_description": "30 Easter basket ideas for adults: self-care treats, gifts for cooks and plant lovers, ideas for him, cozy picks for readers and grown-up candy.",
+ "focus_keyword": "easter basket ideas for adults",
+ "intro_md": "Easter baskets aren't just for kids. A basket for a partner, a parent or a friend is a sweet way to celebrate spring, and it doesn't need to be all candy.\n\nThese 30 Easter basket ideas for adults are grouped by who you're shopping for: the self-care lover, the home cook, the plant lover, him, the reader, plus grown-up candy and fillers.",
+ "sections": [
+  {
+   "heading": "For the Self-Care Lover",
+   "body_md": "Easter falls right when everyone is tired of winter, so a basket built around rest and pampering always lands well.\n\nPick one bigger item, like a robe or a candle, and fill around it with small treats.",
+   "products": [
+    {
+     "name": "Waffle-knit spa robe",
+     "why": "Light enough for spring mornings and quick to dry after a bath. A pastel color like sage or blush suits the season.",
+     "store": "amazon",
+     "search_query": "waffle knit robe women lightweight",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "bathrobe",
+     "skip_if": "Robes run large; size down if she's between sizes."
+    },
+    {
+     "name": "Bath salt and soak set",
+     "why": "Three or four jars of mineral soak in different scents turn an ordinary bath into an event. Glass jars look pretty in the basket too.",
+     "store": "amazon",
+     "search_query": "bath salt soak gift set",
+     "price_hint": "$18-$30",
+     "catalog_id": "",
+     "photo_query": "bath salt",
+     "skip_if": "Skip for anyone who only showers."
+    },
+    {
+     "name": "Silk sleep mask",
+     "why": "Mulberry silk feels cool and soft on the skin, and a mask is something few people buy for themselves. Look for an adjustable strap.",
+     "store": "amazon",
+     "search_query": "mulberry silk sleep mask",
+     "price_hint": "$12-$22",
+     "catalog_id": "",
+     "photo_query": "sleep mask",
+     "skip_if": "Some find any mask too warm."
+    },
+    {
+     "name": "Spring-scented soy candle",
+     "why": "Fresh scents like lemon, fig or cut grass suit spring and look lovely in a pastel jar. Soy wax burns cleaner than paraffin.",
+     "store": "amazon",
+     "search_query": "spring scented soy candle",
+     "price_hint": "$15-$28",
+     "catalog_id": "",
+     "photo_query": "candle",
+     "skip_if": "Scent is personal; choose light, fresh notes if unsure."
+    },
+    {
+     "name": "Hand cream trio in travel tubes",
+     "why": "Small tubes go in a bag, a car door and a desk drawer. Shea formulas soak in quickly.",
+     "store": "amazon",
+     "search_query": "hand cream gift set travel tubes",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "lotion",
+     "skip_if": "Pick unscented if she's sensitive to fragrance."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Home Cook",
+   "body_md": "A cook's basket can be practical and still feel like a treat. Small kitchen upgrades and special ingredients they wouldn't buy for themselves are the sweet spot.",
+   "products": [
+    {
+     "name": "Flavored olive oil set",
+     "why": "Small bottles of herb, chili and lemon olive oil make weeknight cooking more interesting. They look great lined up in a basket.",
+     "store": "amazon",
+     "search_query": "flavored olive oil gift set",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "olive oil",
+     "skip_if": "Check the bottles are sealed well for transport."
+    },
+    {
+     "name": "Pastel ceramic measuring cups",
+     "why": "Pretty enough to leave out on the counter and sturdier than plastic. Pastel colors fit the Easter theme.",
+     "store": "amazon",
+     "search_query": "ceramic measuring cups pastel",
+     "price_hint": "$18-$28",
+     "catalog_id": "",
+     "photo_query": "measuring cups",
+     "skip_if": "Ceramic chips if dropped on tile."
+    },
+    {
+     "name": "Linen apron",
+     "why": "A good linen apron gets softer with every wash and looks nicer than the free promotional ones in most kitchens. Adjustable neck straps suit more heights.",
+     "store": "amazon",
+     "search_query": "linen apron adjustable",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "apron",
+     "skip_if": "Linen wrinkles; she'll need to like that look."
+    },
+    {
+     "name": "Herb garden starter kit",
+     "why": "Pots, soil and seeds for basil, parsley and chives are perfect for spring. It's a gift that becomes dinner in a month.",
+     "store": "amazon",
+     "search_query": "indoor herb garden starter kit",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "herbs",
+     "skip_if": "Needs a sunny windowsill to work."
+    },
+    {
+     "name": "Gourmet sea salt sampler",
+     "why": "Flaky sea salt, smoked salt and herb salt are small luxuries that change everyday dishes. Tins stack neatly in the basket.",
+     "store": "amazon",
+     "search_query": "gourmet sea salt sampler",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "salt",
+     "skip_if": "Not much use for people who rarely cook."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Plant Lover",
+   "body_md": "Spring is planting season, so a garden-themed basket feels perfectly timed. Mix practical tools with something pretty.",
+   "products": [
+    {
+     "name": "Small ceramic planter set",
+     "why": "Three small pots for herbs or succulents brighten a windowsill. Drainage holes keep roots healthy.",
+     "store": "amazon",
+     "search_query": "small ceramic planters set drainage",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "flower pot",
+     "skip_if": "Tiny pots dry out quickly; they need frequent watering."
+    },
+    {
+     "name": "Brass plant mister",
+     "why": "A pretty mister they'll leave on display instead of hiding under the sink. Humidity-loving plants like ferns love it.",
+     "store": "amazon",
+     "search_query": "brass plant mister spray bottle",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "plant spray",
+     "skip_if": "Not needed for cacti and succulents."
+    },
+    {
+     "name": "Gardening gloves with grip",
+     "why": "Breathable gloves with grippy palms protect hands without feeling bulky. Floral patterns look cheerful in the basket.",
+     "store": "amazon",
+     "search_query": "womens gardening gloves grip floral",
+     "price_hint": "$10-$18",
+     "catalog_id": "",
+     "photo_query": "gardening gloves",
+     "skip_if": "Size matters; pick medium if unsure."
+    },
+    {
+     "name": "Wildflower seed mix",
+     "why": "A packet of mixed wildflower seeds is a lovely spring gift for anyone with a garden or balcony. Most mixes flower in summer.",
+     "store": "amazon",
+     "search_query": "wildflower seed mix packet",
+     "price_hint": "$8-$12",
+     "catalog_id": "",
+     "photo_query": "wildflowers",
+     "skip_if": "Not for apartments without outdoor space."
+    },
+    {
+     "name": "Plant care journal",
+     "why": "A small notebook to track watering and repotting is useful for anyone growing their collection. It's also a nice extra for new plant parents.",
+     "store": "amazon",
+     "search_query": "plant care journal",
+     "price_hint": "$10-$16",
+     "catalog_id": "",
+     "photo_query": "notebook",
+     "skip_if": "Experienced growers may prefer an app."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For Him",
+   "body_md": "Easter baskets for men work best when they're built around something he already enjoys, like coffee, grilling or a weekend hobby.",
+   "products": [
+    {
+     "name": "Specialty coffee sampler",
+     "why": "Small bags of beans from different regions make his morning coffee more interesting. Pick whole beans if he has a grinder.",
+     "store": "amazon",
+     "search_query": "specialty coffee sampler gift set",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "coffee beans",
+     "skip_if": "Check whether he drinks coffee or tea first."
+    },
+    {
+     "name": "Grill spice rub set",
+     "why": "Smoky, spicy and sweet rubs ready for the first barbecue of spring. Tins stack neatly.",
+     "store": "amazon",
+     "search_query": "bbq rub gift set",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "spices",
+     "skip_if": "Not for vegetarians who don't grill."
+    },
+    {
+     "name": "Leather keychain with initial",
+     "why": "A simple leather keychain gets used every day and ages nicely. An initial makes it personal.",
+     "store": "amazon",
+     "search_query": "leather keychain initial",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "keychain",
+     "skip_if": "Personalization adds a few days to shipping."
+    },
+    {
+     "name": "Wool hiking socks",
+     "why": "Merino socks are warm, don't hold odor and last for years. Great for spring hikes and long walks.",
+     "store": "amazon",
+     "search_query": "merino wool hiking socks men",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "socks",
+     "skip_if": "Size carefully; check his shoe size."
+    },
+    {
+     "name": "Hot sauce sampler",
+     "why": "A set of small-batch hot sauces is fun to try with friends. Mild to hot range suits most tastes.",
+     "store": "amazon",
+     "search_query": "hot sauce sampler gift set",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "hot sauce",
+     "skip_if": "Not for anyone who dislikes spice."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Reader and Homebody",
+   "body_md": "For anyone who'd rather spend a spring Sunday on the sofa, build a basket around a book and a cozy drink.",
+   "products": [
+    {
+     "name": "A new hardcover novel",
+     "why": "Pick a recently released novel in their favorite genre. A book with a pastel cover looks lovely in an Easter basket.",
+     "store": "amazon",
+     "search_query": "new release hardcover novel",
+     "price_hint": "$15-$28",
+     "catalog_id": "",
+     "photo_query": "book",
+     "skip_if": "Check they haven't already read it."
+    },
+    {
+     "name": "Brass bookmark",
+     "why": "A slim engraved brass bookmark is more special than a scrap of paper. It can be personalized with a short message.",
+     "store": "amazon",
+     "search_query": "brass bookmark engraved",
+     "price_hint": "$10-$18",
+     "catalog_id": "",
+     "photo_query": "bookmark",
+     "skip_if": "Thin metal can bend in heavy books."
+    },
+    {
+     "name": "Loose-leaf tea sampler",
+     "why": "Several spring teas, like jasmine, chamomile and mint, make a calm afternoon. Add a small infuser.",
+     "store": "amazon",
+     "search_query": "loose leaf tea sampler gift",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "tea",
+     "skip_if": "Tea lovers may already have favorites; ask first."
+    },
+    {
+     "name": "Book light for reading in bed",
+     "why": "A rechargeable clip-on light lets them read late without waking anyone. Warm light settings are easier on the eyes.",
+     "store": "amazon",
+     "search_query": "rechargeable book light warm",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "book light",
+     "skip_if": "Readers with e-readers may not need one."
+    },
+    {
+     "name": "Cozy reading socks",
+     "why": "Soft, thick socks for sofa days are a basket staple. Pastel colors fit the season.",
+     "store": "amazon",
+     "search_query": "cozy reading socks women",
+     "price_hint": "$10-$15",
+     "catalog_id": "",
+     "photo_query": "wool socks",
+     "skip_if": "Thick socks don't fit in every shoe; these are for home."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Grown-Up Candy and Basket Fillers",
+   "body_md": "No Easter basket is complete without chocolate. For adults, choose good chocolate in smaller amounts rather than a pile of cheap candy.",
+   "products": [
+    {
+     "name": "Dark chocolate eggs",
+     "why": "Dark chocolate eggs wrapped in pastel foil feel grown-up and taste better than milk chocolate bunnies. A small bag is plenty.",
+     "store": "amazon",
+     "search_query": "dark chocolate easter eggs foil",
+     "price_hint": "$10-$18",
+     "catalog_id": "",
+     "photo_query": "chocolate",
+     "skip_if": "Melts in the car on warm days."
+    },
+    {
+     "name": "Gourmet jelly beans",
+     "why": "Fancy jelly beans in flavors like champagne or peach are a fun twist on the classic. A glass jar makes them look elegant.",
+     "store": "amazon",
+     "search_query": "gourmet jelly beans jar",
+     "price_hint": "$10-$15",
+     "catalog_id": "",
+     "photo_query": "jelly beans",
+     "skip_if": "Too sweet for some."
+    },
+    {
+     "name": "Stemless prosecco glasses, set of 2",
+     "why": "Two pretty glasses plus a small bottle of bubbly from the store turn the basket into an Easter brunch kit for two.",
+     "store": "amazon",
+     "search_query": "mini prosecco glasses set",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "champagne",
+     "skip_if": "Only for adults who drink; swap in sparkling juice otherwise."
+    },
+    {
+     "name": "Reusable woven basket",
+     "why": "A sturdy seagrass or willow basket can be used all year for blankets, plants or groceries. It's part of the gift.",
+     "store": "amazon",
+     "search_query": "woven basket with handle",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "wicker basket",
+     "skip_if": "Large baskets cost more to ship."
+    },
+    {
+     "name": "Paper shred basket filler",
+     "why": "Natural paper shred looks nicer than plastic grass and is recyclable. Sage or cream suit an adult basket.",
+     "store": "amazon",
+     "search_query": "paper shred basket filler natural",
+     "price_hint": "$6-$10",
+     "catalog_id": "",
+     "photo_query": "easter basket",
+     "skip_if": "Messy if knocked over."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  }
+ ],
+ "closing_md": "Easter 2027 is on Sunday, March 28. Order by mid-March so everything arrives in time, then build the basket the night before with paper shred and a handwritten note.",
+ "faq": [
+  {
+   "q": "What do you put in an adult Easter basket?",
+   "a": "Choose a theme, like self-care, cooking or gardening, and pick one main gift plus a few small treats. Add good chocolate and a note."
+  },
+  {
+   "q": "How much should I spend on an adult Easter basket?",
+   "a": "Most adult baskets cost between $30 and $80. One bigger item plus a few small extras keeps the cost reasonable."
+  },
+  {
+   "q": "What can I use instead of an Easter basket?",
+   "a": "A reusable woven basket, a tote bag, a planter or a mixing bowl all work and become part of the gift."
+  }
+ ],
+ "top_picks_md": "- **Best overall:** The self-care basket built around a waffle robe and bath soak.\n- **Best budget:** A wildflower seed mix with dark chocolate eggs.\n- **Most unique:** The herb garden starter kit for the home cook.",
+ "comparison": [
+  {
+   "pick": "Waffle-knit spa robe",
+   "best_for": "Self-care lovers",
+   "price": "$30-$50",
+   "standout": "Light enough for spring"
+  },
+  {
+   "pick": "Herb garden starter kit",
+   "best_for": "Home cooks",
+   "price": "$15-$25",
+   "standout": "Becomes dinner in a month"
+  },
+  {
+   "pick": "Specialty coffee sampler",
+   "best_for": "Him",
+   "price": "$20-$35",
+   "standout": "Makes mornings special"
+  },
+  {
+   "pick": "Brass plant mister",
+   "best_for": "Plant lovers",
+   "price": "$12-$20",
+   "standout": "Pretty enough to display"
+  },
+  {
+   "pick": "Dark chocolate eggs",
+   "best_for": "Every basket",
+   "price": "$10-$18",
+   "standout": "Grown-up chocolate"
+  }
+ ],
+ "editors_take_md": "The best adult Easter baskets have a theme. Pick one interest, choose one main gift that fits it, then add two or three small extras and a little good chocolate. A reusable basket makes the whole thing feel like a gift rather than a pile of candy.",
+ "photo_queries": [
+  "easter basket",
+  "spring gift basket",
+  "easter eggs basket"
+ ],
+ "image_prompts": [
+  "A woven Easter basket for adults filled with a candle, a robe, dark chocolate eggs, a small plant and paper shred on a linen tablecloth, soft spring light"
+ ],
+ "review_notes": [
+  "Easter 2027 is March 28; confirm order-by date against shipping times."
+ ],
+ "pin_variants": [
+  {
+   "overlay_text": "30 Easter Basket Ideas for Adults",
+   "title": "Easter Basket Ideas for Adults (Not Just Chocolate)",
+   "description": "Easter basket ideas for adults: self-care, cooking, plants, gifts for him, cozy reads and grown-up candy. Thoughtful ideas for every budget.",
+   "image_prompt": "Vertical 2:3 photo of a woven Easter basket filled with a candle, chocolate eggs and a small plant on linen, soft spring light, empty area at the top for text. No text, logos or people."
+  },
+  {
+   "overlay_text": "Easter Basket Ideas for Him",
+   "title": "Easter Basket Ideas for Him He'll Actually Like",
+   "description": "Easter basket ideas for men: coffee samplers, grill rubs, hot sauce, merino socks and a leather keychain.",
+   "image_prompt": "Vertical 2:3 photo of a basket with coffee beans, a hot sauce set and wool socks on a wooden table, soft light, empty area at the top for text. No text or people."
+  },
+  {
+   "overlay_text": "Self-Care Easter Basket",
+   "title": "Self-Care Easter Basket Ideas for Her",
+   "description": "A self-care Easter basket: waffle robe, bath soak, silk sleep mask, spring candle and hand cream.",
+   "image_prompt": "Vertical 2:3 flat lay of a waffle robe, bath salts, a silk sleep mask and a candle in a woven basket, soft spring light, empty area at the top for text. No text or logos."
+  }
+ ],
+ "pinterest_board": "Easter Ideas"
+}
