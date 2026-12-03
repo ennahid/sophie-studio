@@ -17,7 +17,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "scrunchies",
-     "skip_if": "Skip it for anyone with very short hair."
+     "skip_if": "Skip it for anyone with very short hair.",
+     "photo_id": "pb1326628"
     },
     {
      "name": "Hydrocolloid pimple patches with a cute tin",
@@ -27,7 +28,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "skincare",
-     "skip_if": "Feels too practical as a solo gift, so pair it with something pretty."
+     "skip_if": "Feels too practical as a solo gift, so pair it with something pretty.",
+     "photo_id": "none"
     },
     {
      "name": "Mini hand cream trio",
@@ -37,7 +39,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "hand cream",
-     "skip_if": "Check for fragrance sensitivity; pick an unscented set if unsure."
+     "skip_if": "Check for fragrance sensitivity; pick an unscented set if unsure.",
+     "photo_id": "none"
     },
     {
      "name": "Heart-shaped ceramic trinket dish",
@@ -47,7 +50,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "jewelry dish",
-     "skip_if": "Breaks if dropped on tile, so wrap it well if you ship it."
+     "skip_if": "Breaks if dropped on tile, so wrap it well if you ship it.",
+     "photo_id": "none"
     },
     {
      "name": "Reusable cork coffee cup",
@@ -95,7 +99,8 @@
      "price_hint": "$12-$22",
      "catalog_id": "",
      "photo_query": "friendship bracelets",
-     "skip_if": "Fiddly for anyone without much patience for crafts."
+     "skip_if": "Fiddly for anyone without much patience for crafts.",
+     "photo_id": "pb3293822"
     },
     {
      "name": "Matching best friend mugs",
@@ -125,7 +130,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "sheet mask",
-     "skip_if": "Not great for very sensitive skin; read the ingredients first."
+     "skip_if": "Not great for very sensitive skin; read the ingredients first.",
+     "photo_id": "none"
     },
     {
      "name": "Scratch-off date ideas poster for friends",
@@ -135,7 +141,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "bucket list",
-     "skip_if": "Mostly fun for planners; free spirits may never scratch it."
+     "skip_if": "Mostly fun for planners; free spirits may never scratch it.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -183,7 +190,8 @@
      "price_hint": "$8-$14",
      "catalog_id": "",
      "photo_query": "ice cubes",
-     "skip_if": "Large molds take a full day to freeze, so make them the night before."
+     "skip_if": "Large molds take a full day to freeze, so make them the night before.",
+     "photo_id": "none"
     },
     {
      "name": "Mini nail polish set in pinks and reds",
@@ -203,7 +211,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "party table",
-     "skip_if": "Single-use, so skip it if your group is trying to cut waste."
+     "skip_if": "Single-use, so skip it if your group is trying to cut waste.",
+     "photo_id": "pb3562628"
     }
    ],
    "photo_query": "",
@@ -221,7 +230,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "tumbler cup",
-     "skip_if": "Engraving can add a few days to delivery; order early."
+     "skip_if": "Engraving can add a few days to delivery; order early.",
+     "photo_id": "pb6795070"
     },
     {
      "name": "Mini jewelry travel case",
@@ -231,7 +241,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "jewelry box",
-     "skip_if": "Too small for chunky necklaces."
+     "skip_if": "Too small for chunky necklaces.",
+     "photo_id": "pb1090711"
     },
     {
      "name": "Houseplant in a ceramic pot",
@@ -261,7 +272,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "candle",
-     "skip_if": "Skip scented picks for friends with migraines or allergies."
+     "skip_if": "Skip scented picks for friends with migraines or allergies.",
+     "photo_id": "pb386607"
     },
     {
      "name": "Personalized birth flower necklace",
@@ -271,7 +283,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "necklace",
-     "skip_if": "Plated chains can tarnish; store it dry and away from perfume."
+     "skip_if": "Plated chains can tarnish; store it dry and away from perfume.",
+     "photo_id": "none"
     },
     {
      "name": "Champagne-scented bath bombs set",
@@ -281,7 +294,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "bath bombs",
-     "skip_if": "Not for friends without a bathtub."
+     "skip_if": "Not for friends without a bathtub.",
+     "photo_id": "pb3203468"
     }
    ],
    "photo_query": "",

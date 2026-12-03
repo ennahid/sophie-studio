@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "cozy entryway runner rug",
-   "image_prompt": "A narrow entryway in winter with an oatmeal wool runner rug on oak floors, a wooden bench, a wool coat on a hook, soft daylight from a side window"
+   "image_prompt": "A narrow entryway in winter with an oatmeal wool runner rug on oak floors, a wooden bench, a wool coat on a hook, soft daylight from a side window",
+   "photo_id": "pb8385162"
   },
   {
    "heading": "2. Give Boots a Proper Home With a Tray and a Bench",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "entryway boots",
-   "image_prompt": "A front hall in winter with a black rubber boot tray filled with grey river stones holding two pairs of snow boots, a small wooden bench and a woven basket, warm lamp light"
+   "image_prompt": "A front hall in winter with a black rubber boot tray filled with grey river stones holding two pairs of snow boots, a small wooden bench and a woven basket, warm lamp light",
+   "photo_id": "pb8323934"
   },
   {
    "heading": "3. Hang a Wool Coat Rail Where Guests Can See It",
@@ -75,14 +77,16 @@
     }
    ],
    "photo_query": "arched mirror",
-   "image_prompt": "A living room in winter with a tall brass arched mirror reflecting a bright window, a cream sofa below, pale afternoon light filling the room"
+   "image_prompt": "A living room in winter with a tall brass arched mirror reflecting a bright window, a cream sofa below, pale afternoon light filling the room",
+   "photo_id": "pb6893060"
   },
   {
    "heading": "5. Paint One Wall a Warm, Muddy Color",
    "body_md": "Cool gray walls feel colder when the sky is gray too. Repainting just the wall behind the sofa in a muddy terracotta, olive or mushroom shade warms the whole room without the commitment of doing all four.\n\nTest three sample pots on the actual wall and look at them at 4 p.m., when winter light is at its weakest. Eggshell finish hides dents better than matte.\n\nThe catch: deep colors need two coats plus a primer if you are going over white. Budget a full weekend.",
    "products": [],
    "photo_query": "terracotta wall",
-   "image_prompt": "A living room with one wall painted muddy terracotta behind a linen sofa, wool throw, ceramic lamp, soft late-afternoon winter light"
+   "image_prompt": "A living room with one wall painted muddy terracotta behind a linen sofa, wool throw, ceramic lamp, soft late-afternoon winter light",
+   "photo_id": "pb6935977"
   },
   {
    "heading": "6. Hang Art at Eye Level, Not Gallery Height",
@@ -118,14 +122,16 @@
     }
    ],
    "photo_query": "gallery wall painting",
-   "image_prompt": "A brass picture light glowing over an oil painting of a winter landscape on a dark green wall, evening, warm light"
+   "image_prompt": "A brass picture light glowing over an oil painting of a winter landscape on a dark green wall, evening, warm light",
+   "photo_id": "none"
   },
   {
    "heading": "8. Try Plaster-Look Paint for Texture",
    "body_md": "Flat walls bounce light harshly. A lime-wash or plaster-effect paint gives a soft, cloudy texture that looks warmer under lamps and hides imperfections in older walls.\n\nIt goes on with a wide brush in crisscross strokes, so it is very forgiving for beginners. Warm whites and sandy beiges are the safest first try.\n\nThe catch: lime wash needs a mineral-friendly primer on painted walls, and it can rub off slightly on light clothing for a few days.",
    "products": [],
    "photo_query": "plaster wall living room",
-   "image_prompt": "A living room wall with soft sand-colored limewash texture, a wooden bench, dried pampas grass in a vase, warm side light"
+   "image_prompt": "A living room wall with soft sand-colored limewash texture, a wooden bench, dried pampas grass in a vase, warm side light",
+   "photo_id": "pb1492431"
   },
   {
    "heading": "9. Pull the Furniture Away From the Walls",
@@ -196,7 +202,8 @@
     }
    ],
    "photo_query": "pouf ottoman",
-   "image_prompt": "A large linen storage ottoman with its lid open showing folded wool throws, in front of a sofa, cozy winter living room"
+   "image_prompt": "A large linen storage ottoman with its lid open showing folded wool throws, in front of a sofa, cozy winter living room",
+   "photo_id": "none"
   },
   {
    "heading": "13. Layer Two Rugs for Warmth Underfoot",
@@ -242,7 +249,8 @@
     }
    ],
    "photo_query": "sofa throw blanket",
-   "image_prompt": "A sofa with three throws in cream chunky knit, camel wool and rust waffle cotton, winter living room, soft natural light"
+   "image_prompt": "A sofa with three throws in cream chunky knit, camel wool and rust waffle cotton, winter living room, soft natural light",
+   "photo_id": "pb4511062"
   },
   {
    "heading": "15. Switch Pillow Covers to Velvet and Wool",
@@ -278,7 +286,8 @@
     }
    ],
    "photo_query": "velvet curtains",
-   "image_prompt": "Floor-length moss green velvet curtains framing a window in a cozy living room at dusk, a lamp glowing, warm light"
+   "image_prompt": "Floor-length moss green velvet curtains framing a window in a cozy living room at dusk, a lamp glowing, warm light",
+   "photo_id": "pb7131604"
   },
   {
    "heading": "17. Put a Sheepskin on a Hard Chair",
@@ -296,7 +305,8 @@
     }
    ],
    "photo_query": "sheepskin rug",
-   "image_prompt": "A white faux sheepskin draped over a wooden spindle chair beside a fireplace, winter evening, warm light"
+   "image_prompt": "A white faux sheepskin draped over a wooden spindle chair beside a fireplace, winter evening, warm light",
+   "photo_id": "none"
   },
   {
    "heading": "18. Style the Coffee Table With a Tray",
@@ -339,7 +349,8 @@
    "body_md": "Bookshelves read as cozy when they look lived in. Group spines in warm color runs, mix in a few objects like ceramics or a framed photo, and leave a little empty space on each shelf.\n\nTop a horizontal stack with a small candle or a brass bookend. Lean some books, stack others horizontally. It breaks up the straight lines.\n\nThe catch: color sorting makes books harder to find. If you actually reread, sort by author and only style the top shelf.",
    "products": [],
    "photo_query": "cozy bookshelf",
-   "image_prompt": "A wooden bookshelf with books grouped by warm colors, small ceramic vases, a framed photo and a trailing plant, warm lamp light"
+   "image_prompt": "A wooden bookshelf with books grouped by warm colors, small ceramic vases, a framed photo and a trailing plant, warm lamp light",
+   "photo_id": "pb1379185"
   },
   {
    "heading": "21. Display Winter Branches in a Tall Vase",
@@ -357,7 +368,8 @@
     }
    ],
    "photo_query": "ceramic vase",
-   "image_prompt": "Bare winter branches and eucalyptus in a tall cream ceramic vase on a wooden console table, soft daylight"
+   "image_prompt": "Bare winter branches and eucalyptus in a tall cream ceramic vase on a wooden console table, soft daylight",
+   "photo_id": "pb8579641"
   },
   {
    "heading": "22. Use Three Light Sources at Different Heights",
@@ -429,7 +441,8 @@
     }
    ],
    "photo_query": "lantern lights",
-   "image_prompt": "Warm white copper fairy lights coiled inside a large glass lantern on a wooden floor beside a sofa, winter evening, cozy glow"
+   "image_prompt": "Warm white copper fairy lights coiled inside a large glass lantern on a wooden floor beside a sofa, winter evening, cozy glow",
+   "photo_id": "pb3841733"
   }
  ],
  "closing_md": "Start with lighting. If you only do one thing this weekend, swap your bulbs to 2700K and add one more lamp at a different height. It costs very little, and it changes how the room feels the same night.",

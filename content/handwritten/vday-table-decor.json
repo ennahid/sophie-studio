@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "pink linen tablecloth",
-   "image_prompt": "A dining table covered in a washed blush linen tablecloth with soft wrinkles, two plates and two wine glasses, warm evening light, Valentine's dinner at home"
+   "image_prompt": "A dining table covered in a washed blush linen tablecloth with soft wrinkles, two plates and two wine glasses, warm evening light, Valentine's dinner at home",
+   "photo_id": "pb8539228"
   },
   {
    "heading": "2. Run a Velvet Runner Down the Middle",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "burgundy velvet table runner",
-   "image_prompt": "A wooden dining table with a burgundy velvet runner down the middle, brass candlesticks and a low bud vase, candlelight, romantic dinner for two"
+   "image_prompt": "A wooden dining table with a burgundy velvet runner down the middle, brass candlesticks and a low bud vase, candlelight, romantic dinner for two",
+   "photo_id": "pb883899"
   },
   {
    "heading": "3. Layer Placemats Over the Cloth",
@@ -75,7 +77,8 @@
     }
    ],
    "photo_query": "low rose centerpiece",
-   "image_prompt": "A low centerpiece of pink garden roses and ranunculus in a shallow ceramic bowl on a dinner table set for two, candlelight, romantic"
+   "image_prompt": "A low centerpiece of pink garden roses and ranunculus in a shallow ceramic bowl on a dinner table set for two, candlelight, romantic",
+   "photo_id": "pb7948554"
   },
   {
    "heading": "5. Use Bud Vases Instead of One Big Bouquet",
@@ -111,7 +114,8 @@
     }
    ],
    "photo_query": "floating roses bowl",
-   "image_prompt": "A wide clear glass bowl with floating red rose heads and three lit floating candles on a dinner table, dark evening, warm glow"
+   "image_prompt": "A wide clear glass bowl with floating red rose heads and three lit floating candles on a dinner table, dark evening, warm glow",
+   "photo_id": "none"
   },
   {
    "heading": "7. Try Dried Flowers for a Centerpiece That Lasts",
@@ -129,7 +133,8 @@
     }
    ],
    "photo_query": "dried flowers pink",
-   "image_prompt": "A low arrangement of dried pink strawflowers, bunny tails and pampas in a cream stoneware jug on a dining table, soft daylight"
+   "image_prompt": "A low arrangement of dried pink strawflowers, bunny tails and pampas in a cream stoneware jug on a dining table, soft daylight",
+   "photo_id": "pb7788003"
   },
   {
    "heading": "8. Fold Napkins Into a Simple Heart Shape",
@@ -147,7 +152,8 @@
     }
    ],
    "photo_query": "heart napkin fold",
-   "image_prompt": "A white dinner plate with a red cloth napkin folded into a heart shape, gold flatware beside it, linen tablecloth, soft light"
+   "image_prompt": "A white dinner plate with a red cloth napkin folded into a heart shape, gold flatware beside it, linen tablecloth, soft light",
+   "photo_id": "none"
   },
   {
    "heading": "9. Dress Up the Table With Gold Flatware",
@@ -165,7 +171,8 @@
     }
    ],
    "photo_query": "gold flatware table setting",
-   "image_prompt": "A place setting with matte gold flatware on a blush linen napkin beside a white plate, candlelight, romantic dinner table"
+   "image_prompt": "A place setting with matte gold flatware on a blush linen napkin beside a white plate, candlelight, romantic dinner table",
+   "photo_id": "pb8061677"
   },
   {
    "heading": "10. Set Out Pink Glassware",
@@ -183,7 +190,8 @@
     }
    ],
    "photo_query": "pink coupe glasses",
-   "image_prompt": "Two pale pink coupe glasses filled with sparkling wine on a dinner table with roses and candles, warm evening light"
+   "image_prompt": "Two pale pink coupe glasses filled with sparkling wine on a dinner table with roses and candles, warm evening light",
+   "photo_id": "none"
   },
   {
    "heading": "11. Add Handwritten Place Cards or Menus",
@@ -201,7 +209,8 @@
     }
    ],
    "photo_query": "handwritten menu card",
-   "image_prompt": "A handwritten dinner menu on cream card resting on a white plate with a sprig of rosemary and a pink napkin, linen tablecloth, soft light"
+   "image_prompt": "A handwritten dinner menu on cream card resting on a white plate with a sprig of rosemary and a pink napkin, linen tablecloth, soft light",
+   "photo_id": "pb6696572"
   },
   {
    "heading": "12. Choose Plates With a Scalloped Edge",
@@ -219,7 +228,8 @@
     }
    ],
    "photo_query": "scalloped plate",
-   "image_prompt": "A cream scalloped ceramic dinner plate with gold flatware and a pink linen napkin on a wooden table, soft daylight from the side"
+   "image_prompt": "A cream scalloped ceramic dinner plate with gold flatware and a pink linen napkin on a wooden table, soft daylight from the side",
+   "photo_id": "pb3483005"
   },
   {
    "heading": "13. Group Taper Candles in Mixed Heights",
@@ -247,7 +257,8 @@
     }
    ],
    "photo_query": "taper candles table",
-   "image_prompt": "Five lit taper candles in red, blush and ivory in brass holders of different heights on a dinner table set for two, dark room, warm glow"
+   "image_prompt": "Five lit taper candles in red, blush and ivory in brass holders of different heights on a dinner table set for two, dark room, warm glow",
+   "photo_id": "pb10533552"
   },
   {
    "heading": "14. Line the Table With Votives",
@@ -283,7 +294,8 @@
     }
    ],
    "photo_query": "cordless lamp dinner table",
-   "image_prompt": "A small brass cordless mushroom lamp glowing on a dinner table set for two with wine glasses and roses, dark room, warm light"
+   "image_prompt": "A small brass cordless mushroom lamp glowing on a dinner table set for two with wine glasses and roses, dark room, warm light",
+   "photo_id": "pb7782610"
   },
   {
    "heading": "16. Hang String Lights Above the Table",
@@ -301,14 +313,16 @@
     }
    ],
    "photo_query": "string lights above dining table",
-   "image_prompt": "Warm white fairy lights draped above a dining table set for a Valentine's dinner, candles and roses, cozy evening, soft glow"
+   "image_prompt": "Warm white fairy lights draped above a dining table set for a Valentine's dinner, candles and roses, cozy evening, soft glow",
+   "photo_id": "none"
   },
   {
    "heading": "17. Scatter Rose Petals, but Only a Few",
    "body_md": "A handful of petals scattered around the plates looks romantic. A whole bag looks like a hotel package. Keep it to a light sprinkle near the centerpiece and the plates.\n\nReal petals from your bouquet look best. Pull them from the outer layer of the roses, which are often slightly bruised anyway.\n\nThe catch: red petals can stain a light linen tablecloth if they get wet. Keep them away from glasses and the water jug.",
    "products": [],
    "photo_query": "rose petals table",
-   "image_prompt": "A few red rose petals scattered on a white linen tablecloth around two plates and a candle, soft evening light, romantic table"
+   "image_prompt": "A few red rose petals scattered on a white linen tablecloth around two plates and a candle, soft evening light, romantic table",
+   "photo_id": "pb2596513"
   },
   {
    "heading": "18. Put a Little Gift on Each Plate",
@@ -326,7 +340,8 @@
     }
    ],
    "photo_query": "small gift on dinner plate",
-   "image_prompt": "A tiny gift box tied with blush velvet ribbon sitting on a white dinner plate with a pink napkin, candle in the background, Valentine's table"
+   "image_prompt": "A tiny gift box tied with blush velvet ribbon sitting on a white dinner plate with a pink napkin, candle in the background, Valentine's table",
+   "photo_id": "pb6805045"
   },
   {
    "heading": "19. Make a Small Dessert Station",
@@ -351,7 +366,8 @@
    "body_md": "The best Valentine's tables feel calm. Before you light the candles, clear away anything that doesn't belong: mail, chargers, the salt shaker you never use.\n\nThen put on a quiet playlist, chill the wine, and let the table do the rest. A small speaker tucked behind the centerpiece keeps the music soft and close.\n\nThe catch: a speaker too close to the candles can get warm. Keep it at least a foot away from any open flame.",
    "products": [],
    "photo_query": "romantic dinner table candles",
-   "image_prompt": "A calm, uncluttered Valentine's dinner table set for two with a low rose centerpiece, taper candles and wine glasses, dark evening, warm glow"
+   "image_prompt": "A calm, uncluttered Valentine's dinner table set for two with a low rose centerpiece, taper candles and wine glasses, dark evening, warm glow",
+   "photo_id": "pb1727912"
   }
  ],
  "closing_md": "Set the table the night before. Flowers have time to open, wax drips are dealt with, and on the day itself you only need to light the candles and pour the wine.",

@@ -17,7 +17,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "stacking toy",
-     "skip_if": "Skip it if the toy shelf is already full of stackers."
+     "skip_if": "Skip it if the toy shelf is already full of stackers.",
+     "photo_id": "pb456616"
     },
     {
      "name": "Touch-and-feel Valentine's board book",
@@ -27,7 +28,8 @@
      "price_hint": "$7-$10",
      "catalog_id": "",
      "photo_query": "board book",
-     "skip_if": "Outgrown fast by kids who already love longer stories."
+     "skip_if": "Outgrown fast by kids who already love longer stories.",
+     "photo_id": "none"
     },
     {
      "name": "Plush heart pillow with a face",
@@ -37,7 +39,8 @@
      "price_hint": "$12-$18",
      "catalog_id": "",
      "photo_query": "heart pillow",
-     "skip_if": "Not for babies under 12 months to sleep with; keep it out of the crib until then."
+     "skip_if": "Not for babies under 12 months to sleep with; keep it out of the crib until then.",
+     "photo_id": "pb4231583"
     },
     {
      "name": "Toddler bath crayons in red and pink",
@@ -47,7 +50,8 @@
      "price_hint": "$8-$14",
      "catalog_id": "",
      "photo_query": "crayons",
-     "skip_if": "Can stain grout if left on for days; wipe them off after each bath."
+     "skip_if": "Can stain grout if left on for days; wipe them off after each bath.",
+     "photo_id": "none"
     },
     {
      "name": "Personalized name puzzle",
@@ -57,7 +61,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "wooden puzzle",
-     "skip_if": "Order early, since personalized items take a week or more to ship."
+     "skip_if": "Order early, since personalized items take a week or more to ship.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "craft kit",
-     "skip_if": "Glitter versions get everywhere; choose a glitter-free kit if you value your carpet."
+     "skip_if": "Glitter versions get everywhere; choose a glitter-free kit if you value your carpet.",
+     "photo_id": "pb762564"
     },
     {
      "name": "Heart sunglasses for kids",
@@ -85,7 +91,8 @@
      "price_hint": "$8-$14",
      "catalog_id": "",
      "photo_query": "heart sunglasses",
-     "skip_if": "Easy to lose, so buy a two-pack if your kid misplaces everything."
+     "skip_if": "Easy to lose, so buy a two-pack if your kid misplaces everything.",
+     "photo_id": "none"
     },
     {
      "name": "Pajamas with a heart print",
@@ -95,7 +102,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "pajamas",
-     "skip_if": "Snug-fit sizing runs small; size up if they're between sizes."
+     "skip_if": "Snug-fit sizing runs small; size up if they're between sizes.",
+     "photo_id": "none"
     },
     {
      "name": "Kids' digital camera",
@@ -105,7 +113,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "kids camera",
-     "skip_if": "Picture quality is basic, so set expectations: it's a toy, not a real camera."
+     "skip_if": "Picture quality is basic, so set expectations: it's a toy, not a real camera.",
+     "photo_id": "pb1700110"
     },
     {
      "name": "Jewelry-making bead kit",
@@ -115,7 +124,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "beads",
-     "skip_if": "Small beads are a choking hazard around younger siblings."
+     "skip_if": "Small beads are a choking hazard around younger siblings.",
+     "photo_id": "none"
     },
     {
      "name": "Cookie decorating kit with heart cutters",
@@ -135,7 +145,8 @@
      "price_hint": "$8-$14",
      "catalog_id": "",
      "photo_query": "glow stars",
-     "skip_if": "Glow fades after about 20 minutes, which is enough for most kids to fall asleep."
+     "skip_if": "Glow fades after about 20 minutes, which is enough for most kids to fall asleep.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -163,7 +174,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "bucket hat",
-     "skip_if": "Some kids find fuzzy fabric itchy; check before buying."
+     "skip_if": "Some kids find fuzzy fabric itchy; check before buying.",
+     "photo_id": "none"
     },
     {
      "name": "Lip balm set in fun flavors",
@@ -173,7 +185,8 @@
      "price_hint": "$8-$14",
      "catalog_id": "",
      "photo_query": "lip balm",
-     "skip_if": "Skip strongly scented versions for kids with sensitive skin."
+     "skip_if": "Skip strongly scented versions for kids with sensitive skin.",
+     "photo_id": "none"
     },
     {
      "name": "Heart-shaped LED night light",
@@ -183,7 +196,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "night light",
-     "skip_if": "The brightest setting can be too bright for sleep; use the low setting at night."
+     "skip_if": "The brightest setting can be too bright for sleep; use the low setting at night.",
+     "photo_id": "pb2898255"
     },
     {
      "name": "Sketchbook and colored pencil set",
@@ -261,7 +275,8 @@
      "price_hint": "$8-$12",
      "catalog_id": "",
      "photo_query": "stickers",
-     "skip_if": "Little ones may stick them on furniture; keep an eye out."
+     "skip_if": "Little ones may stick them on furniture; keep an eye out.",
+     "photo_id": "none"
     },
     {
      "name": "Heart-shaped crayon pack",

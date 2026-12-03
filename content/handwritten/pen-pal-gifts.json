@@ -85,7 +85,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "fountain pen",
-     "skip_if": "Fountain pens need regular cleaning; skip for someone who hates fuss."
+     "skip_if": "Fountain pens need regular cleaning; skip for someone who hates fuss.",
+     "photo_id": "pb1854169"
     },
     {
      "name": "Bottled ink in a seasonal color",
@@ -133,7 +134,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "wax seal",
-     "skip_if": "Wax seals can crack in automated mail sorting; use thicker envelopes or ask for hand canceling."
+     "skip_if": "Wax seals can crack in automated mail sorting; use thicker envelopes or ask for hand canceling.",
+     "photo_id": "pb3237984"
     },
     {
      "name": "Washi tape set in vintage colors",
@@ -143,7 +145,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "washi tape",
-     "skip_if": "Can lift in humid weather or cold mailboxes; press the edges firmly."
+     "skip_if": "Can lift in humid weather or cold mailboxes; press the edges firmly.",
+     "photo_id": "pb926495"
     },
     {
      "name": "Rubber stamp set with ink pad",
@@ -173,7 +176,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "watercolor",
-     "skip_if": "Postcards cost the same to mail as letters in some countries; check the local postal rate."
+     "skip_if": "Postcards cost the same to mail as letters in some countries; check the local postal rate.",
+     "photo_id": "pb1209519"
     }
    ],
    "photo_query": "",
@@ -259,7 +263,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "wildflowers",
-     "skip_if": "Some countries restrict seeds in the mail, so check before sending abroad."
+     "skip_if": "Some countries restrict seeds in the mail, so check before sending abroad.",
+     "photo_id": "none"
     },
     {
      "name": "Mini art prints, set of 10",
@@ -289,7 +294,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "enamel pin",
-     "skip_if": "Pins add thickness, so mail them in a padded envelope, not a regular one."
+     "skip_if": "Pins add thickness, so mail them in a padded envelope, not a regular one.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",

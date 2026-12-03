@@ -28,6 +28,7 @@ from .config import settings
 
 API = "https://api.pexels.com/v1/search"
 PIXABAY = "https://pixabay.com/api/"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; sophie-pipeline/1.0)"}  # Pixabay answers 403 to the default requests UA
 
 
 def _pexels(query: str, used: set[str], orientation: str) -> dict | None:
@@ -87,7 +88,7 @@ def _relevance(query: str, tags: str) -> float:
 
 
 def _pixabay_hits(query: str, orientation: str) -> list[dict]:
-    r = requests.get(PIXABAY, timeout=30, params={
+    r = requests.get(PIXABAY, timeout=30, headers=UA, params={
         "key": settings.pixabay_key, "q": query[:100], "image_type": "photo", "safesearch": "true", "per_page": 50,
         "orientation": "horizontal" if orientation == "landscape" else "vertical", "min_width": 1000,
     })
@@ -124,7 +125,7 @@ def _pixabay(query: str, used: set[str], orientation: str) -> dict | None:
 
 
 def _pixabay_by_id(pid: str) -> dict | None:
-    r = requests.get(PIXABAY, timeout=30, params={"key": settings.pixabay_key, "id": pid.removeprefix("pb")})
+    r = requests.get(PIXABAY, timeout=30, headers=UA, params={"key": settings.pixabay_key, "id": pid.removeprefix("pb")})
     r.raise_for_status()
     hits = r.json().get("hits", [])
     if not hits:
@@ -145,7 +146,7 @@ def _one(wp, q: str, used: set[str], name: str, orientation: str, alt_hint: str 
         p = _pixabay_by_id(pin) if pin and settings.pixabay_key else _search(q, used, orientation)
         if not p:
             return None
-        img = requests.get(p["src"], timeout=60)
+        img = requests.get(p["src"], timeout=60, headers=UA)
         img.raise_for_status()
         alt = (alt_hint or p.get("alt") or q).strip()[:120]
         with tempfile.TemporaryDirectory() as tmp:
