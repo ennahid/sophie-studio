@@ -21,14 +21,16 @@
     }
    ],
    "photo_query": "jack o lantern",
-   "image_prompt": "Glowing carved jack-o'-lanterns lined up on wooden porch steps at dusk, Halloween evening"
+   "image_prompt": "Glowing carved jack-o'-lanterns lined up on wooden porch steps at dusk, Halloween evening",
+   "photo_id": "pb309296"
   },
   {
    "heading": "2. Go Black and White for an Elegant Look",
    "body_md": "A black and white palette feels stylish rather than cartoonish. Black pumpkins, white pumpkins, black lanterns and a simple black wreath look sophisticated on any porch.\n\nAdd buffalo check or a striped rug for pattern. This look works well on modern and farmhouse homes alike.\n\nThe catch: all black can disappear at night. Add warm lights or candles so the display still shows after dark.",
    "products": [],
    "photo_query": "black white pumpkins",
-   "image_prompt": "Black and white pumpkins with black lanterns on a front porch, elegant Halloween decor, dusk light"
+   "image_prompt": "Black and white pumpkins with black lanterns on a front porch, elegant Halloween decor, dusk light",
+   "photo_id": "pb6738156"
   },
   {
    "heading": "3. Hang a Black Wreath on the Door",
@@ -46,7 +48,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A black feather wreath on a white front door with a pumpkin below, moody Halloween light"
+   "image_prompt": "A black feather wreath on a white front door with a pumpkin below, moody Halloween light",
+   "photo_id": "none"
   },
   {
    "heading": "4. Paint Pumpkins Instead of Carving",
@@ -64,7 +67,8 @@
     }
    ],
    "photo_query": "painted pumpkins",
-   "image_prompt": "Pumpkins painted black, white and gold on a wooden table, autumn daylight"
+   "image_prompt": "Pumpkins painted black, white and gold on a wooden table, autumn daylight",
+   "photo_id": "pb1642318"
   },
   {
    "heading": "5. Add Lanterns With Flickering Candles",
@@ -82,7 +86,8 @@
     }
    ],
    "photo_query": "lantern halloween",
-   "image_prompt": "Black lanterns with glowing candles on a porch beside pumpkins at night, Halloween"
+   "image_prompt": "Black lanterns with glowing candles on a porch beside pumpkins at night, Halloween",
+   "photo_id": "pb7418944"
   },
   {
    "heading": "6. Style the Mantel With Candles and Branches",
@@ -100,7 +105,8 @@
     }
    ],
    "photo_query": "halloween mantel",
-   "image_prompt": "A Halloween mantel with black branches in a vase, black taper candles and small pumpkins, moody light"
+   "image_prompt": "A Halloween mantel with black branches in a vase, black taper candles and small pumpkins, moody light",
+   "photo_id": "none"
   },
   {
    "heading": "7. Make a Spooky Front Porch With Crows",
@@ -118,14 +124,16 @@
     }
    ],
    "photo_query": "raven",
-   "image_prompt": "Black crows perched on a porch railing beside pumpkins and lanterns, foggy autumn evening"
+   "image_prompt": "Black crows perched on a porch railing beside pumpkins and lanterns, foggy autumn evening",
+   "photo_id": "pb5426192"
   },
   {
    "heading": "8. Set a Halloween Dinner Table",
    "body_md": "A dark tablecloth, black candlesticks, small pumpkins and dried flowers create a moody table for a Halloween dinner party. It works for adults and kids.\n\nUse black or orange napkins and mix in gold flatware for glamour. Add place cards on mini pumpkins.\n\nThe catch: dark tables can be hard to see at night. Use plenty of candles so guests can see their food.",
    "products": [],
    "photo_query": "halloween table",
-   "image_prompt": "A Halloween dinner table with a dark tablecloth, black candles, small pumpkins and dried flowers, candlelight"
+   "image_prompt": "A Halloween dinner table with a dark tablecloth, black candles, small pumpkins and dried flowers, candlelight",
+   "photo_id": "pb9105391"
   },
   {
    "heading": "9. Use Cheesecloth for Ghostly Drapes",
@@ -143,7 +151,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Torn cheesecloth draped over a porch railing with jack-o'-lanterns below, misty Halloween night"
+   "image_prompt": "Torn cheesecloth draped over a porch railing with jack-o'-lanterns below, misty Halloween night",
+   "photo_id": "none"
   },
   {
    "heading": "10. Light the Path With Luminaries",
@@ -161,7 +170,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Paper bag luminaries with cut-out bats glowing along a front walkway at night, Halloween"
+   "image_prompt": "Paper bag luminaries with cut-out bats glowing along a front walkway at night, Halloween",
+   "photo_id": "pb451231"
   },
   {
    "heading": "11. Hang Bats on the Wall",
@@ -179,7 +189,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Black paper bats flying across a white wall above a console in an entryway, Halloween decor"
+   "image_prompt": "Black paper bats flying across a white wall above a console in an entryway, Halloween decor",
+   "photo_id": "none"
   },
   {
    "heading": "12. Add a Witch Hat Display",
@@ -197,14 +208,16 @@
     }
    ],
    "photo_query": "witch hat",
-   "image_prompt": "Black witch hats hanging at different heights over a porch with glowing lanterns below, Halloween night"
+   "image_prompt": "Black witch hats hanging at different heights over a porch with glowing lanterns below, Halloween night",
+   "photo_id": "none"
   },
   {
    "heading": "13. Make a Potion Bottle Collection",
    "body_md": "Old glass bottles with handmade labels like bat wings or eye of newt make a fun display on a shelf or bar cart. Add colored water or dried herbs inside.\n\nThrift stores are full of interesting bottles. Print vintage-style labels at home. Group them on a tray so they look like a set.\n\nThe catch: glass bottles can break. Keep them up high if you have kids or pets.",
    "products": [],
    "photo_query": "potion bottles",
-   "image_prompt": "Old glass potion bottles with handwritten labels on a wooden shelf with candles, moody light"
+   "image_prompt": "Old glass potion bottles with handwritten labels on a wooden shelf with candles, moody light",
+   "photo_id": "pb1249050"
   },
   {
    "heading": "14. Use Orange String Lights",
@@ -222,7 +235,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Orange string lights along a porch railing with jack-o'-lanterns below at night, Halloween"
+   "image_prompt": "Orange string lights along a porch railing with jack-o'-lanterns below at night, Halloween",
+   "photo_id": "none"
   },
   {
    "heading": "15. Add Spooky Doormats",
@@ -240,7 +254,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A Halloween coir doormat layered over a black and white check rug at a front door, autumn day"
+   "image_prompt": "A Halloween coir doormat layered over a black and white check rug at a front door, autumn day",
+   "photo_id": "none"
   },
   {
    "heading": "16. Decorate With Skeletons in Funny Poses",
@@ -258,14 +273,16 @@
     }
    ],
    "photo_query": "skeleton",
-   "image_prompt": "A plastic skeleton posed sitting in a porch rocking chair with a pumpkin on its lap, autumn daylight"
+   "image_prompt": "A plastic skeleton posed sitting in a porch rocking chair with a pumpkin on its lap, autumn daylight",
+   "photo_id": "pb2267910"
   },
   {
    "heading": "17. Fill a Bowl With Faux Spiders",
    "body_md": "A bowl of black faux spiders on the coffee table or entry console is a small, fun touch. Kids love it.\n\nMix sizes and add a few cobwebs. Keep the rest of the room simple. Hide a few on bookshelves and lampshades for guests to find. One big spider on the mirror makes people jump.\n\nThe catch: small spiders are a choking hazard for babies and pets. Keep them high.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A glass bowl filled with faux black spiders and cobwebs on a coffee table, Halloween decor"
+   "image_prompt": "A glass bowl filled with faux black spiders and cobwebs on a coffee table, Halloween decor",
+   "photo_id": "none"
   },
   {
    "heading": "18. Make a Ghost Garland",
@@ -283,7 +300,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A white felt ghost garland hanging across a mantel with small pumpkins below, soft daylight"
+   "image_prompt": "A white felt ghost garland hanging across a mantel with small pumpkins below, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "19. Swap Pillows for Halloween Prints",
@@ -301,7 +319,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Black and orange Halloween pillows on a cream sofa with a plaid throw, cozy autumn daylight"
+   "image_prompt": "Black and orange Halloween pillows on a cream sofa with a plaid throw, cozy autumn daylight",
+   "photo_id": "none"
   },
   {
    "heading": "20. Create a Candy Station",
@@ -319,14 +338,16 @@
     }
    ],
    "photo_query": "cauldron",
-   "image_prompt": "A black cauldron full of wrapped candy by a front door with a glowing lantern, Halloween night"
+   "image_prompt": "A black cauldron full of wrapped candy by a front door with a glowing lantern, Halloween night",
+   "photo_id": "pb5805063"
   },
   {
    "heading": "21. Use Dried Flowers in Dark Tones",
    "body_md": "Dried flowers in black, burgundy and rust look moody and elegant. Put them in a tall vase on the table or mantel.\n\nDried bunny tails, pampas and eucalyptus can be spray painted black. They last all season. Mix in a few branches for height. Black dried flowers look striking against a white wall.\n\nThe catch: dried flowers shed. Keep them away from food.",
    "products": [],
    "photo_query": "dried flowers",
-   "image_prompt": "A vase of dried flowers in dark burgundy and black tones on a wooden table, moody light"
+   "image_prompt": "A vase of dried flowers in dark burgundy and black tones on a wooden table, moody light",
+   "photo_id": "pb5459511"
   },
   {
    "heading": "22. Light Up the Windows",
@@ -344,7 +365,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Black bat and cat silhouettes in a glowing orange window at night, Halloween"
+   "image_prompt": "Black bat and cat silhouettes in a glowing orange window at night, Halloween",
+   "photo_id": "pb18108"
   },
   {
    "heading": "23. Decorate the Front Yard With Tombstones",
@@ -362,14 +384,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Foam tombstones on a front lawn with fog and orange lights at night, Halloween"
+   "image_prompt": "Foam tombstones on a front lawn with fog and orange lights at night, Halloween",
+   "photo_id": "none"
   },
   {
    "heading": "24. Make a Cozy Halloween Movie Corner",
    "body_md": "A blanket, a bowl of popcorn and a few small pumpkins make a cozy corner for Halloween movie nights. It's a fun tradition for kids and adults.\n\nAdd a plaid throw and some candles. Keep spooky films on hand. Add a few pillows and a small side table for snacks. Fairy lights in a jar make it feel magical.\n\nThe catch: popcorn and candles don't mix. Keep candles on high shelves.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A cozy sofa corner with a plaid blanket, a bowl of popcorn and small pumpkins, warm evening light"
+   "image_prompt": "A cozy sofa corner with a plaid blanket, a bowl of popcorn and small pumpkins, warm evening light",
+   "photo_id": "pb825636"
   },
   {
    "heading": "25. Store It All in Labeled Bins",
@@ -387,7 +411,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Clear storage bins labeled Halloween with pumpkins and lanterns inside on a shelf, bright daylight"
+   "image_prompt": "Clear storage bins labeled Halloween with pumpkins and lanterns inside on a shelf, bright daylight",
+   "photo_id": "none"
   }
  ],
  "closing_md": "Start with jack-o'-lanterns on the steps and lanterns by the door. Those two touches do most of the work.",
@@ -409,7 +434,7 @@
  "comparison": [],
  "editors_take_md": "The best Halloween decor has a theme and a palette. Pick elegant, spooky or cute, stick to a few colors, and use lots of candlelight. Real pumpkins and good lighting beat any inflatable.",
  "photo_queries": [
-  "jack o lantern",
+  "pb4585684",
   "halloween pumpkins",
   "halloween decoration"
  ],

@@ -17,7 +17,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "flannel",
-     "skip_if": "Size up if he layers a sweater underneath."
+     "skip_if": "Size up if he layers a sweater underneath.",
+     "photo_id": "none"
     },
     {
      "name": "Merino wool beanie",
@@ -27,7 +28,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "beanie",
-     "skip_if": "Pick a neutral like charcoal or navy."
+     "skip_if": "Pick a neutral like charcoal or navy.",
+     "photo_id": "none"
     },
     {
      "name": "Moccasin slippers",
@@ -37,7 +39,8 @@
      "price_hint": "$35-$60",
      "catalog_id": "",
      "photo_query": "slippers",
-     "skip_if": "Check his size; slippers often run small."
+     "skip_if": "Check his size; slippers often run small.",
+     "photo_id": "none"
     },
     {
      "name": "Heated throw blanket",
@@ -47,7 +50,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "blanket",
-     "skip_if": "Check the cord reaches his favorite seat."
+     "skip_if": "Check the cord reaches his favorite seat.",
+     "photo_id": "pb10238586"
     },
     {
      "name": "Touchscreen gloves",
@@ -57,7 +61,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "gloves",
-     "skip_if": "Cheaper pairs stop working quickly; read reviews."
+     "skip_if": "Cheaper pairs stop working quickly; read reviews.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "thermometer",
-     "skip_if": "Skip if he already swears by one."
+     "skip_if": "Skip if he already swears by one.",
+     "photo_id": "none"
     },
     {
      "name": "Cast iron skillet",
@@ -85,7 +91,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "cast iron",
-     "skip_if": "Heavy, and it needs seasoning."
+     "skip_if": "Heavy, and it needs seasoning.",
+     "photo_id": "pb4229579"
     },
     {
      "name": "Chef's knife",
@@ -95,7 +102,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "chef knife",
-     "skip_if": "Pair it with a sharpener."
+     "skip_if": "Pair it with a sharpener.",
+     "photo_id": "pb573958"
     },
     {
      "name": "Hot sauce sampler",
@@ -105,7 +113,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "hot sauce",
-     "skip_if": "Not for spice-averse eaters."
+     "skip_if": "Not for spice-averse eaters.",
+     "photo_id": "none"
     },
     {
      "name": "Personalized cutting board",
@@ -115,7 +124,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "cutting board",
-     "skip_if": "Hand wash only."
+     "skip_if": "Hand wash only.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$40-$100",
      "catalog_id": "",
      "photo_query": "earbuds",
-     "skip_if": "Check his phone type for best compatibility."
+     "skip_if": "Check his phone type for best compatibility.",
+     "photo_id": "pb6849119"
     },
     {
      "name": "Portable charger",
@@ -143,7 +154,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "phone charger",
-     "skip_if": "Check it supports his phone."
+     "skip_if": "Check it supports his phone.",
+     "photo_id": "pb1641909"
     },
     {
      "name": "Bluetooth speaker",
@@ -153,7 +165,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "speaker",
-     "skip_if": "Some sound thin; read reviews."
+     "skip_if": "Some sound thin; read reviews.",
+     "photo_id": "pb2557527"
     },
     {
      "name": "Smart tracker tags",
@@ -163,7 +176,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "keys",
-     "skip_if": "Check it works with his phone type."
+     "skip_if": "Check it works with his phone type.",
+     "photo_id": "none"
     },
     {
      "name": "Charging station for the nightstand",
@@ -173,7 +187,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "phone",
-     "skip_if": "Check it fits his devices."
+     "skip_if": "Check it fits his devices.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "wallet",
-     "skip_if": "Some prefer a specific style; ask first."
+     "skip_if": "Some prefer a specific style; ask first.",
+     "photo_id": "pb522549"
     },
     {
      "name": "Multi-tool",
@@ -201,7 +217,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "multitool",
-     "skip_if": "Check blade laws if he travels."
+     "skip_if": "Check blade laws if he travels.",
+     "photo_id": "pb7106433"
     },
     {
      "name": "Insulated travel mug",
@@ -211,7 +228,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "travel mug",
-     "skip_if": "Check it fits his car's cupholder."
+     "skip_if": "Check it fits his car's cupholder.",
+     "photo_id": "none"
     },
     {
      "name": "Leather valet tray",
@@ -221,7 +239,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "leather tray",
-     "skip_if": "Small; pair it with a card."
+     "skip_if": "Small; pair it with a card.",
+     "photo_id": "none"
     },
     {
      "name": "Classic watch",
@@ -231,7 +250,8 @@
      "price_hint": "$50-$120",
      "catalog_id": "",
      "photo_query": "watch",
-     "skip_if": "Many men only check their phone."
+     "skip_if": "Many men only check their phone.",
+     "photo_id": "pb1869928"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "headlamp",
-     "skip_if": "Check the lumens; cheap ones are dim."
+     "skip_if": "Check the lumens; cheap ones are dim.",
+     "photo_id": "pb4403432"
     },
     {
      "name": "Merino hiking socks",
@@ -259,7 +280,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "socks",
-     "skip_if": "Get the right size."
+     "skip_if": "Get the right size.",
+     "photo_id": "pb3981234"
     },
     {
      "name": "Insulated water bottle",
@@ -269,7 +291,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "water bottle",
-     "skip_if": "He may already own a few."
+     "skip_if": "He may already own a few.",
+     "photo_id": "none"
     },
     {
      "name": "Hand warmers, rechargeable",
@@ -279,7 +302,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "hands winter",
-     "skip_if": "Battery life varies by model."
+     "skip_if": "Battery life varies by model.",
+     "photo_id": "none"
     },
     {
      "name": "Camp chair with cupholder",
@@ -289,7 +313,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "camping chair",
-     "skip_if": "Bulky to store."
+     "skip_if": "Bulky to store.",
+     "photo_id": "pb4553623"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "whiskey",
-     "skip_if": "Only for men who drink."
+     "skip_if": "Only for men who drink.",
+     "photo_id": "pb428319"
     },
     {
      "name": "Bestselling book in his genre",
@@ -317,7 +343,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "book",
-     "skip_if": "Check he hasn't read it."
+     "skip_if": "Check he hasn't read it.",
+     "photo_id": "pb7627999"
     },
     {
      "name": "Puzzle or strategy board game",
@@ -327,7 +354,8 @@
      "price_hint": "$25-$50",
      "catalog_id": "",
      "photo_query": "board game",
-     "skip_if": "Choose one that suits his group's size."
+     "skip_if": "Choose one that suits his group's size.",
+     "photo_id": "pb1511866"
     },
     {
      "name": "Beard grooming kit",
@@ -337,7 +365,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "beard",
-     "skip_if": "Only for bearded men."
+     "skip_if": "Only for bearded men.",
+     "photo_id": "none"
     },
     {
      "name": "Massage gun",
@@ -347,7 +376,8 @@
      "price_hint": "$50-$90",
      "catalog_id": "",
      "photo_query": "massage",
-     "skip_if": "Check with a doctor if he has medical concerns."
+     "skip_if": "Check with a doctor if he has medical concerns.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -365,7 +395,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "pocket knife",
-     "skip_if": "Check local blade laws."
+     "skip_if": "Check local blade laws.",
+     "photo_id": "pb657712"
     },
     {
      "name": "Premium lip balm and hand salve",
@@ -375,7 +406,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "balm",
-     "skip_if": "Unscented is the safe choice."
+     "skip_if": "Unscented is the safe choice.",
+     "photo_id": "none"
     },
     {
      "name": "Car phone mount",
@@ -385,7 +417,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "car",
-     "skip_if": "Check it fits his car vents."
+     "skip_if": "Check it fits his car vents.",
+     "photo_id": "pb1048294"
     },
     {
      "name": "Gourmet coffee beans",
@@ -395,7 +428,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "coffee beans",
-     "skip_if": "Check he uses whole beans or ground."
+     "skip_if": "Check he uses whole beans or ground.",
+     "photo_id": "pb2317201"
     },
     {
      "name": "Wool socks bundle",
@@ -405,7 +439,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "wool socks",
-     "skip_if": "Pick his size."
+     "skip_if": "Pick his size.",
+     "photo_id": "pb4668130"
     }
    ],
    "photo_query": "",
@@ -462,9 +497,9 @@
  ],
  "editors_take_md": "Look at what he uses every day and give him a better one. A slim wallet, a sharp knife or warm socks will be used far more than a novelty gadget. Add a small treat and a card, and you're done.",
  "photo_queries": [
-  "christmas gift",
-  "christmas presents",
-  "cozy christmas"
+  "pb4663231",
+  "pb5842978",
+  "pb1975215"
  ],
  "image_prompts": [
   "Christmas gifts for him on a wooden table: a leather wallet, a flannel shirt, a travel mug and a wrapped present with a red ribbon, warm holiday light"

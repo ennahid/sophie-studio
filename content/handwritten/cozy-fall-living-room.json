@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "cozy blanket sofa",
-   "image_prompt": "A chunky cream knit throw draped over the arm of a linen sofa with rust pillows, warm autumn light"
+   "image_prompt": "A chunky cream knit throw draped over the arm of a linen sofa with rust pillows, warm autumn light",
+   "photo_id": "pb9327786"
   },
   {
    "heading": "2. Swap Pillow Covers for Fall Colors",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "sofa pillows",
-   "image_prompt": "Rust, olive and mustard velvet pillows on a cream sofa, cozy autumn living room, soft daylight"
+   "image_prompt": "Rust, olive and mustard velvet pillows on a cream sofa, cozy autumn living room, soft daylight",
+   "photo_id": "pb5480071"
   },
   {
    "heading": "3. Add Warm Lamps Instead of Overhead Light",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "living room lamp",
-   "image_prompt": "A cozy living room lit by table lamps with warm bulbs in the evening, autumn atmosphere"
+   "image_prompt": "A cozy living room lit by table lamps with warm bulbs in the evening, autumn atmosphere",
+   "photo_id": "pb1662065"
   },
   {
    "heading": "4. Light Candles Every Evening",
@@ -75,14 +78,16 @@
     }
    ],
    "photo_query": "candles autumn",
-   "image_prompt": "Three candles of different heights glowing on a wooden coffee table with a small pumpkin, autumn evening"
+   "image_prompt": "Three candles of different heights glowing on a wooden coffee table with a small pumpkin, autumn evening",
+   "photo_id": "pb4582300"
   },
   {
    "heading": "5. Bring in Branches and Dried Stems",
    "body_md": "A tall vase of branches with fall leaves, dried eucalyptus or pampas adds height and texture. It's a simple, natural way to bring the season inside.\n\nForage branches from a walk, or buy dried stems that last all season. Place the vase on a console or in a corner.\n\nThe catch: real leaves dry out and drop. Faux stems last for years.",
    "products": [],
    "photo_query": "autumn branches vase",
-   "image_prompt": "A tall vase of autumn branches with orange leaves on a wooden console in a living room, soft daylight"
+   "image_prompt": "A tall vase of autumn branches with orange leaves on a wooden console in a living room, soft daylight",
+   "photo_id": "pb8417703"
   },
   {
    "heading": "6. Add a Textured Rug",
@@ -100,7 +105,8 @@
     }
    ],
    "photo_query": "living room rug",
-   "image_prompt": "A wool rug layered over a jute rug in a cozy living room with a sofa and throws, soft daylight"
+   "image_prompt": "A wool rug layered over a jute rug in a cozy living room with a sofa and throws, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "7. Style the Coffee Table With Fall Touches",
@@ -118,7 +124,8 @@
     }
    ],
    "photo_query": "coffee table decor",
-   "image_prompt": "A wooden tray on a coffee table with a candle, a small pumpkin, books and dried stems, autumn light"
+   "image_prompt": "A wooden tray on a coffee table with a candle, a small pumpkin, books and dried stems, autumn light",
+   "photo_id": "pb10509572"
   },
   {
    "heading": "8. Use Pumpkins Inside",
@@ -136,7 +143,8 @@
     }
    ],
    "photo_query": "pumpkins interior",
-   "image_prompt": "Small white and green heirloom pumpkins on a wooden mantel with candles, cozy autumn light"
+   "image_prompt": "Small white and green heirloom pumpkins on a wooden mantel with candles, cozy autumn light",
+   "photo_id": "none"
   },
   {
    "heading": "9. Swap Curtains for Heavier Fabrics",
@@ -154,7 +162,8 @@
     }
    ],
    "photo_query": "curtains",
-   "image_prompt": "Rust velvet curtains on a living room window with a cozy armchair nearby, soft autumn daylight"
+   "image_prompt": "Rust velvet curtains on a living room window with a cozy armchair nearby, soft autumn daylight",
+   "photo_id": "pb6878003"
   },
   {
    "heading": "10. Make a Reading Nook",
@@ -172,7 +181,8 @@
     }
    ],
    "photo_query": "reading corner",
-   "image_prompt": "A cozy reading nook with an armchair, a throw, a floor lamp and a stack of books, autumn afternoon light"
+   "image_prompt": "A cozy reading nook with an armchair, a throw, a floor lamp and a stack of books, autumn afternoon light",
+   "photo_id": "pb3950679"
   },
   {
    "heading": "11. Decorate the Mantel for Fall",
@@ -190,14 +200,16 @@
     }
    ],
    "photo_query": "fall mantel",
-   "image_prompt": "A fall mantel with a leaf garland, candlesticks, small pumpkins and leaning art, cozy light"
+   "image_prompt": "A fall mantel with a leaf garland, candlesticks, small pumpkins and leaning art, cozy light",
+   "photo_id": "none"
   },
   {
    "heading": "12. Add Wood and Natural Textures",
    "body_md": "Wood, rattan, leather and wool make a room feel warm in fall. Swap glass or metal accents for wood bowls, woven baskets and leather pillows.\n\nA wooden bowl of pinecones or a stack of firewood by the fireplace adds texture. Natural pieces suit every season. A leather pillow and a rattan lamp are easy places to start.\n\nThe catch: too many textures look busy. Repeat a few.",
    "products": [],
    "photo_query": "wooden bowl",
-   "image_prompt": "A wooden bowl of pinecones on a coffee table beside a woven basket and a leather pillow, autumn light"
+   "image_prompt": "A wooden bowl of pinecones on a coffee table beside a woven basket and a leather pillow, autumn light",
+   "photo_id": "pb2368995"
   },
   {
    "heading": "13. Put Out a Basket of Firewood",
@@ -215,21 +227,24 @@
     }
    ],
    "photo_query": "firewood",
-   "image_prompt": "A basket of birch firewood logs beside a fireplace in a cozy living room, warm light"
+   "image_prompt": "A basket of birch firewood logs beside a fireplace in a cozy living room, warm light",
+   "photo_id": "pb887524"
   },
   {
    "heading": "14. Add Fall Art",
    "body_md": "Swap a summer print for fall landscapes, vintage still lifes or simple leaf prints. It's an easy way to change the mood.\n\nPrintable art is cheap and easy to swap into existing frames. Keep summer prints behind fall ones in the frame. Thrift stores often have lovely vintage frames.\n\nThe catch: too much seasonal art can look themed. One or two pieces is plenty.",
    "products": [],
    "photo_query": "autumn landscape painting",
-   "image_prompt": "A framed autumn landscape print above a sofa with fall pillows, cozy living room, soft daylight"
+   "image_prompt": "A framed autumn landscape print above a sofa with fall pillows, cozy living room, soft daylight",
+   "photo_id": "pb86721"
   },
   {
    "heading": "15. Use a Warm Color Palette",
    "body_md": "Warm colors make a room feel cozy. Bring in rust, terracotta, mustard and olive through pillows, throws and flowers.\n\nKeep the walls and big furniture neutral so you can change accents each season. Cream and warm wood tie it together. Even a single rust vase helps.\n\nThe catch: warm colors in a dark room can feel heavy. Balance them with cream and lots of light.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A cozy living room with rust, mustard and olive accents on a cream sofa and warm wood furniture, autumn light"
+   "image_prompt": "A cozy living room with rust, mustard and olive accents on a cream sofa and warm wood furniture, autumn light",
+   "photo_id": "pb10505991"
   },
   {
    "heading": "16. Make a Hot Drink Station",
@@ -247,7 +262,8 @@
     }
    ],
    "photo_query": "hot chocolate",
-   "image_prompt": "A tray with ceramic mugs, cocoa, tea and cinnamon sticks on a bar cart in a living room, cozy light"
+   "image_prompt": "A tray with ceramic mugs, cocoa, tea and cinnamon sticks on a bar cart in a living room, cozy light",
+   "photo_id": "pb5828239"
   },
   {
    "heading": "17. Bring in a Pouf or Ottoman",
@@ -265,28 +281,32 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A chunky knit pouf beside a sofa with a throw blanket in a cozy living room, soft autumn light"
+   "image_prompt": "A chunky knit pouf beside a sofa with a throw blanket in a cozy living room, soft autumn light",
+   "photo_id": "pb7697244"
   },
   {
    "heading": "18. Use Seasonal Scent",
    "body_md": "A simmer pot of oranges, cinnamon and cloves on the stove fills the house with a fall scent. It's cheap and natural.\n\nReed diffusers with apple or cedar scents work in the living room. Keep scents light. Add a few apple slices or a vanilla bean for a sweeter scent. Top up the water every half hour.\n\nThe catch: simmer pots need watching. Never leave the stove unattended.",
    "products": [],
    "photo_query": "cinnamon oranges",
-   "image_prompt": "A pot of orange slices, cinnamon sticks and cloves simmering on a stove, warm cozy light"
+   "image_prompt": "A pot of orange slices, cinnamon sticks and cloves simmering on a stove, warm cozy light",
+   "photo_id": "pb2926"
   },
   {
    "heading": "19. Add Plants That Love Fall Light",
    "body_md": "Plants keep a room fresh as the weather turns. Snake plants, ZZ plants and pothos handle lower fall light.\n\nPut them in warm-toned pots like terracotta. Group a few near a window. Wipe dust off the leaves so they catch more light. A trailing pothos on a bookshelf softens the room.\n\nThe catch: plants need less water in fall. Cut back watering as days get shorter.",
    "products": [],
    "photo_query": "houseplant terracotta",
-   "image_prompt": "Houseplants in terracotta pots grouped near a window in a cozy living room, soft autumn light"
+   "image_prompt": "Houseplants in terracotta pots grouped near a window in a cozy living room, soft autumn light",
+   "photo_id": "pb7367379"
   },
   {
    "heading": "20. Edit Before You Decorate",
    "body_md": "A cozy room isn't a cluttered one. Before adding fall decor, put away summer pieces and clear surfaces.\n\nPut summer pillows, light throws and beachy accents in a bin. That way fall decor has space. Donate anything you didn't use last year. Then add fall pieces one at a time and stop when the room feels cozy.\n\nThe catch: it takes an afternoon. It's worth it so the room feels calm.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A tidy, calm living room with a few fall pillows and a throw on a cream sofa, soft daylight"
+   "image_prompt": "A tidy, calm living room with a few fall pillows and a throw on a cream sofa, soft daylight",
+   "photo_id": "pb2882718"
   }
  ],
  "closing_md": "Start with pillows, a throw and warm lamps. Those three swaps change the room the most for the least money.",
@@ -308,7 +328,7 @@
  "comparison": [],
  "editors_take_md": "Fall decor works best when it's about comfort. Soft throws, warm light and a candle do more than any themed decor. Swap a few pieces, clear the clutter, and the room will feel like a hug all season.",
  "photo_queries": [
-  "cozy living room",
+  "pb1961070",
   "autumn interior",
   "cozy blanket sofa"
  ],

@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "thanksgiving table",
-   "image_prompt": "A Thanksgiving table with an oatmeal linen tablecloth, white plates, candles and small pumpkins, warm light"
+   "image_prompt": "A Thanksgiving table with an oatmeal linen tablecloth, white plates, candles and small pumpkins, warm light",
+   "photo_id": "pb8539228"
   },
   {
    "heading": "2. Run a Garland of Eucalyptus Down the Middle",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "eucalyptus",
-   "image_prompt": "A loose eucalyptus garland down the center of a Thanksgiving table with small pumpkins and pears, warm light"
+   "image_prompt": "A loose eucalyptus garland down the center of a Thanksgiving table with small pumpkins and pears, warm light",
+   "photo_id": "pb384363"
   },
   {
    "heading": "3. Keep the Centerpiece Low",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "autumn centerpiece",
-   "image_prompt": "A long low centerpiece of rust dahlias and cream roses in a wooden box on a Thanksgiving table, warm light"
+   "image_prompt": "A long low centerpiece of rust dahlias and cream roses in a wooden box on a Thanksgiving table, warm light",
+   "photo_id": "pb2906464"
   },
   {
    "heading": "4. Add Candles at Different Heights",
@@ -75,7 +78,8 @@
     }
    ],
    "photo_query": "candles table",
-   "image_prompt": "Tall taper candles in brass holders and votives glowing on a Thanksgiving table, cozy evening light"
+   "image_prompt": "Tall taper candles in brass holders and votives glowing on a Thanksgiving table, cozy evening light",
+   "photo_id": "pb4220874"
   },
   {
    "heading": "5. Use Mini Pumpkins as Place Cards",
@@ -93,7 +97,8 @@
     }
    ],
    "photo_query": "mini pumpkins",
-   "image_prompt": "A small white pumpkin with a handwritten name tag on a dinner plate at a Thanksgiving table, soft light"
+   "image_prompt": "A small white pumpkin with a handwritten name tag on a dinner plate at a Thanksgiving table, soft light",
+   "photo_id": "pb8336286"
   },
   {
    "heading": "6. Fold Napkins Simply and Add a Sprig",
@@ -111,7 +116,8 @@
     }
    ],
    "photo_query": "napkin rosemary",
-   "image_prompt": "A rust linen napkin tied with twine and a sprig of rosemary on a white plate, soft daylight"
+   "image_prompt": "A rust linen napkin tied with twine and a sprig of rosemary on a white plate, soft daylight",
+   "photo_id": "pb2317906"
   },
   {
    "heading": "7. Mix Plates You Already Own",
@@ -129,21 +135,24 @@
     }
    ],
    "photo_query": "place setting",
-   "image_prompt": "A layered Thanksgiving place setting with a wooden charger, white plate, patterned salad plate and linen napkin, warm light"
+   "image_prompt": "A layered Thanksgiving place setting with a wooden charger, white plate, patterned salad plate and linen napkin, warm light",
+   "photo_id": "pb2447523"
   },
   {
    "heading": "8. Fill Bowls With Seasonal Fruit",
    "body_md": "A wooden bowl full of pears, apples, pomegranates and grapes is a natural, edible centerpiece. It costs little and looks abundant.\n\nAdd a few leaves or nuts in their shells around the bowl. Guests can snack during the meal. Choose fruit that is ripe but firm.\n\nThe catch: fruit attracts fruit flies in a warm room. Set it out shortly before guests arrive.",
    "products": [],
    "photo_query": "fruit bowl autumn",
-   "image_prompt": "A wooden bowl of pears, apples, pomegranates and grapes on a rustic table, warm autumn light"
+   "image_prompt": "A wooden bowl of pears, apples, pomegranates and grapes on a rustic table, warm autumn light",
+   "photo_id": "pb5146826"
   },
   {
    "heading": "9. Write a Menu Card",
    "body_md": "A small menu card on each plate or one framed at the end of the table adds a special touch. It also lets guests know what's coming.\n\nPrint them on cardstock or write them by hand. Keep the design simple and clean. A small easel holds a single large menu.\n\nThe catch: menus change at the last minute. Print them the day before.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A handwritten menu card on a linen napkin and white plate at a Thanksgiving table, soft light"
+   "image_prompt": "A handwritten menu card on a linen napkin and white plate at a Thanksgiving table, soft light",
+   "photo_id": "none"
   },
   {
    "heading": "10. Add a Gratitude Activity",
@@ -161,7 +170,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Leaf-shaped gratitude cards and a glass jar on a Thanksgiving table, warm light"
+   "image_prompt": "Leaf-shaped gratitude cards and a glass jar on a Thanksgiving table, warm light",
+   "photo_id": "pb418358"
   },
   {
    "heading": "11. Set a Fun Kids' Table",
@@ -179,14 +189,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A kids' Thanksgiving table covered in kraft paper with crayons and coloring sheets, bright daylight"
+   "image_prompt": "A kids' Thanksgiving table covered in kraft paper with crayons and coloring sheets, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "12. Use Dried Wheat and Grasses",
    "body_md": "Dried wheat, bunny tails and pampas grass in a few small vases add soft texture. They suit a neutral, farmhouse-style table.\n\nThey also last for months. Reuse them through the rest of the fall. Group three vases of different heights together. Bleached wheat suits a cream and white palette, while natural wheat feels warmer and more rustic.\n\nThe catch: dried stems shed. Keep them away from serving dishes.",
    "products": [],
    "photo_query": "wheat",
-   "image_prompt": "Small vases of dried wheat and soft grasses on a neutral Thanksgiving table, warm daylight"
+   "image_prompt": "Small vases of dried wheat and soft grasses on a neutral Thanksgiving table, warm daylight",
+   "photo_id": "pb2190554"
   },
   {
    "heading": "13. Bring In Copper and Brass",
@@ -204,7 +216,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Gold flatware on a linen napkin beside a white plate with copper candle holders behind, candlelight"
+   "image_prompt": "Gold flatware on a linen napkin beside a white plate with copper candle holders behind, candlelight",
+   "photo_id": "pb4421316"
   },
   {
    "heading": "14. Decorate the Sideboard or Buffet",
@@ -222,21 +235,24 @@
     }
    ],
    "photo_query": "thanksgiving buffet",
-   "image_prompt": "A Thanksgiving buffet sideboard with wooden boards, cake stands, pies and a garland, warm light"
+   "image_prompt": "A Thanksgiving buffet sideboard with wooden boards, cake stands, pies and a garland, warm light",
+   "photo_id": "none"
   },
   {
    "heading": "15. Hang Something Over the Table",
    "body_md": "A garland of dried leaves or eucalyptus hung from a chandelier adds a wow factor without taking table space. It frames the meal.\n\nUse fishing line or clear hooks. Keep it high enough that guests don't bump it. Add a few small brass bells for a festive touch.\n\nThe catch: dried leaves near hot bulbs can be a fire risk. Use LED bulbs.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A garland of dried leaves and eucalyptus hanging from a chandelier above a Thanksgiving table, warm evening light"
+   "image_prompt": "A garland of dried leaves and eucalyptus hanging from a chandelier above a Thanksgiving table, warm evening light",
+   "photo_id": "none"
   },
   {
    "heading": "16. Choose a Simple Color Palette",
    "body_md": "A palette of cream, rust and olive, or white and gold, makes the table look calm and pulled together. Choose two or three colors and repeat them.\n\nPick napkins, candles and flowers in the same tones. It looks elegant even with simple pieces. Neutral linens make it easy to change colors next year.\n\nThe catch: too many colors look busy. Leave orange to the pumpkins.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A Thanksgiving table in a cream, rust and olive palette with candles and flowers, soft warm light"
+   "image_prompt": "A Thanksgiving table in a cream, rust and olive palette with candles and flowers, soft warm light",
+   "photo_id": "pb8396725"
   },
   {
    "heading": "17. Set Up a Drink Station",
@@ -254,14 +270,16 @@
     }
    ],
    "photo_query": "apple cider",
-   "image_prompt": "A drink station with a glass dispenser of apple cider, cinnamon sticks and glasses on a side table, warm light"
+   "image_prompt": "A drink station with a glass dispenser of apple cider, cinnamon sticks and glasses on a side table, warm light",
+   "photo_id": "pb7542268"
   },
   {
    "heading": "18. Add Pinecones and Acorns",
    "body_md": "Pinecones and acorns from a walk in the woods add a free, natural touch. Scatter them along the garland or fill a glass bowl.\n\nBake them at a low heat first to remove bugs. Add a touch of gold paint for glamour. Gather them a week ahead so they dry out.\n\nThe catch: small acorns are a choking risk. Keep them away from toddlers.",
    "products": [],
    "photo_query": "pinecones",
-   "image_prompt": "Pinecones and acorns scattered along a table runner with candles, warm autumn light"
+   "image_prompt": "Pinecones and acorns scattered along a table runner with candles, warm autumn light",
+   "photo_id": "pb9216518"
   },
   {
    "heading": "19. Use Cloth Napkin Rings",
@@ -279,14 +297,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Woven rattan napkin rings on linen napkins on a Thanksgiving table, soft daylight"
+   "image_prompt": "Woven rattan napkin rings on linen napkins on a Thanksgiving table, soft daylight",
+   "photo_id": "pb7164991"
   },
   {
    "heading": "20. Leave Room for the Food",
    "body_md": "The food is the star of Thanksgiving. Keep decor simple and narrow so there's room for the turkey, sides and pies.\n\nPlan where each dish will go before guests arrive. Use trivets to protect the tablecloth. Keep a cleared spot near the head of the table for carving.\n\nThe catch: it's easy to overdecorate. If the table feels crowded, remove a few pieces.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A Thanksgiving table with a roast turkey, side dishes and a simple low garland, warm light"
+   "image_prompt": "A Thanksgiving table with a roast turkey, side dishes and a simple low garland, warm light",
+   "photo_id": "pb8396730"
   }
  ],
  "closing_md": "Start with a linen tablecloth, a low garland and plenty of candles. Then let the food take center stage.",
@@ -308,7 +328,7 @@
  "comparison": [],
  "editors_take_md": "Thanksgiving is about the people and the food. A warm, low centerpiece and good candlelight set the mood, and a small personal touch like a name card or a gratitude note makes guests feel welcome.",
  "photo_queries": [
-  "thanksgiving table",
+  "pb2947263",
   "autumn table setting",
   "candles table"
  ],
