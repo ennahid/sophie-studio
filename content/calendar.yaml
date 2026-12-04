@@ -408,3 +408,33 @@ topics:
     items: 20
     status: queued
     notes: Evergreen. Counter styling, open shelves, renter-friendly updates, lighting.
+
+  - id: christmas-table-decor
+    title: "Christmas Table Decor Ideas for a Cozy Holiday Dinner"
+    category: seasonal-decor
+    keyword: christmas table decor
+    board: Christmas Decor
+    publish_by: 2027-10-20
+    items: 20
+    status: queued
+    notes: Centerpieces, place settings, candles, budget touches, kids.
+
+  - id: stocking-stuffers-for-her
+    title: "Stocking Stuffers for Her She'll Actually Use"
+    category: gift-guides
+    keyword: stocking stuffers for her
+    board: Christmas Gift Ideas
+    publish_by: 2027-10-25
+    items: 30
+    status: queued
+    notes: Under $25. Beauty, cozy, desk, kitchen, accessories.
+
+  - id: winter-decor-after-christmas
+    title: "Winter Decor Ideas for After Christmas"
+    category: seasonal-decor
+    keyword: winter decor after christmas
+    board: Winter Decor
+    publish_by: 2027-12-10
+    items: 20
+    status: queued
+    notes: January lull; neutral winter look, greenery, candles, textures.
