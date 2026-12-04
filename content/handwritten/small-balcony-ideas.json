@@ -10,7 +10,8 @@
    "body_md": "Small balconies punish guesswork. Measure the depth, the width and the space a door needs to swing open before you buy a single chair. Note where the sun falls at different times of day and which side gets the wind.\n\nSketch it on paper with furniture to scale. A balcony under 4 feet deep usually fits a bistro set or a bench, not both.\n\nThe catch: many listings show furniture on huge terraces. Check the actual dimensions, not the photo.",
    "products": [],
    "photo_query": "small balcony",
-   "image_prompt": "A small city balcony with a bistro table and two chairs, plants along the railing and string lights, soft evening light"
+   "image_prompt": "A small city balcony with a bistro table and two chairs, plants along the railing and string lights, soft evening light",
+   "photo_id": "pb7101309"
   },
   {
    "heading": "2. Lay Down Interlocking Deck Tiles",
@@ -28,7 +29,8 @@
     }
    ],
    "photo_query": "wood deck tiles",
-   "image_prompt": "A small balcony floor covered in interlocking teak deck tiles with a small rug and potted plants, soft daylight"
+   "image_prompt": "A small balcony floor covered in interlocking teak deck tiles with a small rug and potted plants, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "3. Add an Outdoor Rug",
@@ -46,7 +48,8 @@
     }
    ],
    "photo_query": "outdoor rug balcony",
-   "image_prompt": "A small balcony with a patterned outdoor rug, a bistro table and two chairs, plants and soft daylight"
+   "image_prompt": "A small balcony with a patterned outdoor rug, a bistro table and two chairs, plants and soft daylight",
+   "photo_id": "pb6900908"
   },
   {
    "heading": "4. Choose a Folding Bistro Set",
@@ -64,7 +67,8 @@
     }
    ],
    "photo_query": "bistro set balcony",
-   "image_prompt": "A metal folding bistro table and two chairs on a small balcony with flowers and string lights, soft evening light"
+   "image_prompt": "A metal folding bistro table and two chairs on a small balcony with flowers and string lights, soft evening light",
+   "photo_id": "pb6922425"
   },
   {
    "heading": "5. Try a Wall-Mounted Drop-Leaf Table",
@@ -82,7 +86,8 @@
     }
    ],
    "photo_query": "railing table",
-   "image_prompt": "A small wooden table hanging on a balcony railing with a coffee cup and a book, city view, morning light"
+   "image_prompt": "A small wooden table hanging on a balcony railing with a coffee cup and a book, city view, morning light",
+   "photo_id": "none"
   },
   {
    "heading": "6. Pick One Comfortable Seat",
@@ -100,7 +105,8 @@
     }
    ],
    "photo_query": "balcony chair",
-   "image_prompt": "A cozy outdoor lounge chair with a cushion and a throw on a small balcony, plants around it, soft daylight"
+   "image_prompt": "A cozy outdoor lounge chair with a cushion and a throw on a small balcony, plants around it, soft daylight",
+   "photo_id": "pb6478064"
   },
   {
    "heading": "7. Use a Storage Bench",
@@ -118,7 +124,8 @@
     }
    ],
    "photo_query": "balcony bench",
-   "image_prompt": "A small outdoor storage bench with cushions and plants on a balcony, soft daylight"
+   "image_prompt": "A small outdoor storage bench with cushions and plants on a balcony, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "8. Grow Up, Not Out",
@@ -136,7 +143,8 @@
     }
    ],
    "photo_query": "vertical garden",
-   "image_prompt": "A wooden ladder plant stand full of herbs and flowers on a small balcony, sunny day"
+   "image_prompt": "A wooden ladder plant stand full of herbs and flowers on a small balcony, sunny day",
+   "photo_id": "none"
   },
   {
    "heading": "9. Hang Railing Planters",
@@ -154,7 +162,8 @@
     }
    ],
    "photo_query": "railing planters",
-   "image_prompt": "Railing planter boxes full of red geraniums on a small balcony, sunny day"
+   "image_prompt": "Railing planter boxes full of red geraniums on a small balcony, sunny day",
+   "photo_id": "pb7443911"
   },
   {
    "heading": "10. Add String Lights",
@@ -172,7 +181,8 @@
     }
    ],
    "photo_query": "balcony string lights",
-   "image_prompt": "Warm white string lights draped over a small balcony with a bistro set and plants, evening glow"
+   "image_prompt": "Warm white string lights draped over a small balcony with a bistro set and plants, evening glow",
+   "photo_id": "none"
   },
   {
    "heading": "11. Add Privacy With Screens or Plants",
@@ -190,7 +200,8 @@
     }
    ],
    "photo_query": "balcony privacy screen",
-   "image_prompt": "A bamboo privacy screen along a small balcony railing with plants and a chair, soft daylight"
+   "image_prompt": "A bamboo privacy screen along a small balcony railing with plants and a chair, soft daylight",
+   "photo_id": "pb5262512"
   },
   {
    "heading": "12. Choose an Outdoor Umbrella or Shade Sail",
@@ -208,7 +219,8 @@
     }
    ],
    "photo_query": "balcony umbrella",
-   "image_prompt": "A small clamp-on umbrella shading a chair on a sunny balcony with plants, summer day"
+   "image_prompt": "A small clamp-on umbrella shading a chair on a sunny balcony with plants, summer day",
+   "photo_id": "pb451405"
   },
   {
    "heading": "13. Grow a Kitchen Herb Garden",
@@ -226,7 +238,8 @@
     }
    ],
    "photo_query": "herb planter",
-   "image_prompt": "A long planter of basil, thyme and rosemary on a sunny balcony beside the door, summer daylight"
+   "image_prompt": "A long planter of basil, thyme and rosemary on a sunny balcony beside the door, summer daylight",
+   "photo_id": "pb3964056"
   },
   {
    "heading": "14. Bring In Outdoor Cushions and Throws",
@@ -244,7 +257,8 @@
     }
    ],
    "photo_query": "outdoor cushions",
-   "image_prompt": "A small balcony chair with bright outdoor cushions and a knit throw, plants and soft evening light"
+   "image_prompt": "A small balcony chair with bright outdoor cushions and a knit throw, plants and soft evening light",
+   "photo_id": "pb7276505"
   },
   {
    "heading": "15. Add a Small Side Table",
@@ -262,7 +276,8 @@
     }
    ],
    "photo_query": "balcony side table",
-   "image_prompt": "A small metal side table with a cup of coffee and a book beside a chair on a balcony, morning light"
+   "image_prompt": "A small metal side table with a cup of coffee and a book beside a chair on a balcony, morning light",
+   "photo_id": "pb4037281"
   },
   {
    "heading": "16. Use Lanterns for Soft Light",
@@ -280,7 +295,8 @@
     }
    ],
    "photo_query": "balcony lanterns",
-   "image_prompt": "Three lanterns with glowing candles in the corner of a small balcony at dusk, plants nearby"
+   "image_prompt": "Three lanterns with glowing candles in the corner of a small balcony at dusk, plants nearby",
+   "photo_id": "pb5235537"
   },
   {
    "heading": "17. Grow Flowers That Love Containers",
@@ -298,7 +314,8 @@
     }
    ],
    "photo_query": "balcony flowers",
-   "image_prompt": "Colorful geraniums, petunias and lavender in pots on a small balcony, sunny summer day"
+   "image_prompt": "Colorful geraniums, petunias and lavender in pots on a small balcony, sunny summer day",
+   "photo_id": "pb7165184"
   },
   {
    "heading": "18. Add a Mirror to Make It Feel Bigger",
@@ -316,14 +333,16 @@
     }
    ],
    "photo_query": "garden mirror",
-   "image_prompt": "An arched outdoor mirror on a balcony wall reflecting plants and string lights, soft daylight"
+   "image_prompt": "An arched outdoor mirror on a balcony wall reflecting plants and string lights, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "19. Keep the Color Palette Simple",
    "body_md": "Small spaces look calmer with fewer colors. Choose two or three, like green, terracotta and cream, and repeat them in cushions, pots and rugs.\n\nNatural materials like wood and terracotta keep it relaxed. Repeat the same pot color across the balcony to tie everything together. A single cushion or rug in a stronger shade gives the eye a place to land.\n\nThe catch: bright, mixed colors can make a small balcony feel busy. Let plants be the main color.",
    "products": [],
    "photo_query": "terracotta pots balcony",
-   "image_prompt": "A small balcony in green, terracotta and cream with terracotta pots, a cream cushion and plants, soft daylight"
+   "image_prompt": "A small balcony in green, terracotta and cream with terracotta pots, a cream cushion and plants, soft daylight",
+   "photo_id": "pb177428"
   },
   {
    "heading": "20. Add a Bird Feeder or Bath",
@@ -341,7 +360,8 @@
     }
    ],
    "photo_query": "bird feeder",
-   "image_prompt": "A small bird feeder hanging on a balcony railing with a bird perched on it, plants in the background, morning light"
+   "image_prompt": "A small bird feeder hanging on a balcony railing with a bird perched on it, plants in the background, morning light",
+   "photo_id": "pb10336311"
   },
   {
    "heading": "21. Make It Pet-Friendly",
@@ -359,7 +379,8 @@
     }
    ],
    "photo_query": "dog on balcony",
-   "image_prompt": "A small balcony with a patch of artificial grass, a water bowl and a dog bed in the shade, soft daylight"
+   "image_prompt": "A small balcony with a patch of artificial grass, a water bowl and a dog bed in the shade, soft daylight",
+   "photo_id": "pb5808039"
   },
   {
    "heading": "22. Add a Small Outdoor Speaker",
@@ -377,7 +398,8 @@
     }
    ],
    "photo_query": "outdoor speaker",
-   "image_prompt": "A small waterproof speaker on a balcony side table beside a drink and plants, evening light"
+   "image_prompt": "A small waterproof speaker on a balcony side table beside a drink and plants, evening light",
+   "photo_id": "none"
   },
   {
    "heading": "23. Plan for Winter Storage",
@@ -395,21 +417,24 @@
     }
    ],
    "photo_query": "furniture cover",
-   "image_prompt": "Folded bistro chairs and a covered table on a winter balcony, soft gray daylight"
+   "image_prompt": "Folded bistro chairs and a covered table on a winter balcony, soft gray daylight",
+   "photo_id": "none"
   },
   {
    "heading": "24. Add a Pop of Personality",
    "body_md": "A colorful planter, a quirky sculpture or a vintage sign makes the balcony feel like yours. One or two personal pieces are plenty.\n\nFlea markets are great for finding unique outdoor pieces. A colorful door mat or a bright watering can also add character, and they're useful too. Choose pieces you'd smile at every time you open the door.\n\nThe catch: metal decor rusts. Choose weatherproof finishes.",
    "products": [],
    "photo_query": "balcony decor",
-   "image_prompt": "A small balcony with a colorful planter, a vintage sign and plants, soft daylight"
+   "image_prompt": "A small balcony with a colorful planter, a vintage sign and plants, soft daylight",
+   "photo_id": "pb2561862"
   },
   {
    "heading": "25. Use It Every Day",
    "body_md": "The best balcony is the one you actually use. Take your morning coffee out there, eat dinner outside, or read for 10 minutes before bed.\n\nThe more you use it, the more you'll know what it needs. Even five minutes out there in the morning makes a difference to the whole day.\n\nThe catch: a balcony full of decor you never sit in is just storage. Keep it simple enough to enjoy.",
    "products": [],
    "photo_query": "coffee on balcony",
-   "image_prompt": "A cup of coffee on a small balcony table at sunrise with plants and a city view, warm morning light"
+   "image_prompt": "A cup of coffee on a small balcony table at sunrise with plants and a city view, warm morning light",
+   "photo_id": "pb6664028"
   }
  ],
  "closing_md": "Start with the floor and one good seat. Deck tiles and a comfortable chair do more for a small balcony than any amount of decor.",
@@ -431,7 +456,7 @@
  "comparison": [],
  "editors_take_md": "Small balconies work best with fewer, better pieces. Measure carefully, choose one comfortable seat, and grow plants vertically. Keep the palette simple and let the greenery do the decorating.",
  "photo_queries": [
-  "small balcony",
+  "pb1845884",
   "balcony plants",
   "balcony string lights"
  ],

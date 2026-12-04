@@ -17,7 +17,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "thermometer",
-     "skip_if": "Skip if he already swears by one."
+     "skip_if": "Skip if he already swears by one.",
+     "photo_id": "none"
     },
     {
      "name": "Grill tool set in a case",
@@ -27,7 +28,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "grill tools",
-     "skip_if": "Cheap sets bend; look for thick steel."
+     "skip_if": "Cheap sets bend; look for thick steel.",
+     "photo_id": "none"
     },
     {
      "name": "BBQ rub sampler",
@@ -37,7 +39,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "spices",
-     "skip_if": "Not for vegetarians."
+     "skip_if": "Not for vegetarians.",
+     "photo_id": "pb887348"
     },
     {
      "name": "Cast iron skillet",
@@ -47,7 +50,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "cast iron",
-     "skip_if": "Heavy, and it needs seasoning."
+     "skip_if": "Heavy, and it needs seasoning.",
+     "photo_id": "pb2202193"
     },
     {
      "name": "Grill light that clips on",
@@ -57,7 +61,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "grill",
-     "skip_if": "Battery models need recharging."
+     "skip_if": "Battery models need recharging.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "coffee grinder",
-     "skip_if": "Takes counter space."
+     "skip_if": "Takes counter space.",
+     "photo_id": "pb1239549"
     },
     {
      "name": "Insulated travel mug",
@@ -85,7 +91,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "travel mug",
-     "skip_if": "Check it fits his car's cupholder."
+     "skip_if": "Check it fits his car's cupholder.",
+     "photo_id": "pb1727057"
     },
     {
      "name": "French press",
@@ -95,7 +102,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "french press",
-     "skip_if": "Some find cleanup fiddly."
+     "skip_if": "Some find cleanup fiddly.",
+     "photo_id": "pb10568577"
     },
     {
      "name": "Specialty coffee subscription sampler",
@@ -105,7 +113,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "coffee beans",
-     "skip_if": "Make sure he likes coffee, not just caffeine."
+     "skip_if": "Make sure he likes coffee, not just caffeine.",
+     "photo_id": "pb9135194"
     },
     {
      "name": "Personalized coffee mug",
@@ -115,7 +124,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "mug",
-     "skip_if": "Pick a design he'd actually use."
+     "skip_if": "Pick a design he'd actually use.",
+     "photo_id": "pb3723751"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "multitool",
-     "skip_if": "Check local laws for blade lengths if he travels."
+     "skip_if": "Check local laws for blade lengths if he travels.",
+     "photo_id": "pb5214974"
     },
     {
      "name": "Headlamp",
@@ -143,7 +154,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "headlamp",
-     "skip_if": "Cheap ones are dim; check the lumens."
+     "skip_if": "Cheap ones are dim; check the lumens.",
+     "photo_id": "pb4403435"
     },
     {
      "name": "Insulated water bottle",
@@ -153,7 +165,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "water bottle",
-     "skip_if": "He may already have several."
+     "skip_if": "He may already have several.",
+     "photo_id": "none"
     },
     {
      "name": "Camping hammock",
@@ -163,7 +176,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "hammock",
-     "skip_if": "Needs trees or a stand."
+     "skip_if": "Needs trees or a stand.",
+     "photo_id": "pb413714"
     },
     {
      "name": "Merino wool hiking socks",
@@ -173,7 +187,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "socks",
-     "skip_if": "Get the right size."
+     "skip_if": "Get the right size.",
+     "photo_id": "pb1984451"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "leather tray",
-     "skip_if": "Small but useful; pair with a card."
+     "skip_if": "Small but useful; pair with a card.",
+     "photo_id": "pb5836312"
     },
     {
      "name": "Wireless charging stand",
@@ -201,7 +217,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "phone",
-     "skip_if": "Check his phone supports wireless charging."
+     "skip_if": "Check his phone supports wireless charging.",
+     "photo_id": "none"
     },
     {
      "name": "Quality wallet",
@@ -211,7 +228,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "wallet",
-     "skip_if": "Some prefer a specific style; ask a sibling."
+     "skip_if": "Some prefer a specific style; ask a sibling.",
+     "photo_id": "pb4977021"
     },
     {
      "name": "Bluetooth tracker tags",
@@ -221,7 +239,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "keys",
-     "skip_if": "Check it works with his phone type."
+     "skip_if": "Check it works with his phone type.",
+     "photo_id": "none"
     },
     {
      "name": "Shoe care kit",
@@ -231,7 +250,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "shoes",
-     "skip_if": "Not for sneaker-only dads."
+     "skip_if": "Not for sneaker-only dads.",
+     "photo_id": "pb1194452"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$50-$90",
      "catalog_id": "",
      "photo_query": "massage",
-     "skip_if": "Not for anyone with certain medical conditions; check first."
+     "skip_if": "Not for anyone with certain medical conditions; check first.",
+     "photo_id": "none"
     },
     {
      "name": "Comfortable slippers",
@@ -259,7 +280,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "slippers",
-     "skip_if": "Size carefully."
+     "skip_if": "Size carefully.",
+     "photo_id": "pb704705"
     },
     {
      "name": "Bestselling book in his favorite genre",
@@ -269,7 +291,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "book",
-     "skip_if": "Check he hasn't read it."
+     "skip_if": "Check he hasn't read it.",
+     "photo_id": "pb1760998"
     },
     {
      "name": "Outdoor folding chair",
@@ -279,7 +302,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "camping chair",
-     "skip_if": "Bulky to store."
+     "skip_if": "Bulky to store.",
+     "photo_id": "pb7618320"
     },
     {
      "name": "Wireless earbuds",
@@ -289,7 +313,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "earbuds",
-     "skip_if": "Check his phone type for best compatibility."
+     "skip_if": "Check his phone type for best compatibility.",
+     "photo_id": "pb5193970"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "handprint",
-     "skip_if": "Messy to make; plan an afternoon."
+     "skip_if": "Messy to make; plan an afternoon.",
+     "photo_id": "pb227585"
     },
     {
      "name": "Engraved keychain with the kids' names",
@@ -317,7 +343,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "keychain",
-     "skip_if": "Engraving takes a few extra days."
+     "skip_if": "Engraving takes a few extra days.",
+     "photo_id": "pb2786069"
     },
     {
      "name": "Custom photo book",
@@ -327,7 +354,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "photo album",
-     "skip_if": "Needs time to make; start early."
+     "skip_if": "Needs time to make; start early.",
+     "photo_id": "pb7801751"
     },
     {
      "name": "Fill-in \"Why I love my dad\" book",
@@ -337,7 +365,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "book",
-     "skip_if": "Best for kids old enough to write or dictate."
+     "skip_if": "Best for kids old enough to write or dictate.",
+     "photo_id": "pb9115519"
     },
     {
      "name": "Personalized cutting board for dad",
@@ -347,7 +376,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "cutting board",
-     "skip_if": "Hand wash only."
+     "skip_if": "Hand wash only.",
+     "photo_id": "pb2680186"
     }
    ],
    "photo_query": "",
@@ -404,9 +434,8 @@
  ],
  "editors_take_md": "The best Father's Day gifts are upgrades, not novelties. Look at what he uses every day, like the grill, the coffee maker or his keys, and give him a better version. Then add something from the kids. That's the part he'll talk about.",
  "photo_queries": [
-  "fathers day",
-  "grill barbecue",
-  "coffee mug"
+  "pb3417969",
+  "pb7921082"
  ],
  "image_prompts": [
   "A Father's Day gift setup on a wooden table: a meat thermometer, a leather wallet, a travel mug and a handmade card from the kids, warm daylight"

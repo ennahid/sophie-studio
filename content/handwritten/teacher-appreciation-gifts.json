@@ -17,7 +17,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "pens",
-     "skip_if": "Some schools ask teachers to avoid red; pick purple, green and blue."
+     "skip_if": "Some schools ask teachers to avoid red; pick purple, green and blue.",
+     "photo_id": "pb3966894"
     },
     {
      "name": "Sticky note variety pack",
@@ -27,7 +28,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "sticky notes",
-     "skip_if": "Not exciting alone; pair it with a card."
+     "skip_if": "Not exciting alone; pair it with a card.",
+     "photo_id": "pb2209239"
     },
     {
      "name": "Hand sanitizer and lotion set",
@@ -37,7 +39,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "hand cream",
-     "skip_if": "Pick unscented for classrooms with allergies."
+     "skip_if": "Pick unscented for classrooms with allergies.",
+     "photo_id": "none"
     },
     {
      "name": "Dry erase markers, fine tip",
@@ -47,7 +50,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "markers",
-     "skip_if": "Check whether the room uses a whiteboard or a smart board."
+     "skip_if": "Check whether the room uses a whiteboard or a smart board.",
+     "photo_id": "pb593370"
     },
     {
      "name": "Personalized pencil holder",
@@ -57,7 +61,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "pencils",
-     "skip_if": "Personalized items take a few extra days."
+     "skip_if": "Personalized items take a few extra days.",
+     "photo_id": "pb9485470"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "tumbler",
-     "skip_if": "Many teachers already own one; ask a classroom parent first."
+     "skip_if": "Many teachers already own one; ask a classroom parent first.",
+     "photo_id": "none"
     },
     {
      "name": "Gourmet coffee sampler",
@@ -85,7 +91,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "coffee beans",
-     "skip_if": "Not for tea drinkers."
+     "skip_if": "Not for tea drinkers.",
+     "photo_id": "pb3392168"
     },
     {
      "name": "Tea sampler",
@@ -95,7 +102,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "tea",
-     "skip_if": "Check if they drink coffee instead."
+     "skip_if": "Check if they drink coffee instead.",
+     "photo_id": "pb2107599"
     },
     {
      "name": "Lip balm and hand cream duo",
@@ -105,7 +113,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "lip balm",
-     "skip_if": "Choose unscented if unsure."
+     "skip_if": "Choose unscented if unsure.",
+     "photo_id": "pb3141777"
     },
     {
      "name": "Snack box of healthy treats",
@@ -115,7 +124,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "snacks",
-     "skip_if": "Check for nut allergies."
+     "skip_if": "Check for nut allergies.",
+     "photo_id": "pb2759994"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "books",
-     "skip_if": "Ask what reading level the class needs."
+     "skip_if": "Ask what reading level the class needs.",
+     "photo_id": "pb1052010"
     },
     {
      "name": "Flexible seating cushions",
@@ -143,7 +154,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "cushion",
-     "skip_if": "Check the classroom has floor space."
+     "skip_if": "Check the classroom has floor space.",
+     "photo_id": "pb4250085"
     },
     {
      "name": "Art supply restock",
@@ -153,7 +165,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "crayons",
-     "skip_if": "Elementary classrooms use these most."
+     "skip_if": "Elementary classrooms use these most.",
+     "photo_id": "pb1173287"
     },
     {
      "name": "Timer for the classroom",
@@ -163,7 +176,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "timer",
-     "skip_if": "Many teachers use apps instead."
+     "skip_if": "Many teachers use apps instead.",
+     "photo_id": "pb620397"
     },
     {
      "name": "Headphones for the listening center",
@@ -173,7 +187,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "headphones",
-     "skip_if": "Check whether they need wired or wireless."
+     "skip_if": "Check whether they need wired or wireless.",
+     "photo_id": "pb4334557"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "tote bag",
-     "skip_if": "Needs organizing with the whole class."
+     "skip_if": "Needs organizing with the whole class.",
+     "photo_id": "pb10581077"
     },
     {
      "name": "Engraved apple paperweight",
@@ -201,7 +217,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "apple",
-     "skip_if": "Can feel old-fashioned to some."
+     "skip_if": "Can feel old-fashioned to some.",
+     "photo_id": "pb3297394"
     },
     {
      "name": "Thank-you letter book",
@@ -211,7 +228,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "letters",
-     "skip_if": "Takes coordination; start two weeks early."
+     "skip_if": "Takes coordination; start two weeks early.",
+     "photo_id": "pb515514"
     },
     {
      "name": "Personalized teacher stamp",
@@ -221,7 +239,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "stamp",
-     "skip_if": "Personalization adds shipping time."
+     "skip_if": "Personalization adds shipping time.",
+     "photo_id": "pb3445413"
     },
     {
      "name": "Framed class photo",
@@ -231,7 +250,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "photo frame",
-     "skip_if": "Check the school allows photos to be shared."
+     "skip_if": "Check the school allows photos to be shared.",
+     "photo_id": "pb3130370"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$50-$100",
      "catalog_id": "",
      "photo_query": "gift card",
-     "skip_if": "Less personal; the card makes up for it."
+     "skip_if": "Less personal; the card makes up for it.",
+     "photo_id": "pb10258426"
     },
     {
      "name": "Comfortable teacher shoes",
@@ -259,7 +280,8 @@
      "price_hint": "$60-$100",
      "catalog_id": "",
      "photo_query": "shoes",
-     "skip_if": "Sizes are tricky; a gift card is safer."
+     "skip_if": "Sizes are tricky; a gift card is safer.",
+     "photo_id": "pb584850"
     },
     {
      "name": "Spa gift set",
@@ -269,7 +291,8 @@
      "price_hint": "$50-$80",
      "catalog_id": "",
      "photo_query": "spa",
-     "skip_if": "Scents are personal; choose light ones."
+     "skip_if": "Scents are personal; choose light ones.",
+     "photo_id": "pb4676615"
     },
     {
      "name": "Laminator",
@@ -279,7 +302,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "laminator",
-     "skip_if": "Laminating pouches add cost; include a pack."
+     "skip_if": "Laminating pouches add cost; include a pack.",
+     "photo_id": "none"
     },
     {
      "name": "Portable speaker",
@@ -289,7 +313,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "speaker",
-     "skip_if": "Check school rules on personal devices."
+     "skip_if": "Check school rules on personal devices.",
+     "photo_id": "pb2557525"
     }
    ],
    "photo_query": "",
@@ -346,9 +371,8 @@
  ],
  "editors_take_md": "The best teacher gifts either save them money or tell them they mattered. Supplies and classroom books do the first; a handwritten note does the second. Skip anything apple-themed unless it's personal, and never underestimate a good pen.",
  "photo_queries": [
-  "teacher gift",
-  "school supplies",
-  "classroom books"
+  "pb1486278",
+  "pb256261"
  ],
  "image_prompts": [
   "A teacher's desk with a small gift: bright gel pens, sticky notes, a coffee tumbler and a handwritten thank-you card, soft classroom daylight"

@@ -17,7 +17,8 @@
      "price_hint": "$35-$55",
      "catalog_id": "",
      "photo_query": "cutting board",
-     "skip_if": "Some couples aren't changing names; check first."
+     "skip_if": "Some couples aren't changing names; check first.",
+     "photo_id": "none"
     },
     {
      "name": "Recipe box with family recipes",
@@ -27,7 +28,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "recipe",
-     "skip_if": "Takes coordination; start early."
+     "skip_if": "Takes coordination; start early.",
+     "photo_id": "none"
     },
     {
      "name": "Linen apron set for two",
@@ -37,7 +39,8 @@
      "price_hint": "$40-$60",
      "catalog_id": "",
      "photo_query": "apron",
-     "skip_if": "A little cutesy for some couples."
+     "skip_if": "A little cutesy for some couples.",
+     "photo_id": "none"
     },
     {
      "name": "Marble mortar and pestle",
@@ -47,7 +50,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "mortar pestle",
-     "skip_if": "Heavy to ship."
+     "skip_if": "Heavy to ship.",
+     "photo_id": "pb1426647"
     },
     {
      "name": "Olive oil and vinegar set",
@@ -57,7 +61,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "olive oil",
-     "skip_if": "Check the bottles ship safely."
+     "skip_if": "Check the bottles ship safely.",
+     "photo_id": "pb1596639"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "robe",
-     "skip_if": "Sizing runs small on some styles."
+     "skip_if": "Sizing runs small on some styles.",
+     "photo_id": "none"
     },
     {
      "name": "Jewelry travel case",
@@ -85,7 +91,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "jewelry box",
-     "skip_if": "Small cases fit only a few pieces."
+     "skip_if": "Small cases fit only a few pieces.",
+     "photo_id": "pb2093019"
     },
     {
      "name": "Wedding planner book",
@@ -95,7 +102,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "planner",
-     "skip_if": "Some brides plan entirely online."
+     "skip_if": "Some brides plan entirely online.",
+     "photo_id": "pb3045827"
     },
     {
      "name": "Silk pillowcase",
@@ -105,7 +113,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "silk",
-     "skip_if": "Hand wash or use a delicates bag."
+     "skip_if": "Hand wash or use a delicates bag.",
+     "photo_id": "none"
     },
     {
      "name": "Honeymoon passport holder",
@@ -115,7 +124,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "passport",
-     "skip_if": "Hold off on new initials if she's keeping her name."
+     "skip_if": "Hold off on new initials if she's keeping her name.",
+     "photo_id": "pb2642170"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "wall art",
-     "skip_if": "Custom art takes time; order early."
+     "skip_if": "Custom art takes time; order early.",
+     "photo_id": "pb2857428"
     },
     {
      "name": "Luxury bath towel set",
@@ -143,7 +154,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "towels",
-     "skip_if": "Check the registry first; it may already be listed."
+     "skip_if": "Check the registry first; it may already be listed.",
+     "photo_id": "pb2822910"
     },
     {
      "name": "Throw blanket for movie nights",
@@ -153,7 +165,8 @@
      "price_hint": "$35-$55",
      "catalog_id": "",
      "photo_query": "blanket",
-     "skip_if": "Pick a neutral color."
+     "skip_if": "Pick a neutral color.",
+     "photo_id": "pb5727263"
     },
     {
      "name": "Scented candle set",
@@ -163,7 +176,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "candles",
-     "skip_if": "Scents are personal; choose light ones."
+     "skip_if": "Scents are personal; choose light ones.",
+     "photo_id": "pb8785366"
     },
     {
      "name": "Mr and Mrs mugs",
@@ -173,7 +187,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "coffee mugs",
-     "skip_if": "Not for every couple's style; choose a simple design."
+     "skip_if": "Not for every couple's style; choose a simple design.",
+     "photo_id": "pb459324"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "champagne glasses",
-     "skip_if": "Delicate; hand wash."
+     "skip_if": "Delicate; hand wash.",
+     "photo_id": "pb1940262"
     },
     {
      "name": "Large serving board",
@@ -201,7 +217,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "cheese board",
-     "skip_if": "Heavy and bulky to store."
+     "skip_if": "Heavy and bulky to store.",
+     "photo_id": "pb4161511"
     },
     {
      "name": "Cocktail shaker set",
@@ -211,7 +228,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "cocktail",
-     "skip_if": "Only for couples who drink."
+     "skip_if": "Only for couples who drink.",
+     "photo_id": "pb6692791"
     },
     {
      "name": "Linen napkins with monogram",
@@ -221,7 +239,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "napkins",
-     "skip_if": "Monogramming takes extra time."
+     "skip_if": "Monogramming takes extra time.",
+     "photo_id": "pb449952"
     },
     {
      "name": "Cookbook for entertaining",
@@ -231,7 +250,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "cookbook",
-     "skip_if": "Some couples rarely cook."
+     "skip_if": "Some couples rarely cook.",
+     "photo_id": "pb1561457"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "vows",
-     "skip_if": "Some couples aren't writing their own vows."
+     "skip_if": "Some couples aren't writing their own vows.",
+     "photo_id": "pb1284225"
     },
     {
      "name": "Something blue jewelry",
@@ -259,7 +280,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "blue bracelet",
-     "skip_if": "Check it suits her wedding jewelry."
+     "skip_if": "Check it suits her wedding jewelry.",
+     "photo_id": "pb665694"
     },
     {
      "name": "Photo album for the wedding",
@@ -269,7 +291,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "photo album",
-     "skip_if": "Many couples go digital."
+     "skip_if": "Many couples go digital.",
+     "photo_id": "pb631084"
     },
     {
      "name": "Engraved wine box for an anniversary",
@@ -279,7 +302,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "wine",
-     "skip_if": "Only for couples who drink."
+     "skip_if": "Only for couples who drink.",
+     "photo_id": "pb4190803"
     },
     {
      "name": "Bridal shower advice cards",
@@ -289,7 +313,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "cards",
-     "skip_if": "Needs everyone at the shower to fill one in."
+     "skip_if": "Needs everyone at the shower to fill one in.",
+     "photo_id": "pb2527458"
     }
    ],
    "photo_query": "",
@@ -346,9 +371,9 @@
  ],
  "editors_take_md": "The best shower gifts are either something on the registry or something that couldn't be on one. Personal pieces, like family recipes, a vow book or an anniversary box, are the ones couples remember. Keep it simple, add a heartfelt card, and you're done.",
  "photo_queries": [
-  "bridal shower",
-  "wedding gift",
-  "gift box ribbon"
+  "pb7107142",
+  "pb1173810",
+  "pb5815004"
  ],
  "image_prompts": [
   "A bridal shower gift table with wrapped boxes in white and blush, a satin robe, a personalized cutting board and fresh peonies, soft daylight"

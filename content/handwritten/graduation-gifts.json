@@ -17,7 +17,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "toiletries",
-     "skip_if": "Not needed for students in apartments with private bathrooms."
+     "skip_if": "Not needed for students in apartments with private bathrooms.",
+     "photo_id": "none"
     },
     {
      "name": "Mattress topper, twin XL",
@@ -27,7 +28,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "mattress",
-     "skip_if": "Check the bed size; most dorms use twin XL."
+     "skip_if": "Check the bed size; most dorms use twin XL.",
+     "photo_id": "pb2489615"
     },
     {
      "name": "Clip-on desk lamp",
@@ -37,7 +39,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "desk lamp",
-     "skip_if": "Some dorms provide lamps; check first."
+     "skip_if": "Some dorms provide lamps; check first.",
+     "photo_id": "pb3529347"
     },
     {
      "name": "Extension cord with USB ports",
@@ -47,7 +50,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "power strip",
-     "skip_if": "Some colleges ban certain power strips; check the rules."
+     "skip_if": "Some colleges ban certain power strips; check the rules.",
+     "photo_id": "pb3285062"
     },
     {
      "name": "Laundry bag with backpack straps",
@@ -57,7 +61,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "laundry",
-     "skip_if": "Students with in-room laundry won't need it."
+     "skip_if": "Students with in-room laundry won't need it.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "portfolio",
-     "skip_if": "Less useful in very casual industries."
+     "skip_if": "Less useful in very casual industries.",
+     "photo_id": "pb3088775"
     },
     {
      "name": "Quality chef's knife",
@@ -85,7 +91,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "chef knife",
-     "skip_if": "Not for anyone who doesn't cook."
+     "skip_if": "Not for anyone who doesn't cook.",
+     "photo_id": "pb1383834"
     },
     {
      "name": "Personal finance book",
@@ -95,7 +102,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "money",
-     "skip_if": "Choose one written for beginners."
+     "skip_if": "Choose one written for beginners.",
+     "photo_id": "pb791833"
     },
     {
      "name": "Weekender bag",
@@ -105,7 +113,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "travel bag",
-     "skip_if": "Bulky to store in small apartments."
+     "skip_if": "Bulky to store in small apartments.",
+     "photo_id": "pb931937"
     },
     {
      "name": "Professional watch",
@@ -115,7 +124,8 @@
      "price_hint": "$50-$100",
      "catalog_id": "",
      "photo_query": "watch",
-     "skip_if": "Many grads only check their phone."
+     "skip_if": "Many grads only check their phone.",
+     "photo_id": "pb8392121"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "tools",
-     "skip_if": "Skip if they already have tools."
+     "skip_if": "Skip if they already have tools.",
+     "photo_id": "pb2160"
     },
     {
      "name": "Cookware set for beginners",
@@ -143,7 +154,8 @@
      "price_hint": "$50-$90",
      "catalog_id": "",
      "photo_query": "cookware",
-     "skip_if": "Nonstick wears out; treat it gently."
+     "skip_if": "Nonstick wears out; treat it gently.",
+     "photo_id": "pb5131156"
     },
     {
      "name": "Bath towel set",
@@ -153,7 +165,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "towels",
-     "skip_if": "Pick neutral colors."
+     "skip_if": "Pick neutral colors.",
+     "photo_id": "pb1838210"
     },
     {
      "name": "Cordless vacuum",
@@ -163,7 +176,8 @@
      "price_hint": "$80-$150",
      "catalog_id": "",
      "photo_query": "vacuum",
-     "skip_if": "Battery life varies; check run time."
+     "skip_if": "Battery life varies; check run time.",
+     "photo_id": "pb268179"
     },
     {
      "name": "Plant for their first place",
@@ -173,7 +187,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "houseplant",
-     "skip_if": "Some plants are toxic to pets."
+     "skip_if": "Some plants are toxic to pets.",
+     "photo_id": "pb2020460"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$80-$150",
      "catalog_id": "",
      "photo_query": "suitcase",
-     "skip_if": "Check the size works for budget airlines."
+     "skip_if": "Check the size works for budget airlines.",
+     "photo_id": "pb1149289"
     },
     {
      "name": "Packing cubes",
@@ -201,7 +217,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "packing",
-     "skip_if": "Some people prefer rolling clothes loosely."
+     "skip_if": "Some people prefer rolling clothes loosely.",
+     "photo_id": "none"
     },
     {
      "name": "Universal travel adapter",
@@ -211,7 +228,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "travel adapter",
-     "skip_if": "Doesn't convert voltage; check device ratings."
+     "skip_if": "Doesn't convert voltage; check device ratings.",
+     "photo_id": "pb2202185"
     },
     {
      "name": "Scratch-off world map",
@@ -221,7 +239,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "world map",
-     "skip_if": "Flakes are messy; scratch over a tray."
+     "skip_if": "Flakes are messy; scratch over a tray.",
+     "photo_id": "none"
     },
     {
      "name": "Travel journal",
@@ -231,7 +250,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "journal",
-     "skip_if": "Not for people who don't like writing."
+     "skip_if": "Not for people who don't like writing.",
+     "photo_id": "pb3076954"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "diploma",
-     "skip_if": "Check the diploma size before ordering."
+     "skip_if": "Check the diploma size before ordering.",
+     "photo_id": "none"
     },
     {
      "name": "Engraved compass",
@@ -259,7 +280,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "compass",
-     "skip_if": "Can feel a bit cliché."
+     "skip_if": "Can feel a bit cliché.",
+     "photo_id": "pb5261062"
     },
     {
      "name": "Class ring alternative: signet ring",
@@ -269,7 +291,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "signet ring",
-     "skip_if": "Check ring size."
+     "skip_if": "Check ring size.",
+     "photo_id": "pb3067820"
     },
     {
      "name": "Letters from family book",
@@ -279,7 +302,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "letters",
-     "skip_if": "Needs coordinating weeks ahead."
+     "skip_if": "Needs coordinating weeks ahead.",
+     "photo_id": "pb1390463"
     },
     {
      "name": "Graduation cap keepsake box",
@@ -289,7 +313,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "graduation cap",
-     "skip_if": "Takes wall space."
+     "skip_if": "Takes wall space.",
+     "photo_id": "pb3140903"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "coffee",
-     "skip_if": "Pick a chain near where they're moving."
+     "skip_if": "Pick a chain near where they're moving.",
+     "photo_id": "pb206142"
     },
     {
      "name": "Insulated water bottle",
@@ -317,7 +343,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "water bottle",
-     "skip_if": "Most grads already have one; pick a fun color."
+     "skip_if": "Most grads already have one; pick a fun color.",
+     "photo_id": "none"
     },
     {
      "name": "Portable phone charger",
@@ -327,7 +354,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "phone charger",
-     "skip_if": "Check it supports their phone."
+     "skip_if": "Check it supports their phone.",
+     "photo_id": "pb3509490"
     },
     {
      "name": "Cookbook for beginners",
@@ -337,7 +365,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "cookbook",
-     "skip_if": "Only useful for those willing to cook."
+     "skip_if": "Only useful for those willing to cook.",
+     "photo_id": "none"
     },
     {
      "name": "Graduation card holder",
@@ -347,7 +376,8 @@
      "price_hint": "$5-$10",
      "catalog_id": "",
      "photo_query": "greeting card",
-     "skip_if": "Only works paired with cash or a check."
+     "skip_if": "Only works paired with cash or a check.",
+     "photo_id": "pb1076597"
     }
    ],
    "photo_query": "",
@@ -404,9 +434,8 @@
  ],
  "editors_take_md": "Think about the next six months of the grad's life. A freshman needs dorm basics; a new hire needs to look polished; a new renter needs tools and towels. Pair a useful gift with a heartfelt note, and you can't go wrong.",
  "photo_queries": [
-  "graduation",
-  "graduation cap",
-  "college dorm"
+  "pb2148715",
+  "pb3512369"
  ],
  "image_prompts": [
   "A graduation cap and diploma on a desk beside a wrapped gift, a padfolio and a card, warm daylight"

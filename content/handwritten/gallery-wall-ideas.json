@@ -21,14 +21,16 @@
     }
    ],
    "photo_query": "picture frames wall",
-   "image_prompt": "A neat grid of nine matching black frames with black and white photos above a grey sofa, soft daylight"
+   "image_prompt": "A neat grid of nine matching black frames with black and white photos above a grey sofa, soft daylight",
+   "photo_id": "pb7002474"
   },
   {
    "heading": "2. Mix Frames for a Collected Look",
    "body_md": "A salon-style wall mixes frame sizes, colors and shapes for a look that seems gathered over years. Wood, brass, black and white frames can all live together if the art shares a mood.\n\nStart with the largest piece slightly off-center, then build outward with smaller ones. Keep gaps roughly even so the mix still feels planned.\n\nThe catch: too much variety can look messy. Repeat at least one frame color three or more times to tie it together.",
    "products": [],
    "photo_query": "gallery wall",
-   "image_prompt": "An eclectic gallery wall of mixed wood, brass and black frames above a vintage sideboard, warm daylight"
+   "image_prompt": "An eclectic gallery wall of mixed wood, brass and black frames above a vintage sideboard, warm daylight",
+   "photo_id": "pb6199828"
   },
   {
    "heading": "3. Plan the Layout on Paper First",
@@ -46,14 +48,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Kraft paper frame templates taped on a white wall in a gallery wall layout, with a pencil and level, daylight"
+   "image_prompt": "Kraft paper frame templates taped on a white wall in a gallery wall layout, with a pencil and level, daylight",
+   "photo_id": "none"
   },
   {
    "heading": "4. Hang It at the Right Height",
    "body_md": "Most gallery walls are hung too high. The center of the whole arrangement should sit around 57 to 60 inches from the floor, which is roughly eye level.\n\nAbove a sofa or console, leave 8 to 10 inches between the furniture and the lowest frame. That way the art and the furniture read as one group.\n\nThe catch: tall ceilings can make eye-level art look low. In that case, extend the wall upward with extra frames rather than raising the whole thing.",
    "products": [],
    "photo_query": "wall art sofa",
-   "image_prompt": "A gallery wall hung at eye level above a linen sofa, eight inches above the back cushions, soft light"
+   "image_prompt": "A gallery wall hung at eye level above a linen sofa, eight inches above the back cushions, soft light",
+   "photo_id": "pb10145515"
   },
   {
    "heading": "5. Use a Picture Ledge Instead of Nails",
@@ -71,7 +75,8 @@
     }
    ],
    "photo_query": "picture ledge",
-   "image_prompt": "A long wooden picture ledge with leaning, overlapping framed prints above a sofa, soft daylight"
+   "image_prompt": "A long wooden picture ledge with leaning, overlapping framed prints above a sofa, soft daylight",
+   "photo_id": "pb7543387"
   },
   {
    "heading": "6. Go Renter-Friendly With Adhesive Strips",
@@ -89,21 +94,24 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Small framed prints hung with adhesive strips on a white rental apartment wall, bright daylight"
+   "image_prompt": "Small framed prints hung with adhesive strips on a white rental apartment wall, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "7. Build Around One Large Anchor Piece",
    "body_md": "One big piece of art gives a gallery wall a center of gravity. Hang it first, then arrange smaller frames around it on all sides.\n\nA large abstract, a vintage map or a big family photo all make good anchors. The smaller pieces can echo its colors.\n\nThe catch: a very dominant anchor can make the rest look like an afterthought. Make sure a few of the other frames are at least half its size.",
    "products": [],
    "photo_query": "large wall art",
-   "image_prompt": "A large abstract painting anchoring a gallery wall of smaller frames around it in a living room, daylight"
+   "image_prompt": "A large abstract painting anchoring a gallery wall of smaller frames around it in a living room, daylight",
+   "photo_id": "none"
   },
   {
    "heading": "8. Stick to One Color Palette",
    "body_md": "Art in the same few colors looks calm even when the frames and sizes vary. Pick two or three colors from the room, like rust, cream and olive, and choose art to match.\n\nBlack and white photos with one color print are another easy palette. It keeps a big wall from looking busy.\n\nThe catch: matching too closely can feel flat. Vary the subjects, like a landscape, a portrait and an abstract, to keep it interesting.",
    "products": [],
    "photo_query": "framed prints",
-   "image_prompt": "A gallery wall of framed prints in rust, cream and olive tones in a warm living room, soft daylight"
+   "image_prompt": "A gallery wall of framed prints in rust, cream and olive tones in a warm living room, soft daylight",
+   "photo_id": "pb8800609"
   },
   {
    "heading": "9. Add Mirrors to Bounce Light",
@@ -121,7 +129,8 @@
     }
    ],
    "photo_query": "round mirror wall",
-   "image_prompt": "Small round brass mirrors mixed with framed prints on a hallway wall, warm daylight"
+   "image_prompt": "Small round brass mirrors mixed with framed prints on a hallway wall, warm daylight",
+   "photo_id": "pb6778195"
   },
   {
    "heading": "10. Include Objects, Not Just Frames",
@@ -139,7 +148,8 @@
     }
    ],
    "photo_query": "woven baskets wall",
-   "image_prompt": "Woven wall baskets mixed with framed prints above a wooden console, natural light, boho style"
+   "image_prompt": "Woven wall baskets mixed with framed prints above a wooden console, natural light, boho style",
+   "photo_id": "pb9265386"
   },
   {
    "heading": "11. Frame Kids' Art",
@@ -157,21 +167,24 @@
     }
    ],
    "photo_query": "children drawing",
-   "image_prompt": "Children's colorful drawings in white frames with wide mats on a bright playroom wall, daylight"
+   "image_prompt": "Children's colorful drawings in white frames with wide mats on a bright playroom wall, daylight",
+   "photo_id": "pb75451"
   },
   {
    "heading": "12. Create a Staircase Gallery",
    "body_md": "A staircase wall is a natural spot for a gallery. Hang frames so they follow the angle of the stairs, keeping the center of each about 57 inches above the step below it.\n\nFamily photos in matching frames are the classic choice. They tell a story as you walk up.\n\nThe catch: hanging on a slope is fiddly. Run a strip of painter's tape at the right angle as a guide.",
    "products": [],
    "photo_query": "staircase wall",
-   "image_prompt": "A staircase wall with family photos in matching black frames following the angle of the stairs, daylight"
+   "image_prompt": "A staircase wall with family photos in matching black frames following the angle of the stairs, daylight",
+   "photo_id": "none"
   },
   {
    "heading": "13. Use Wide Mats for a Gallery Feel",
    "body_md": "Wide white mats make even small prints and phone photos look like museum pieces. A 5x7 photo in an 11x14 frame with a mat looks far more expensive than it is.\n\nMatching mats also tie together frames of different colors. It's an easy way to make a mixed wall look planned.\n\nThe catch: off-size photos may need a custom mat. Print photos in standard sizes to keep costs down.",
    "products": [],
    "photo_query": "framed photo",
-   "image_prompt": "A small photo in a wide white mat and thin black frame on a white wall, soft daylight"
+   "image_prompt": "A small photo in a wide white mat and thin black frame on a white wall, soft daylight",
+   "photo_id": "pb7258369"
   },
   {
    "heading": "14. Hang Botanical Prints in the Kitchen",
@@ -189,21 +202,24 @@
     }
    ],
    "photo_query": "botanical print",
-   "image_prompt": "Vintage botanical prints in thin wooden frames above a breakfast table in a bright kitchen, daylight"
+   "image_prompt": "Vintage botanical prints in thin wooden frames above a breakfast table in a bright kitchen, daylight",
+   "photo_id": "pb7190317"
   },
   {
    "heading": "15. Center It Over a Bed",
    "body_md": "A gallery wall above a bed replaces a headboard and adds personality. Keep it about 6 to 10 inches above the headboard or the top pillow.\n\nKeep the overall width to around two thirds of the bed. Light frames and soft art suit a bedroom.\n\nThe catch: heavy frames above a bed are a risk. Use proper hooks rated for the weight, or use lighter frames with acrylic instead of glass.",
    "products": [],
    "photo_query": "bedroom wall art",
-   "image_prompt": "A soft gallery wall of light wood frames above a bed with linen bedding, calm morning light"
+   "image_prompt": "A soft gallery wall of light wood frames above a bed with linen bedding, calm morning light",
+   "photo_id": "pb6830011"
   },
   {
    "heading": "16. Try a Vertical Gallery on a Narrow Wall",
    "body_md": "Narrow walls between windows or doors are perfect for a vertical column of frames. Three or four frames stacked one above the other draw the eye up and make the ceiling feel taller.\n\nKeep them the same width so the column looks neat. Small landscapes or a series of prints work well.\n\nThe catch: a column needs exact spacing. Measure carefully and use a level for each frame.",
    "products": [],
    "photo_query": "vertical frames",
-   "image_prompt": "A vertical column of four matching framed prints on a narrow wall between two windows, soft daylight"
+   "image_prompt": "A vertical column of four matching framed prints on a narrow wall between two windows, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "17. Layer in Personal Pieces",
@@ -221,14 +237,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A shadow box with a pressed flower and concert tickets on a gallery wall of framed prints, soft daylight"
+   "image_prompt": "A shadow box with a pressed flower and concert tickets on a gallery wall of framed prints, soft daylight",
+   "photo_id": "pb421649"
   },
   {
    "heading": "18. Use the Same Frame Color for a Mix of Art",
    "body_md": "If your art is all different styles, like photos, paintings and prints, a single frame color pulls them together. All black, all white or all natural oak frames make a varied collection look intentional.\n\nThis is the easiest way to get a collected look without it feeling random. It also makes it simple to add new pieces later.\n\nThe catch: one frame color can feel a bit uniform. Vary the mat widths and frame sizes to add interest.",
    "products": [],
    "photo_query": "white frames",
-   "image_prompt": "A gallery wall of mixed art styles all in thin white frames on a pale grey wall, soft daylight"
+   "image_prompt": "A gallery wall of mixed art styles all in thin white frames on a pale grey wall, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "19. Light It With a Picture Light",
@@ -246,14 +264,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A brass picture light shining down on a framed painting on a dark green wall, cozy evening light"
+   "image_prompt": "A brass picture light shining down on a framed painting on a dark green wall, cozy evening light",
+   "photo_id": "none"
   },
   {
    "heading": "20. Edit and Refresh Each Season",
    "body_md": "A gallery wall doesn't have to stay the same forever. Swap a few prints each season, like florals in spring and warm landscapes in autumn, to keep the wall feeling new.\n\nStore the extras flat in a portfolio or under a bed. If you use the same frame sizes, swaps take minutes.\n\nThe catch: changing too much defeats the point. Keep the anchor piece and frames, and only swap the art inside.",
    "products": [],
    "photo_query": "framed art",
-   "image_prompt": "Framed seasonal floral prints being swapped into matching frames on a light wall, soft spring daylight"
+   "image_prompt": "Framed seasonal floral prints being swapped into matching frames on a light wall, soft spring daylight",
+   "photo_id": "none"
   }
  ],
  "closing_md": "Start with paper templates on the wall. Once the layout looks right on paper, hanging the real frames takes far less time.",
@@ -275,7 +295,7 @@
  "comparison": [],
  "editors_take_md": "Gallery walls go wrong when they're hung too high or spaced unevenly. Fix those two things and almost any mix of art looks good. Plan on paper, keep the gaps even, and choose art you actually love.",
  "photo_queries": [
-  "gallery wall",
+  "pb2558279",
   "picture frames wall",
   "wall art"
  ],

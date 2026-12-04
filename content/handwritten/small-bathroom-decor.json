@@ -21,14 +21,16 @@
     }
    ],
    "photo_query": "bathroom mirror",
-   "image_prompt": "A small white bathroom with a large arched mirror above a narrow vanity, soft daylight, bright and airy"
+   "image_prompt": "A small white bathroom with a large arched mirror above a narrow vanity, soft daylight, bright and airy",
+   "photo_id": "pb7899557"
   },
   {
    "heading": "2. Paint the Walls a Light, Warm White",
    "body_md": "Pale walls reflect more light, so a small bathroom feels wider. Warm whites, soft creams and very pale greige look calm without feeling cold or clinical.\n\nUse a satin or semi-gloss paint made for bathrooms, which handles steam and wipes clean. Paint the ceiling the same color, or one shade lighter, so the edges of the room blur.\n\nThe catch: pure bright white can look stark under cool bulbs. Test a sample on two walls and check it in the evening too.",
    "products": [],
    "photo_query": "white bathroom",
-   "image_prompt": "A small bathroom with warm white walls, a white vanity and natural wood accents, bright morning light"
+   "image_prompt": "A small bathroom with warm white walls, a white vanity and natural wood accents, bright morning light",
+   "photo_id": "pb3150293"
   },
   {
    "heading": "3. Go Bold in a Tiny Powder Room",
@@ -46,7 +48,8 @@
     }
    ],
    "photo_query": "green bathroom",
-   "image_prompt": "A tiny powder room with deep green walls, a round brass mirror and a small pedestal sink, warm light"
+   "image_prompt": "A tiny powder room with deep green walls, a round brass mirror and a small pedestal sink, warm light",
+   "photo_id": "none"
   },
   {
    "heading": "4. Install Floating Shelves Above the Toilet",
@@ -64,7 +67,8 @@
     }
    ],
    "photo_query": "bathroom shelves",
-   "image_prompt": "Three floating wooden shelves above a toilet with rolled white towels, a small plant and glass jars, soft daylight"
+   "image_prompt": "Three floating wooden shelves above a toilet with rolled white towels, a small plant and glass jars, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "5. Swap to a Clear Shower Curtain or Glass",
@@ -82,7 +86,8 @@
     }
    ],
    "photo_query": "shower curtain",
-   "image_prompt": "A small bathroom with a light linen shower curtain on a brass rod, white tile, soft daylight"
+   "image_prompt": "A small bathroom with a light linen shower curtain on a brass rod, white tile, soft daylight",
+   "photo_id": "pb9011233"
   },
   {
    "heading": "6. Hang the Shower Curtain Higher",
@@ -100,14 +105,16 @@
     }
    ],
    "photo_query": "shower curtain rod",
-   "image_prompt": "A tall linen shower curtain hung from a rod near the ceiling in a small white bathroom, soft daylight"
+   "image_prompt": "A tall linen shower curtain hung from a rod near the ceiling in a small white bathroom, soft daylight",
+   "photo_id": "pb8295690"
   },
   {
    "heading": "7. Choose a Wall-Mounted or Narrow Vanity",
    "body_md": "A floating vanity shows more floor, and more visible floor makes a room feel bigger. Narrow vanities, around 18 inches deep, also free up space to move.\n\nIf replacing the vanity isn't an option, paint the old one a light color and swap the hardware. That alone can make it look new.\n\nThe catch: floating vanities need solid wall support and some plumbing work. Budget for a plumber if you're not handy.",
    "products": [],
    "photo_query": "bathroom vanity",
-   "image_prompt": "A small bathroom with a floating wooden vanity, white vessel sink and open floor below, bright daylight"
+   "image_prompt": "A small bathroom with a floating wooden vanity, white vessel sink and open floor below, bright daylight",
+   "photo_id": "pb8501838"
   },
   {
    "heading": "8. Add Storage Behind the Door",
@@ -125,7 +132,8 @@
     }
    ],
    "photo_query": "towel hooks door",
-   "image_prompt": "An over-the-door towel rack with white towels and a robe on a bathroom door, soft daylight"
+   "image_prompt": "An over-the-door towel rack with white towels and a robe on a bathroom door, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "9. Use a Slim Rolling Cart",
@@ -143,7 +151,8 @@
     }
    ],
    "photo_query": "bathroom storage",
-   "image_prompt": "A slim white rolling cart with toiletries tucked beside a toilet in a small bathroom, bright daylight"
+   "image_prompt": "A slim white rolling cart with toiletries tucked beside a toilet in a small bathroom, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "10. Upgrade the Lighting",
@@ -161,7 +170,8 @@
     }
    ],
    "photo_query": "bathroom lighting",
-   "image_prompt": "Two brass wall sconces on each side of a round mirror in a small white bathroom, warm evening light"
+   "image_prompt": "Two brass wall sconces on each side of a round mirror in a small white bathroom, warm evening light",
+   "photo_id": "pb2094640"
   },
   {
    "heading": "11. Swap Out the Hardware",
@@ -179,7 +189,8 @@
     }
    ],
    "photo_query": "bathroom faucet",
-   "image_prompt": "A matte black faucet and black cabinet pulls on a white bathroom vanity, close-up, soft daylight"
+   "image_prompt": "A matte black faucet and black cabinet pulls on a white bathroom vanity, close-up, soft daylight",
+   "photo_id": "pb4805846"
   },
   {
    "heading": "12. Roll and Stack the Towels",
@@ -197,14 +208,16 @@
     }
    ],
    "photo_query": "rolled towels",
-   "image_prompt": "Rolled white bath towels stacked in a woven basket beside a white bathtub, soft natural light"
+   "image_prompt": "Rolled white bath towels stacked in a woven basket beside a white bathtub, soft natural light",
+   "photo_id": "pb3715866"
   },
   {
    "heading": "13. Add a Plant That Loves Humidity",
    "body_md": "A plant brings life and color to a small bathroom. Pothos, ferns, snake plants and peace lilies all like the humidity from a daily shower.\n\nA hanging planter or a small pot on the windowsill keeps the counter clear. If there's no window, a snake plant handles low light best.\n\nThe catch: no plant survives a windowless room forever. Rotate it to a bright spot every couple of weeks, or choose a good faux plant.",
    "products": [],
    "photo_query": "bathroom plant",
-   "image_prompt": "A green pothos plant trailing from a shelf in a bright small bathroom, white tile, soft daylight"
+   "image_prompt": "A green pothos plant trailing from a shelf in a bright small bathroom, white tile, soft daylight",
+   "photo_id": "pb6893065"
   },
   {
    "heading": "14. Use a Tray to Corral the Counter",
@@ -222,7 +235,8 @@
     }
    ],
    "photo_query": "bathroom counter",
-   "image_prompt": "A marble tray with a soap dispenser, a small vase and a candle on a white bathroom vanity, soft daylight"
+   "image_prompt": "A marble tray with a soap dispenser, a small vase and a candle on a white bathroom vanity, soft daylight",
+   "photo_id": "pb8227623"
   },
   {
    "heading": "15. Decant Soaps Into Matching Bottles",
@@ -240,7 +254,8 @@
     }
    ],
    "photo_query": "soap dispenser",
-   "image_prompt": "Matching amber glass pump bottles on a white bathroom shelf, soft natural light"
+   "image_prompt": "Matching amber glass pump bottles on a white bathroom shelf, soft natural light",
+   "photo_id": "pb2389777"
   },
   {
    "heading": "16. Lay a Washable Runner or Bath Mat",
@@ -258,7 +273,8 @@
     }
    ],
    "photo_query": "bath mat",
-   "image_prompt": "A soft striped bath runner on a white tile floor in front of a tub, soft morning light"
+   "image_prompt": "A soft striped bath runner on a white tile floor in front of a tub, soft morning light",
+   "photo_id": "pb6893117"
   },
   {
    "heading": "17. Try Peel-and-Stick Floor Tiles",
@@ -276,14 +292,16 @@
     }
    ],
    "photo_query": "bathroom floor tiles",
-   "image_prompt": "Black and white patterned floor tiles in a small bathroom beside a white tub, bright daylight"
+   "image_prompt": "Black and white patterned floor tiles in a small bathroom beside a white tub, bright daylight",
+   "photo_id": "pb9288111"
   },
   {
    "heading": "18. Hang Art That Can Handle Steam",
    "body_md": "A framed print makes a bathroom feel like part of the home. Botanical prints, abstract art and black and white photos all suit small spaces.\n\nOne larger piece looks better than several tiny ones. Hang it at eye level above the toilet or towel bar.\n\nThe catch: steam can warp paper prints. Use frames with acrylic fronts, or choose prints made on waterproof material.",
    "products": [],
    "photo_query": "bathroom art",
-   "image_prompt": "A framed botanical print above a white toilet in a small bathroom, soft daylight"
+   "image_prompt": "A framed botanical print above a white toilet in a small bathroom, soft daylight",
+   "photo_id": "pb5672398"
   },
   {
    "heading": "19. Add a Ledge in the Shower",
@@ -301,7 +319,8 @@
     }
    ],
    "photo_query": "shower shelf",
-   "image_prompt": "A stainless steel corner shelf holding shampoo bottles in a white tiled shower, soft daylight"
+   "image_prompt": "A stainless steel corner shelf holding shampoo bottles in a white tiled shower, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "20. Hide Clutter in a Medicine Cabinet",
@@ -319,14 +338,16 @@
     }
    ],
    "photo_query": "medicine cabinet",
-   "image_prompt": "A mirrored medicine cabinet above a small white sink in a compact bathroom, soft daylight"
+   "image_prompt": "A mirrored medicine cabinet above a small white sink in a compact bathroom, soft daylight",
+   "photo_id": "pb9011238"
   },
   {
    "heading": "21. Use Vertical Stripes or Tall Tiles",
    "body_md": "Vertical lines make a low ceiling feel taller. Stacked tall tiles, vertical shiplap or a striped wallpaper all draw the eye up.\n\nIf you're not retiling, a striped shower curtain or tall art gives the same effect. Keep the colors soft so the room doesn't feel busy.\n\nThe catch: busy stripes can feel dizzying in a tiny room. Choose wide, soft stripes over thin, high-contrast ones.",
    "products": [],
    "photo_query": "bathroom tiles",
-   "image_prompt": "A small bathroom with tall white subway tiles stacked vertically and a wooden vanity, bright daylight"
+   "image_prompt": "A small bathroom with tall white subway tiles stacked vertically and a wooden vanity, bright daylight",
+   "photo_id": "pb10524030"
   },
   {
    "heading": "22. Add a Ladder for Towels",
@@ -344,14 +365,16 @@
     }
    ],
    "photo_query": "towel ladder",
-   "image_prompt": "A wooden towel ladder with folded white towels leaning beside a bathtub, soft natural light"
+   "image_prompt": "A wooden towel ladder with folded white towels leaning beside a bathtub, soft natural light",
+   "photo_id": "none"
   },
   {
    "heading": "23. Keep the Palette to Two or Three Colors",
    "body_md": "Too many colors make a small room look busy and cramped. Pick a base color, a wood or metal accent and one soft color, and repeat them through the room.\n\nWhite, natural wood and sage green is a calm combination. So is white, black and warm brass.\n\nThe catch: a limited palette can feel flat. Add texture, like a waffle towel, a woven basket or a ribbed glass, to keep it interesting.",
    "products": [],
    "photo_query": "bathroom interior",
-   "image_prompt": "A calm small bathroom in white, natural wood and sage green with a woven basket and waffle towels, soft daylight"
+   "image_prompt": "A calm small bathroom in white, natural wood and sage green with a woven basket and waffle towels, soft daylight",
+   "photo_id": "pb6893066"
   },
   {
    "heading": "24. Bring in a Small Stool",
@@ -369,7 +392,8 @@
     }
    ],
    "photo_query": "wooden stool bathroom",
-   "image_prompt": "A small teak stool holding folded towels beside a white bathtub, soft natural light"
+   "image_prompt": "A small teak stool holding folded towels beside a white bathtub, soft natural light",
+   "photo_id": "pb2599051"
   },
   {
    "heading": "25. Add a Candle or Diffuser for Scent",
@@ -387,7 +411,8 @@
     }
    ],
    "photo_query": "bathroom candle",
-   "image_prompt": "A lit candle and a small vase of eucalyptus on a white bathroom counter, soft warm light"
+   "image_prompt": "A lit candle and a small vase of eucalyptus on a white bathroom counter, soft warm light",
+   "photo_id": "pb10321791"
   }
  ],
  "closing_md": "Start with the mirror and the lighting. Those two changes do the most to make a small bathroom feel bigger, and they take an afternoon.",
@@ -409,7 +434,7 @@
  "comparison": [],
  "editors_take_md": "Small bathrooms reward editing. Clear the counter, lighten the walls and add one big mirror, and the room instantly feels bigger. After that, add one or two warm touches, like a plant or a woven basket, so it feels like part of your home.",
  "photo_queries": [
-  "small bathroom",
+  "pb4786777",
   "bathroom mirror",
   "white bathroom"
  ],
