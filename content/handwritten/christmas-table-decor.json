@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "christmas table",
-   "image_prompt": "A Christmas dinner table with a loose cedar garland runner, pinecones, red berries and candles, warm evening light"
+   "image_prompt": "A Christmas dinner table with a loose cedar garland runner, pinecones, red berries and candles, warm evening light",
+   "photo_id": "pb5041357"
   },
   {
    "heading": "2. Use a Plaid or Linen Tablecloth",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "red tablecloth christmas",
-   "image_prompt": "A Christmas table with a red and green plaid tablecloth, white plates and a greenery runner, cozy light"
+   "image_prompt": "A Christmas table with a red and green plaid tablecloth, white plates and a greenery runner, cozy light",
+   "photo_id": "pb2961386"
   },
   {
    "heading": "3. Light Taper Candles in Brass Holders",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "candlelight dinner",
-   "image_prompt": "Tall cream taper candles in brass holders glowing along a Christmas table, warm evening light"
+   "image_prompt": "Tall cream taper candles in brass holders glowing along a Christmas table, warm evening light",
+   "photo_id": "pb10533552"
   },
   {
    "heading": "4. Tie Napkins With Ribbon and a Sprig",
@@ -75,7 +78,8 @@
     }
    ],
    "photo_query": "christmas napkin",
-   "image_prompt": "A linen napkin tied with green velvet ribbon and a sprig of rosemary on a white plate, Christmas table"
+   "image_prompt": "A linen napkin tied with green velvet ribbon and a sprig of rosemary on a white plate, Christmas table",
+   "photo_id": "pb11317"
   },
   {
    "heading": "5. Use Ornaments as Place Cards",
@@ -93,7 +97,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A gold ornament with a handwritten name on a dinner plate as a place card, Christmas table"
+   "image_prompt": "A gold ornament with a handwritten name on a dinner plate as a place card, Christmas table",
+   "photo_id": "none"
   },
   {
    "heading": "6. Add Gold Flatware for Glamour",
@@ -111,7 +116,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Gold flatware on a red napkin beside a white plate on a Christmas table, candlelight"
+   "image_prompt": "Gold flatware on a red napkin beside a white plate on a Christmas table, candlelight",
+   "photo_id": "pb8061677"
   },
   {
    "heading": "7. Layer Chargers Under Plates",
@@ -129,7 +135,8 @@
     }
    ],
    "photo_query": "christmas place setting",
-   "image_prompt": "A layered Christmas place setting with a gold charger, white plates and a red napkin, candlelight"
+   "image_prompt": "A layered Christmas place setting with a gold charger, white plates and a red napkin, candlelight",
+   "photo_id": "pb4535982"
   },
   {
    "heading": "8. Add Mini Trees Down the Table",
@@ -147,14 +154,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Small bottle brush trees in different sizes along a Christmas table with candles, cozy light"
+   "image_prompt": "Small bottle brush trees in different sizes along a Christmas table with candles, cozy light",
+   "photo_id": "none"
   },
   {
    "heading": "9. Use Red Berries and Pomegranates",
    "body_md": "Red berries, pomegranates and cranberries add bright color to green garlands. They look natural and festive.\n\nScatter them along the runner. Cranberries in water make pretty candle holders. A bowl of pomegranates at each end of the table looks rich. Halve one and set it cut side up for a pop of jewel color.\n\nThe catch: real berries can stain. Keep them off the tablecloth or use faux ones.",
    "products": [],
    "photo_query": "pomegranate",
-   "image_prompt": "Pomegranates and red berries scattered along a green garland on a Christmas table, warm light"
+   "image_prompt": "Pomegranates and red berries scattered along a green garland on a Christmas table, warm light",
+   "photo_id": "pb8283261"
   },
   {
    "heading": "10. Add a Kids' Table With Activities",
@@ -172,7 +181,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A kids' Christmas table covered in a paper coloring tablecloth with crayons, bright light"
+   "image_prompt": "A kids' Christmas table covered in a paper coloring tablecloth with crayons, bright light",
+   "photo_id": "none"
   },
   {
    "heading": "11. Use Clear Glass Hurricanes",
@@ -190,14 +200,16 @@
     }
    ],
    "photo_query": "candles christmas",
-   "image_prompt": "Glass hurricanes with pillar candles and cranberries on a Christmas table, warm evening light"
+   "image_prompt": "Glass hurricanes with pillar candles and cranberries on a Christmas table, warm evening light",
+   "photo_id": "pb6290590"
   },
   {
    "heading": "12. Hang Greenery Over the Table",
    "body_md": "A garland of greenery and lights hung from the chandelier makes a wow moment. It frees up table space too.\n\nUse fishing line or clear hooks. Keep it high enough for conversation. Weave in small ornaments or dried oranges for color. Lights on a remote let you dim them during the meal.\n\nThe catch: dried greenery near hot bulbs is risky. Use LED bulbs.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A greenery garland with fairy lights hanging from a chandelier above a Christmas dinner table, cozy evening"
+   "image_prompt": "A greenery garland with fairy lights hanging from a chandelier above a Christmas dinner table, cozy evening",
+   "photo_id": "none"
   },
   {
    "heading": "13. Set Out Crackers",
@@ -215,21 +227,24 @@
     }
    ],
    "photo_query": "christmas crackers",
-   "image_prompt": "Christmas crackers placed at each setting on a festive dinner table, warm light"
+   "image_prompt": "Christmas crackers placed at each setting on a festive dinner table, warm light",
+   "photo_id": "pb1887233"
   },
   {
    "heading": "14. Add a Menu Card",
    "body_md": "A menu card on each plate adds a special touch. Print on cardstock with a simple design.\n\nTuck it under the napkin ribbon. Guests love to know what's coming. A short list of courses in a pretty font is enough. Add the date at the bottom and guests can keep it as a memento of the day.\n\nThe catch: menus change. Print them the day before.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A printed Christmas menu card tucked under a velvet ribbon on a white plate, candlelight"
+   "image_prompt": "A printed Christmas menu card tucked under a velvet ribbon on a white plate, candlelight",
+   "photo_id": "none"
   },
   {
    "heading": "15. Choose a Simple Color Palette",
    "body_md": "Two or three colors, like red, green and gold or white and silver, look calm and festive. Repeat them throughout.\n\nMix textures to keep it interesting. Plaid, velvet and linen together look cozy. Velvet ribbon in the main color ties every place setting together. Greenery and candles fit any palette, so lean on them.\n\nThe catch: too many colors look busy. Leave out what doesn't fit.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A Christmas table in a calm red, green and gold palette with velvet and linen, candlelight"
+   "image_prompt": "A Christmas table in a calm red, green and gold palette with velvet and linen, candlelight",
+   "photo_id": "pb7782612"
   },
   {
    "heading": "16. Set Up a Dessert Table",
@@ -247,14 +262,16 @@
     }
    ],
    "photo_query": "christmas cookies",
-   "image_prompt": "A Christmas dessert table with cake stands, cookies and a small tree, warm light"
+   "image_prompt": "A Christmas dessert table with cake stands, cookies and a small tree, warm light",
+   "photo_id": "pb6750220"
   },
   {
    "heading": "17. Use Dried Orange Slices",
    "body_md": "Dried orange slices tied to napkins, scattered along the runner or hung from greenery add warm color. They smell lovely too.\n\nBake them slowly at home. Store them for next year. Tie a few to each napkin with twine. A bowl of them on the sideboard scents the whole dining room.\n\nThe catch: they take a few hours to dry. Make them ahead.",
    "products": [],
    "photo_query": "dried oranges",
-   "image_prompt": "Dried orange slices and cinnamon sticks scattered along a greenery runner on a Christmas table, warm light"
+   "image_prompt": "Dried orange slices and cinnamon sticks scattered along a greenery runner on a Christmas table, warm light",
+   "photo_id": "pb21973"
   },
   {
    "heading": "18. Add Wine Glasses With Charms",
@@ -272,14 +289,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Wine glasses with small ornament charms on their stems on a festive Christmas table, candlelight"
+   "image_prompt": "Wine glasses with small ornament charms on their stems on a festive Christmas table, candlelight",
+   "photo_id": "none"
   },
   {
    "heading": "19. Leave Room for Serving Dishes",
    "body_md": "Christmas dinner is about the food. Keep centerpieces narrow so serving dishes fit.\n\nPlan where each dish goes. Use trivets to protect the tablecloth. Lay out the dishes empty the day before to check everything fits. Keep a side table or a cart nearby for extra dishes, drinks and the gravy boat.\n\nThe catch: it's easy to overdecorate. Remove pieces if crowded.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A Christmas table with a roast, side dishes and a narrow greenery runner, warm candlelight"
+   "image_prompt": "A Christmas table with a roast, side dishes and a narrow greenery runner, warm candlelight",
+   "photo_id": "pb7679191"
   },
   {
    "heading": "20. Finish With a Toast",
@@ -297,7 +316,8 @@
     }
    ],
    "photo_query": "champagne glasses",
-   "image_prompt": "Gold-rimmed champagne coupes on a Christmas table with candles and greenery, warm evening light"
+   "image_prompt": "Gold-rimmed champagne coupes on a Christmas table with candles and greenery, warm evening light",
+   "photo_id": "pb7679665"
   }
  ],
  "closing_md": "Start with a greenery runner and taper candles. Add ribbon-tied napkins, and the table is ready.",
@@ -319,7 +339,7 @@
  "comparison": [],
  "editors_take_md": "A Christmas table should feel warm and generous. Greenery, candlelight and a personal touch at each place do most of the work. Keep the center narrow so there's room for the food.",
  "photo_queries": [
-  "christmas table",
+  "pb1926936",
   "christmas dinner",
   "christmas candles"
  ],

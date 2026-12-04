@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "pine branches",
-   "image_prompt": "A mantel with a bare pine garland, pinecones and white candles, calm winter light"
+   "image_prompt": "A mantel with a bare pine garland, pinecones and white candles, calm winter light",
+   "photo_id": "pb7669435"
   },
   {
    "heading": "2. Bring in Birch Logs",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "birch",
-   "image_prompt": "A basket of white birch logs beside a fireplace in a calm living room, soft winter light"
+   "image_prompt": "A basket of white birch logs beside a fireplace in a calm living room, soft winter light",
+   "photo_id": "pb1073758"
   },
   {
    "heading": "3. Switch to a Neutral Palette",
@@ -57,14 +59,16 @@
     }
    ],
    "photo_query": "white living room",
-   "image_prompt": "A calm living room with cream knit pillows, a white throw and natural wood, soft winter light"
+   "image_prompt": "A calm living room with cream knit pillows, a white throw and natural wood, soft winter light",
+   "photo_id": "pb3164434"
   },
   {
    "heading": "4. Fill Vases With Winter Branches",
    "body_md": "Bare branches, white-tipped twigs or dried eucalyptus in tall vases bring the outdoors in. They feel wintry and last for weeks.\n\nForage branches from the yard after a storm. Spray a few white for a snowy look. Clear glass or white ceramic vases suit the season.\n\nThe catch: some branches bring in bugs. Rinse and dry them before bringing them inside.",
    "products": [],
    "photo_query": "winter branches",
-   "image_prompt": "Tall bare branches in a white ceramic vase on a console, soft winter daylight"
+   "image_prompt": "Tall bare branches in a white ceramic vase on a console, soft winter daylight",
+   "photo_id": "pb8579641"
   },
   {
    "heading": "5. Add Faux Fur and Sheepskin",
@@ -82,7 +86,8 @@
     }
    ],
    "photo_query": "sheepskin",
-   "image_prompt": "A white sheepskin draped over a wooden chair in a calm winter living room, soft light"
+   "image_prompt": "A white sheepskin draped over a wooden chair in a calm winter living room, soft light",
+   "photo_id": "pb3594337"
   },
   {
    "heading": "6. Light Lots of Candles",
@@ -100,7 +105,8 @@
     }
    ],
    "photo_query": "white candles",
-   "image_prompt": "White pillar candles glowing in glass hurricanes on a coffee table, cozy winter evening"
+   "image_prompt": "White pillar candles glowing in glass hurricanes on a coffee table, cozy winter evening",
+   "photo_id": "pb4902868"
   },
   {
    "heading": "7. Hang a Winter Wreath",
@@ -118,14 +124,16 @@
     }
    ],
    "photo_query": "winter wreath",
-   "image_prompt": "A simple eucalyptus wreath with a linen ribbon on a white front door, snowy winter day"
+   "image_prompt": "A simple eucalyptus wreath with a linen ribbon on a white front door, snowy winter day",
+   "photo_id": "pb3971279"
   },
   {
    "heading": "8. Add Pinecones in Bowls",
    "body_md": "Pinecones in a wooden bowl or glass jar are free and pretty. They look natural all winter.\n\nCollect them on a walk. Bake them at a low heat first to remove sap and bugs. A few dusted with white paint look snowy. Mix big and small cones for a more natural look.\n\nThe catch: sap can stick to surfaces. Bake them well.",
    "products": [],
    "photo_query": "pinecones",
-   "image_prompt": "A wooden bowl of pinecones on a coffee table beside a candle, soft winter light"
+   "image_prompt": "A wooden bowl of pinecones on a coffee table beside a candle, soft winter light",
+   "photo_id": "none"
   },
   {
    "heading": "9. Use Warm Lamps for Short Days",
@@ -143,7 +151,8 @@
     }
    ],
    "photo_query": "cozy lamp",
-   "image_prompt": "A table lamp with a linen shade glowing in a cozy living room corner on a winter evening"
+   "image_prompt": "A table lamp with a linen shade glowing in a cozy living room corner on a winter evening",
+   "photo_id": "pb4243898"
   },
   {
    "heading": "10. Swap Bedding for Flannel or Wool",
@@ -161,21 +170,24 @@
     }
    ],
    "photo_query": "cozy bedroom",
-   "image_prompt": "A cozy bed with gray flannel sheets, a wool blanket and a knit throw, soft winter morning light"
+   "image_prompt": "A cozy bed with gray flannel sheets, a wool blanket and a knit throw, soft winter morning light",
+   "photo_id": "none"
   },
   {
    "heading": "11. Display Winter Art",
    "body_md": "Swap holiday prints for snowy landscapes, winter botanicals or simple black and white photos. It keeps the season going after Christmas.\n\nPrintable art is cheap and easy to change. Keep summer prints behind the winter ones in the same frame. Snowy scenes in soft gray and white suit almost any room.\n\nThe catch: too much themed art looks busy. One or two pieces is plenty.",
    "products": [],
    "photo_query": "snowy landscape",
-   "image_prompt": "A framed snowy landscape print above a sofa in a calm living room, soft winter light"
+   "image_prompt": "A framed snowy landscape print above a sofa in a calm living room, soft winter light",
+   "photo_id": "pb872276"
   },
   {
    "heading": "12. Add Houseplants for Life",
    "body_md": "Houseplants keep a winter room feeling alive. Snake plants, ZZ plants and pothos handle low light.\n\nGroup them near a window. Use white or terracotta pots. A small grow light helps in dark rooms. Wipe dust off the leaves so they catch as much of the weak winter light as possible.\n\nThe catch: plants need less water in winter. Water less often.",
    "products": [],
    "photo_query": "houseplant",
-   "image_prompt": "Houseplants grouped near a bright window in a calm winter living room, soft daylight"
+   "image_prompt": "Houseplants grouped near a bright window in a calm winter living room, soft daylight",
+   "photo_id": "pb3464255"
   },
   {
    "heading": "13. Make a Cozy Reading Corner",
@@ -193,7 +205,8 @@
     }
    ],
    "photo_query": "reading corner",
-   "image_prompt": "A cozy reading corner with an armchair, a knit throw, a floor lamp and books, winter evening"
+   "image_prompt": "A cozy reading corner with an armchair, a knit throw, a floor lamp and books, winter evening",
+   "photo_id": "pb9108350"
   },
   {
    "heading": "14. Use Silver and Glass Accents",
@@ -211,7 +224,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Mercury glass candle holders glowing on a mantel with greenery, calm winter evening"
+   "image_prompt": "Mercury glass candle holders glowing on a mantel with greenery, calm winter evening",
+   "photo_id": "pb448683"
   },
   {
    "heading": "15. Create a Hot Drink Station",
@@ -229,7 +243,8 @@
     }
    ],
    "photo_query": "hot chocolate",
-   "image_prompt": "A tray of mugs, tea and cocoa on a kitchen counter, cozy winter morning light"
+   "image_prompt": "A tray of mugs, tea and cocoa on a kitchen counter, cozy winter morning light",
+   "photo_id": "pb1137641"
   },
   {
    "heading": "16. Add a Textured Rug",
@@ -247,21 +262,24 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A thick cream shag rug in front of a sofa in a cozy living room, soft winter light"
+   "image_prompt": "A thick cream shag rug in front of a sofa in a cozy living room, soft winter light",
+   "photo_id": "pb1242196"
   },
   {
    "heading": "17. Decorate With Winter Fruit",
    "body_md": "Bowls of oranges, clementines and pomegranates add color to a neutral winter room. They're healthy snacks too.\n\nA wooden bowl on the kitchen island looks fresh. Add a few sprigs of greenery. Pears and green apples suit a cool, neutral palette. Fruit also makes a quick, pretty centerpiece for a winter dinner party.\n\nThe catch: fruit spoils. Refresh the bowl weekly.",
    "products": [],
    "photo_query": "oranges bowl",
-   "image_prompt": "A wooden bowl of clementines with green leaves on a kitchen island, bright winter light"
+   "image_prompt": "A wooden bowl of clementines with green leaves on a kitchen island, bright winter light",
+   "photo_id": "pb2043985"
   },
   {
    "heading": "18. Hang White Twinkle Lights",
    "body_md": "Keep the white fairy lights up after Christmas. They add sparkle to dark winter evenings without looking festive.\n\nDrape them on a mantel, shelf or window. Put them on a timer. Lights in a big glass jar make a pretty lamp for a dark corner. They also look lovely threaded through bare branches in a vase.\n\nThe catch: colored lights look Christmassy. Use warm white only.",
    "products": [],
    "photo_query": "fairy lights",
-   "image_prompt": "Warm white fairy lights draped along a bookshelf in a cozy room on a winter evening"
+   "image_prompt": "Warm white fairy lights draped along a bookshelf in a cozy room on a winter evening",
+   "photo_id": "pb4896486"
   },
   {
    "heading": "19. Add Wool Blankets to Every Room",
@@ -279,14 +297,16 @@
     }
    ],
    "photo_query": "wool blanket",
-   "image_prompt": "A folded herringbone wool blanket in a basket beside an armchair, cozy winter light"
+   "image_prompt": "A folded herringbone wool blanket in a basket beside an armchair, cozy winter light",
+   "photo_id": "pb3106934"
   },
   {
    "heading": "20. Declutter for a Fresh Start",
    "body_md": "January is the perfect time to clear out. Put away Christmas decor and donate what you didn't use.\n\nA clear room feels calm. Add a few winter touches back in. Start with the room you use most, like the living room. Wipe down surfaces and wash the throws before adding winter pieces back.\n\nThe catch: it takes time. Do one room a weekend.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A calm, tidy living room with a few winter touches like a throw and a candle, soft light"
+   "image_prompt": "A calm, tidy living room with a few winter touches like a throw and a candle, soft light",
+   "photo_id": "pb8539237"
   }
  ],
  "closing_md": "Start by keeping the greenery and losing the ornaments. Then add candles and a soft throw, and the room will feel calm and cozy all winter.",
@@ -308,7 +328,7 @@
  "comparison": [],
  "editors_take_md": "Winter decor is about calm. Strip the festive color, keep the greenery and lights, and add soft textures. It makes the long weeks until spring feel cozy rather than bare.",
  "photo_queries": [
-  "winter interior",
+  "pb10509297",
   "pine branches",
   "white candles"
  ],

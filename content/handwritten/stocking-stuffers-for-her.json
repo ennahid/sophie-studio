@@ -17,7 +17,8 @@
      "price_hint": "$15-$24",
      "catalog_id": "",
      "photo_query": "lip balm",
-     "skip_if": "Check she likes scented products."
+     "skip_if": "Check she likes scented products.",
+     "photo_id": "none"
     },
     {
      "name": "Mini hand cream set",
@@ -27,7 +28,8 @@
      "price_hint": "$12-$22",
      "catalog_id": "",
      "photo_query": "hand cream",
-     "skip_if": "Choose unscented if you're unsure."
+     "skip_if": "Choose unscented if you're unsure.",
+     "photo_id": "pb5475915"
     },
     {
      "name": "Silk scrunchies",
@@ -37,7 +39,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "scrunchie",
-     "skip_if": "Hair ties are personal; neutral shades are safest."
+     "skip_if": "Hair ties are personal; neutral shades are safest.",
+     "photo_id": "none"
     },
     {
      "name": "Sheet mask variety pack",
@@ -47,7 +50,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "face mask",
-     "skip_if": "Check for sensitive skin."
+     "skip_if": "Check for sensitive skin.",
+     "photo_id": "none"
     },
     {
      "name": "Nail care kit",
@@ -57,7 +61,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "nail polish",
-     "skip_if": "Basic but always useful."
+     "skip_if": "Basic but always useful.",
+     "photo_id": "pb2112358"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "socks",
-     "skip_if": "Most pairs are one size."
+     "skip_if": "Most pairs are one size.",
+     "photo_id": "pb826077"
     },
     {
      "name": "Mini candle",
@@ -85,7 +91,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "candle",
-     "skip_if": "Choose a light scent."
+     "skip_if": "Choose a light scent.",
+     "photo_id": "pb2826332"
     },
     {
      "name": "Herbal tea sampler",
@@ -95,7 +102,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "tea",
-     "skip_if": "Skip if she only drinks coffee."
+     "skip_if": "Skip if she only drinks coffee.",
+     "photo_id": "pb1132529"
     },
     {
      "name": "Hot cocoa bombs",
@@ -105,7 +113,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "hot chocolate",
-     "skip_if": "Check for dairy allergies."
+     "skip_if": "Check for dairy allergies.",
+     "photo_id": "pb6710083"
     },
     {
      "name": "Heat pack for neck",
@@ -115,7 +124,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "lavender",
-     "skip_if": "Lavender scent isn't for everyone."
+     "skip_if": "Lavender scent isn't for everyone.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "necklace",
-     "skip_if": "Check her metal preference."
+     "skip_if": "Check her metal preference.",
+     "photo_id": "none"
     },
     {
      "name": "Hair claw clip set",
@@ -143,7 +154,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "hair clip",
-     "skip_if": "Pick sizes for her hair thickness."
+     "skip_if": "Pick sizes for her hair thickness.",
+     "photo_id": "pb498642"
     },
     {
      "name": "Stud earring set",
@@ -153,7 +165,8 @@
      "price_hint": "$12-$22",
      "catalog_id": "",
      "photo_query": "earrings",
-     "skip_if": "Check for metal allergies."
+     "skip_if": "Check for metal allergies.",
+     "photo_id": "pb2524639"
     },
     {
      "name": "Mini jewelry travel case",
@@ -163,7 +176,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "jewelry box",
-     "skip_if": "Holds only a few pieces."
+     "skip_if": "Holds only a few pieces.",
+     "photo_id": "pb4823769"
     },
     {
      "name": "Silk hair scarf",
@@ -173,7 +187,8 @@
      "price_hint": "$12-$22",
      "catalog_id": "",
      "photo_query": "scarf",
-     "skip_if": "Prints are personal; pick a classic."
+     "skip_if": "Prints are personal; pick a classic.",
+     "photo_id": "pb6123"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "coffee",
-     "skip_if": "Only for coffee or cocoa fans."
+     "skip_if": "Only for coffee or cocoa fans.",
+     "photo_id": "none"
     },
     {
      "name": "Flavored coffee sampler",
@@ -201,7 +217,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "coffee beans",
-     "skip_if": "Check she drinks flavored coffee."
+     "skip_if": "Check she drinks flavored coffee.",
+     "photo_id": "pb8286087"
     },
     {
      "name": "Gourmet chocolate bar",
@@ -211,7 +228,8 @@
      "price_hint": "$8-$15",
      "catalog_id": "",
      "photo_query": "chocolate",
-     "skip_if": "Check for dietary needs."
+     "skip_if": "Check for dietary needs.",
+     "photo_id": "pb1737503"
     },
     {
      "name": "Reusable straw set",
@@ -221,7 +239,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "straws",
-     "skip_if": "Practical rather than exciting."
+     "skip_if": "Practical rather than exciting.",
+     "photo_id": "pb2572073"
     },
     {
      "name": "Mini spice set",
@@ -231,7 +250,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "spices",
-     "skip_if": "Only for cooks."
+     "skip_if": "Only for cooks.",
+     "photo_id": "pb1650029"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "pens",
-     "skip_if": "Ask if she prefers fine or bold tips."
+     "skip_if": "Ask if she prefers fine or bold tips.",
+     "photo_id": "pb1840276"
     },
     {
      "name": "Mini notebook",
@@ -259,7 +280,8 @@
      "price_hint": "$8-$15",
      "catalog_id": "",
      "photo_query": "notebook",
-     "skip_if": "Pick a classic color."
+     "skip_if": "Pick a classic color.",
+     "photo_id": "pb2242213"
     },
     {
      "name": "Phone grip",
@@ -269,7 +291,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "phone",
-     "skip_if": "Not for wireless chargers unless it's removable."
+     "skip_if": "Not for wireless chargers unless it's removable.",
+     "photo_id": "none"
     },
     {
      "name": "Compact mirror",
@@ -279,7 +302,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "mirror",
-     "skip_if": "Small but useful."
+     "skip_if": "Small but useful.",
+     "photo_id": "pb2085193"
     },
     {
      "name": "Keychain charger cable",
@@ -289,7 +313,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "keys",
-     "skip_if": "Check her phone's port."
+     "skip_if": "Check her phone's port.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$5-$10",
      "catalog_id": "",
      "photo_query": "lottery",
-     "skip_if": "Not for everyone; check local laws."
+     "skip_if": "Not for everyone; check local laws.",
+     "photo_id": "pb484801"
     },
     {
      "name": "Mini puzzle",
@@ -317,7 +343,8 @@
      "price_hint": "$8-$15",
      "catalog_id": "",
      "photo_query": "puzzle",
-     "skip_if": "Pick a pretty image."
+     "skip_if": "Pick a pretty image.",
+     "photo_id": "pb1925425"
     },
     {
      "name": "Bath bomb",
@@ -327,7 +354,8 @@
      "price_hint": "$8-$15",
      "catalog_id": "",
      "photo_query": "bath",
-     "skip_if": "Only for bath lovers."
+     "skip_if": "Only for bath lovers.",
+     "photo_id": "pb3203470"
     },
     {
      "name": "Card game",
@@ -337,7 +365,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "playing cards",
-     "skip_if": "Pick one she'll actually play."
+     "skip_if": "Pick one she'll actually play.",
+     "photo_id": "pb1068888"
     },
     {
      "name": "Gift card to her favorite café",
@@ -347,7 +376,8 @@
      "price_hint": "$10-$25",
      "catalog_id": "",
      "photo_query": "coffee shop",
-     "skip_if": "Pick a café near her."
+     "skip_if": "Pick a café near her.",
+     "photo_id": "pb6840457"
     }
    ],
    "photo_query": "",
@@ -404,9 +434,9 @@
  ],
  "editors_take_md": "Stocking stuffers work best when they're small luxuries she uses up or wears daily. Skip novelty gadgets and fill the stocking with cozy, pretty and useful things. Add a chocolate bar on top.",
  "photo_queries": [
-  "christmas stocking",
-  "christmas gift",
-  "cozy christmas"
+  "pb10581084",
+  "pb3015776",
+  "pb1918794"
  ],
  "image_prompts": [
   "A knit Christmas stocking with small gifts spilling out: fuzzy socks, a candle, silk scrunchies and a small jewelry box, warm holiday light"
