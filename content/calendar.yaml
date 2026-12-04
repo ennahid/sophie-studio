@@ -438,3 +438,33 @@ topics:
     items: 20
     status: queued
     notes: January lull; neutral winter look, greenery, candles, textures.
+
+  - id: small-living-room-ideas
+    title: "Small Living Room Ideas That Make the Most of Every Inch"
+    category: home-decor
+    keyword: small living room ideas
+    board: Living Room Ideas
+    publish_by: 2027-06-20
+    items: 25
+    status: queued
+    notes: Evergreen. Layout, furniture scale, storage, light, renter-friendly.
+
+  - id: birthday-gifts-for-her
+    title: "Birthday Gift Ideas for Her She'll Love"
+    category: gift-guides
+    keyword: birthday gift ideas for her
+    board: Gift Ideas for Her
+    publish_by: 2027-06-25
+    items: 30
+    status: queued
+    notes: Evergreen. Small luxuries, experiences, personalized, cozy, beauty.
+
+  - id: new-mom-gifts
+    title: "Gifts for New Moms That Actually Help"
+    category: gift-guides
+    keyword: gifts for new moms
+    board: Gift Ideas for Her
+    publish_by: 2027-07-05
+    items: 25
+    status: queued
+    notes: Evergreen. Postpartum comfort, practical help, keepsakes, self-care.
