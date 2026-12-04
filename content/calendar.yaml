@@ -378,3 +378,33 @@ topics:
     items: 20
     status: queued
     notes: Throws, pillows, candles, warm lighting, seasonal swaps without clutter.
+
+  - id: christmas-living-room-decor
+    title: "Christmas Living Room Decor Ideas"
+    category: seasonal-decor
+    keyword: christmas living room decor
+    board: Christmas Decor
+    publish_by: 2027-10-01
+    items: 25
+    status: queued
+    notes: Tree styling, mantel, garlands, textiles, lighting; cozy over glitzy.
+
+  - id: secret-santa-gifts-under-25
+    title: "Secret Santa Gifts Under $25 People Actually Want"
+    category: gift-guides
+    keyword: secret santa gifts under 25
+    board: Christmas Gift Ideas
+    publish_by: 2027-10-15
+    items: 30
+    status: queued
+    notes: Office and friend exchanges. Unisex picks, cozy, desk, food, fun.
+
+  - id: kitchen-decor-ideas
+    title: "Kitchen Decor Ideas That Make It Feel Warm"
+    category: home-decor
+    keyword: kitchen decor ideas
+    board: Home Decor Ideas
+    publish_by: 2027-06-15
+    items: 20
+    status: queued
+    notes: Evergreen. Counter styling, open shelves, renter-friendly updates, lighting.
