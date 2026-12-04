@@ -200,3 +200,101 @@ topics:
     items: 35
     status: queued
     notes: Seed post to age into Christmas 2027; refresh products in August.
+
+  # Added Dec 4, 2026: spring and summer 2027 topics (Pinterest searches peak 6-8 weeks before each date).
+  - id: easter-table-decor
+    title: "Easter Table Decor Ideas for a Spring Brunch"
+    category: seasonal-decor
+    keyword: easter table decor
+    board: Easter Ideas
+    publish_by: 2027-02-20
+    items: 20
+    status: queued
+    notes: Easter is Sunday, March 28, 2027.
+
+  - id: teacher-appreciation-gifts
+    title: "Teacher Appreciation Gifts They'll Actually Use"
+    category: gift-guides
+    keyword: teacher appreciation gifts
+    board: Gift Ideas
+    publish_by: 2027-03-25
+    items: 25
+    status: queued
+    notes: US Teacher Appreciation Week is May 3-7, 2027. Include end-of-year and group gifts.
+
+  - id: small-balcony-ideas
+    title: "Small Balcony Ideas to Make It Feel Like an Outdoor Room"
+    category: home-decor
+    keyword: small balcony ideas
+    board: Home Decor Ideas
+    publish_by: 2027-03-30
+    items: 25
+    status: queued
+    notes: Renter-friendly; flooring tiles, folding furniture, string lights, planters, privacy.
+
+  - id: graduation-gifts
+    title: "Graduation Gifts for High School and College Grads"
+    category: gift-guides
+    keyword: graduation gift ideas
+    board: Gift Ideas
+    publish_by: 2027-04-01
+    items: 30
+    status: queued
+    notes: Split by high school and college; first apartment, travel, keepsakes.
+
+  - id: bridal-shower-gifts
+    title: "Bridal Shower Gifts Off and Beyond the Registry"
+    category: gift-guides
+    keyword: bridal shower gift ideas
+    board: Gift Ideas for Her
+    publish_by: 2027-04-05
+    items: 25
+    status: queued
+
+  - id: fathers-day-gifts
+    title: "Father's Day Gifts He'll Actually Use"
+    category: gift-guides
+    keyword: fathers day gifts
+    board: Gift Ideas for Him
+    publish_by: 2027-04-20
+    items: 30
+    status: queued
+    notes: US Father's Day is Sunday, June 20, 2027.
+
+  - id: summer-porch-decor
+    title: "Summer Front Porch Decor Ideas"
+    category: seasonal-decor
+    keyword: summer porch decor
+    board: Summer Decor
+    publish_by: 2027-04-25
+    items: 20
+    status: queued
+
+  - id: small-bathroom-decor
+    title: "Small Bathroom Decor Ideas That Make It Feel Bigger"
+    category: home-decor
+    keyword: small bathroom decor ideas
+    board: Home Decor Ideas
+    publish_by: 2027-05-01
+    items: 25
+    status: queued
+    notes: Evergreen. Renter-friendly swaps, storage, lighting, mirrors.
+
+  - id: gallery-wall-ideas
+    title: "Gallery Wall Ideas and Layouts That Look Collected"
+    category: home-decor
+    keyword: gallery wall ideas
+    board: Home Decor Ideas
+    publish_by: 2027-05-10
+    items: 20
+    status: queued
+    notes: Evergreen. Layouts, frame mixes, spacing rules, renter-friendly hanging.
+
+  - id: fourth-of-july-decor
+    title: "Fourth of July Decor Ideas That Aren't Tacky"
+    category: seasonal-decor
+    keyword: fourth of july decor
+    board: Summer Decor
+    publish_by: 2027-05-15
+    items: 20
+    status: queued
