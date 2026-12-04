@@ -17,7 +17,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "lotion",
-     "skip_if": "Skip it for someone with a favorite body cream already."
+     "skip_if": "Skip it for someone with a favorite body cream already.",
+     "photo_id": "pb5475903"
     },
     {
      "name": "Fragrance-free body oil",
@@ -27,7 +28,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "body oil",
-     "skip_if": "Oils can stain silk; let it absorb before dressing."
+     "skip_if": "Oils can stain silk; let it absorb before dressing.",
+     "photo_id": "pb2206655"
     },
     {
      "name": "Vanilla body mist",
@@ -37,7 +39,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "vanilla",
-     "skip_if": "Vanilla doesn't suit anyone who dislikes sweet scents."
+     "skip_if": "Vanilla doesn't suit anyone who dislikes sweet scents.",
+     "photo_id": "none"
     },
     {
      "name": "Solid perfume compact",
@@ -47,7 +50,8 @@
      "price_hint": "$12-$25",
      "catalog_id": "",
      "photo_query": "perfume",
-     "skip_if": "Solid formulas are subtle and need reapplying often."
+     "skip_if": "Solid formulas are subtle and need reapplying often.",
+     "photo_id": "pb4262839"
     },
     {
      "name": "Fragrance layering guide book",
@@ -57,7 +61,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "book",
-     "skip_if": "Experienced collectors won't need it."
+     "skip_if": "Experienced collectors won't need it.",
+     "photo_id": "pb8664639"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "perfume bottles",
-     "skip_if": "Small sizes run out fast; it's for testing, not daily wear."
+     "skip_if": "Small sizes run out fast; it's for testing, not daily wear.",
+     "photo_id": "pb3868596"
     },
     {
      "name": "Fragrance layering duo",
@@ -85,7 +91,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "fragrance",
-     "skip_if": "Pairs are limiting once she knows what she likes."
+     "skip_if": "Pairs are limiting once she knows what she likes.",
+     "photo_id": "pb4531274"
     },
     {
      "name": "Essential oil perfume blend set",
@@ -95,7 +102,8 @@
      "price_hint": "$18-$30",
      "catalog_id": "",
      "photo_query": "essential oils",
-     "skip_if": "Some essential oils irritate sensitive skin; patch test first."
+     "skip_if": "Some essential oils irritate sensitive skin; patch test first.",
+     "photo_id": "pb2738555"
     },
     {
      "name": "Fragrance sample vials",
@@ -105,7 +113,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "perfume samples",
-     "skip_if": "Contents vary; check which scents are included."
+     "skip_if": "Contents vary; check which scents are included.",
+     "photo_id": "pb3662594"
     },
     {
      "name": "Hair perfume mist",
@@ -115,7 +124,8 @@
      "price_hint": "$15-$28",
      "catalog_id": "",
      "photo_query": "hair",
-     "skip_if": "Alcohol-heavy mists can dry out hair; look for alcohol-free."
+     "skip_if": "Alcohol-heavy mists can dry out hair; look for alcohol-free.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "atomizer",
-     "skip_if": "Doesn't work with bottles that have fixed caps."
+     "skip_if": "Doesn't work with bottles that have fixed caps.",
+     "photo_id": "pb144546"
     },
     {
      "name": "Mirrored vanity tray",
@@ -143,7 +154,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "vanity tray",
-     "skip_if": "Mirrors show fingerprints, so it needs wiping often."
+     "skip_if": "Mirrors show fingerprints, so it needs wiping often.",
+     "photo_id": "none"
     },
     {
      "name": "Acrylic perfume organizer",
@@ -153,7 +165,8 @@
      "price_hint": "$18-$30",
      "catalog_id": "",
      "photo_query": "perfume display",
-     "skip_if": "Cheap acrylic scratches; look for thick panels."
+     "skip_if": "Cheap acrylic scratches; look for thick panels.",
+     "photo_id": "pb1991537"
     },
     {
      "name": "Scent journal",
@@ -163,7 +176,8 @@
      "price_hint": "$12-$18",
      "catalog_id": "",
      "photo_query": "notebook",
-     "skip_if": "Not everyone likes keeping notes."
+     "skip_if": "Not everyone likes keeping notes.",
+     "photo_id": "pb1891732"
     },
     {
      "name": "Velvet travel pouch",
@@ -173,7 +187,8 @@
      "price_hint": "$10-$18",
      "catalog_id": "",
      "photo_query": "velvet",
-     "skip_if": "Pouches don't stop leaks; tighten caps before packing."
+     "skip_if": "Pouches don't stop leaks; tighten caps before packing.",
+     "photo_id": "pb91277"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "reed diffuser",
-     "skip_if": "Turn the reeds every week or the scent fades."
+     "skip_if": "Turn the reeds every week or the scent fades.",
+     "photo_id": "pb7744578"
     },
     {
      "name": "Fig and cedar scented candle",
@@ -201,7 +217,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "candle",
-     "skip_if": "Wooden wicks need trimming to burn evenly."
+     "skip_if": "Wooden wicks need trimming to burn evenly.",
+     "photo_id": "pb8569353"
     },
     {
      "name": "Linen and room spray",
@@ -211,7 +228,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "bedroom",
-     "skip_if": "Strong sprays can bother pets."
+     "skip_if": "Strong sprays can bother pets.",
+     "photo_id": "pb820149"
     },
     {
      "name": "Scented drawer liners",
@@ -221,7 +239,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "drawer",
-     "skip_if": "Strong scents can transfer to delicate fabrics."
+     "skip_if": "Strong scents can transfer to delicate fabrics.",
+     "photo_id": "pb823600"
     },
     {
      "name": "Ceramic incense holder with cones",
@@ -231,7 +250,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "incense",
-     "skip_if": "Smoke can bother anyone with asthma."
+     "skip_if": "Smoke can bother anyone with asthma.",
+     "photo_id": "pb1961430"
     }
    ],
    "photo_query": "",
@@ -288,9 +308,8 @@
  ],
  "editors_take_md": "Scent is very personal, so the safest gifts help someone explore rather than choose for them. Small sizes, a good unscented base and pretty ways to store and carry perfume all get used. Leave the full-size bottle for when you know exactly what they love.",
  "photo_queries": [
-  "perfume bottles",
-  "perfume vanity",
-  "fragrance bottles tray"
+  "pb1460067",
+  "pb8352498"
  ],
  "image_prompts": [
   "A mirrored vanity tray with several glass perfume bottles, a rollerball set and a small candle, soft natural light"

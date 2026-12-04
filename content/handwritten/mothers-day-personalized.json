@@ -17,7 +17,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "silver necklace",
-     "skip_if": "Long names can look crowded; it works best with eight letters or fewer."
+     "skip_if": "Long names can look crowded; it works best with eight letters or fewer.",
+     "photo_id": "pb945145"
     },
     {
      "name": "Hand and footprint keepsake kit",
@@ -27,7 +28,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "baby feet",
-     "skip_if": "Newborns wiggle; it takes two adults and patience."
+     "skip_if": "Newborns wiggle; it takes two adults and patience.",
+     "photo_id": "none"
     },
     {
      "name": "Personalized baby book",
@@ -37,7 +39,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "baby book",
-     "skip_if": "Some moms prefer photo apps to writing by hand."
+     "skip_if": "Some moms prefer photo apps to writing by hand.",
+     "photo_id": "pb256889"
     },
     {
      "name": "Birth stats print",
@@ -47,7 +50,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "nursery",
-     "skip_if": "Personalized prints take a week or two to arrive."
+     "skip_if": "Personalized prints take a week or two to arrive.",
+     "photo_id": "pb8060343"
     },
     {
      "name": "Engraved mom mug",
@@ -57,7 +61,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "coffee mug",
-     "skip_if": "Some find these designs a bit cliché."
+     "skip_if": "Some find these designs a bit cliché.",
+     "photo_id": "pb1117933"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "garden stone",
-     "skip_if": "Heavy to ship; check delivery costs."
+     "skip_if": "Heavy to ship; check delivery costs.",
+     "photo_id": "none"
     },
     {
      "name": "Personalized garden tool set",
@@ -85,7 +91,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "garden tools",
-     "skip_if": "Engraved handles cost more than plain tool sets."
+     "skip_if": "Engraved handles cost more than plain tool sets.",
+     "photo_id": "pb9807612"
     },
     {
      "name": "Custom plant markers",
@@ -95,7 +102,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "plant marker",
-     "skip_if": "Small and easy to lose in big gardens."
+     "skip_if": "Small and easy to lose in big gardens.",
+     "photo_id": "pb5215544"
     },
     {
      "name": "Personalized gardening apron",
@@ -105,7 +113,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "apron",
-     "skip_if": "Not for moms who garden only in pots."
+     "skip_if": "Not for moms who garden only in pots.",
+     "photo_id": "none"
     },
     {
      "name": "Birth flower seed kit",
@@ -115,7 +124,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "seeds",
-     "skip_if": "Needs outdoor space or big pots to grow."
+     "skip_if": "Needs outdoor space or big pots to grow.",
+     "photo_id": "pb1302793"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "cutting board",
-     "skip_if": "Hand wash only; dishwashers warp wood."
+     "skip_if": "Hand wash only; dishwashers warp wood.",
+     "photo_id": "pb2680186"
     },
     {
      "name": "Recipe box with her name",
@@ -143,7 +154,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "recipe",
-     "skip_if": "Most families now save recipes online; ask first."
+     "skip_if": "Most families now save recipes online; ask first.",
+     "photo_id": "none"
     },
     {
      "name": "Handwritten recipe tea towel",
@@ -153,7 +165,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "tea towel",
-     "skip_if": "Needs a clear photo of the handwriting."
+     "skip_if": "Needs a clear photo of the handwriting.",
+     "photo_id": "pb9919"
     },
     {
      "name": "Personalized wooden spoon set",
@@ -163,7 +176,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "wooden spoons",
-     "skip_if": "Engraving wears slightly with heavy use."
+     "skip_if": "Engraving wears slightly with heavy use.",
+     "photo_id": "pb1932466"
     },
     {
      "name": "Monogrammed linen apron",
@@ -173,7 +187,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "kitchen",
-     "skip_if": "Linen wrinkles easily."
+     "skip_if": "Linen wrinkles easily.",
+     "photo_id": "pb707604"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "charm necklace",
-     "skip_if": "More than five charms can tangle."
+     "skip_if": "More than five charms can tangle.",
+     "photo_id": "pb2255622"
     },
     {
      "name": "Family birthstone ring",
@@ -201,7 +217,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "ring",
-     "skip_if": "Check ring size if not adjustable."
+     "skip_if": "Check ring size if not adjustable.",
+     "photo_id": "pb2186842"
     },
     {
      "name": "Engraved bar bracelet",
@@ -211,7 +228,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "bracelet",
-     "skip_if": "Long engravings get cramped; keep it short."
+     "skip_if": "Long engravings get cramped; keep it short.",
+     "photo_id": "pb665486"
     },
     {
      "name": "Locket with family photo",
@@ -221,7 +239,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "locket",
-     "skip_if": "Tiny photos lose detail; pick a simple close-up."
+     "skip_if": "Tiny photos lose detail; pick a simple close-up.",
+     "photo_id": "pb1251140"
     },
     {
      "name": "Personalized jewelry dish",
@@ -231,7 +250,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "ceramic dish",
-     "skip_if": "Ceramic chips if dropped."
+     "skip_if": "Ceramic chips if dropped.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$40-$60",
      "catalog_id": "",
      "photo_query": "blanket",
-     "skip_if": "Large families need a big blanket; check name limits."
+     "skip_if": "Large families need a big blanket; check name limits.",
+     "photo_id": "pb8352433"
     },
     {
      "name": "Child's drawing turned into a necklace",
@@ -259,7 +280,8 @@
      "price_hint": "$40-$60",
      "catalog_id": "",
      "photo_query": "pendant",
-     "skip_if": "Detailed drawings may be simplified by the engraver."
+     "skip_if": "Detailed drawings may be simplified by the engraver.",
+     "photo_id": "none"
     },
     {
      "name": "Personalized photo calendar",
@@ -269,7 +291,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "calendar",
-     "skip_if": "Needs to be made early in the year to be useful."
+     "skip_if": "Needs to be made early in the year to be useful.",
+     "photo_id": "pb10045176"
     },
     {
      "name": "Engraved family tree frame",
@@ -279,7 +302,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "family tree",
-     "skip_if": "Names are permanent; check spelling twice."
+     "skip_if": "Names are permanent; check spelling twice.",
+     "photo_id": "pb2480747"
     },
     {
      "name": "Grandma's garden sign",
@@ -289,7 +313,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "garden sign",
-     "skip_if": "Painted signs fade in strong sun; look for UV-resistant finishes."
+     "skip_if": "Painted signs fade in strong sun; look for UV-resistant finishes.",
+     "photo_id": "pb760358"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "lamp",
-     "skip_if": "Only works for families in different states."
+     "skip_if": "Only works for families in different states.",
+     "photo_id": "pb2903830"
     },
     {
      "name": "Custom star map",
@@ -317,7 +343,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "night sky",
-     "skip_if": "Some people find star maps a bit abstract."
+     "skip_if": "Some people find star maps a bit abstract.",
+     "photo_id": "pb2630050"
     },
     {
      "name": "Voice recording keepsake",
@@ -327,7 +354,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "message",
-     "skip_if": "Battery life varies; check the specs."
+     "skip_if": "Battery life varies; check the specs.",
+     "photo_id": "none"
     },
     {
      "name": "Personalized coffee mug from a distance",
@@ -337,7 +365,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "mug",
-     "skip_if": "Ceramic breaks in shipping; choose sellers who pack with foam."
+     "skip_if": "Ceramic breaks in shipping; choose sellers who pack with foam.",
+     "photo_id": "pb459324"
     },
     {
      "name": "Letters to Mom book",
@@ -347,7 +376,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "letters",
-     "skip_if": "Takes time to fill; start a couple of weeks early."
+     "skip_if": "Takes time to fill; start a couple of weeks early.",
+     "photo_id": "pb3061483"
     }
    ],
    "photo_query": "",
@@ -365,7 +395,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "watercolor painting",
-     "skip_if": "Custom art takes weeks; order well ahead."
+     "skip_if": "Custom art takes weeks; order well ahead.",
+     "photo_id": "pb5821297"
     },
     {
      "name": "Engraved photo frame",
@@ -375,7 +406,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "photo frame",
-     "skip_if": "Choose the photo first so the frame fits."
+     "skip_if": "Choose the photo first so the frame fits.",
+     "photo_id": "pb3130407"
     },
     {
      "name": "Personalized throw pillow",
@@ -385,7 +417,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "pillow",
-     "skip_if": "Printed text can fade after many washes."
+     "skip_if": "Printed text can fade after many washes.",
+     "photo_id": "pb8431870"
     },
     {
      "name": "Family name doormat",
@@ -395,7 +428,8 @@
      "price_hint": "$30-$45",
      "catalog_id": "",
      "photo_query": "doormat",
-     "skip_if": "Coir sheds for the first few weeks."
+     "skip_if": "Coir sheds for the first few weeks.",
+     "photo_id": "pb2569470"
     },
     {
      "name": "Personalized candle with a message",
@@ -405,7 +439,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "candle",
-     "skip_if": "The label is the gift; the scent may be standard."
+     "skip_if": "The label is the gift; the scent may be standard.",
+     "photo_id": "pb5757998"
     }
    ],
    "photo_query": "",
@@ -462,9 +497,9 @@
  ],
  "editors_take_md": "Personalized gifts work best when the personal part is real. A child's handwriting, a grandchild's drawing or the family's own recipe means far more than a generic \"Best Mom\" slogan. Keep text short, triple-check spelling, and order early so there's time to fix mistakes.",
  "photo_queries": [
-  "mothers day gift",
-  "flowers gift box",
-  "mother day"
+  "pb7735044",
+  "pb5954175",
+  "pb4072214"
  ],
  "image_prompts": [
   "A flat lay of personalized Mother's Day gifts on cream linen: a name necklace, an engraved wooden cutting board, a handwritten card and a small bouquet of pink peonies, soft daylight"
