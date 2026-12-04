@@ -1,0 +1,430 @@
+{
+ "title": "30 Stocking Stuffers for Her She'll Actually Use",
+ "slug": "stocking-stuffers-for-her",
+ "meta_description": "30 stocking stuffers for her she'll actually use: beauty treats, cozy gifts, dainty jewelry, coffee extras, everyday carry and fun little surprises.",
+ "focus_keyword": "stocking stuffers for her",
+ "intro_md": "The best stocking stuffers are small things she'll actually use, not clutter that ends up in a drawer. Think beauty treats, cozy socks, a dainty necklace or a coffee extra.\n\nThese 30 stocking stuffers for her are grouped into beauty and self-care, cozy gifts, jewelry and accessories, kitchen and coffee treats, everyday carry and fun extras. Most are under $25.",
+ "sections": [
+  {
+   "heading": "Beauty and Self-Care",
+   "body_md": "Small beauty treats are the classic stocking stuffer. Pick things she'll use up and enjoy.",
+   "products": [
+    {
+     "name": "Lip mask",
+     "why": "An overnight lip mask keeps lips soft through cold, dry winter nights. It's a small luxury she'll reach for daily.",
+     "store": "amazon",
+     "search_query": "overnight lip sleeping mask",
+     "price_hint": "$15-$24",
+     "catalog_id": "",
+     "photo_query": "lip balm",
+     "skip_if": "Check she likes scented products."
+    },
+    {
+     "name": "Mini hand cream set",
+     "why": "Three travel tubes for her bag, desk and nightstand keep dry winter hands soft.",
+     "store": "amazon",
+     "search_query": "mini hand cream gift set",
+     "price_hint": "$12-$22",
+     "catalog_id": "",
+     "photo_query": "hand cream",
+     "skip_if": "Choose unscented if you're unsure."
+    },
+    {
+     "name": "Silk scrunchies",
+     "why": "Gentle on hair and much prettier than plain elastics. A set of three in soft colors suits anyone.",
+     "store": "amazon",
+     "search_query": "silk scrunchies set of 3",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "scrunchie",
+     "skip_if": "Hair ties are personal; neutral shades are safest."
+    },
+    {
+     "name": "Sheet mask variety pack",
+     "why": "A pack of soothing sheet masks makes for an easy spa night after the holiday rush.",
+     "store": "amazon",
+     "search_query": "sheet mask variety pack",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "face mask",
+     "skip_if": "Check for sensitive skin."
+    },
+    {
+     "name": "Nail care kit",
+     "why": "A glass nail file, cuticle oil and a buffer in a small pouch keep nails neat at home.",
+     "store": "amazon",
+     "search_query": "nail care kit glass file cuticle oil",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "nail polish",
+     "skip_if": "Basic but always useful."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Cozy Little Gifts",
+   "body_md": "Warm, soft and perfect for the slow days after Christmas.",
+   "products": [
+    {
+     "name": "Fuzzy socks",
+     "why": "Soft, warm socks with grippy soles are the one stocking stuffer everybody loves on Christmas morning.",
+     "store": "amazon",
+     "search_query": "fuzzy socks women grip",
+     "price_hint": "$10-$18",
+     "catalog_id": "",
+     "photo_query": "socks",
+     "skip_if": "Most pairs are one size."
+    },
+    {
+     "name": "Mini candle",
+     "why": "Seasonal scents like pine or vanilla in a tiny tin make her room smell like the holidays.",
+     "store": "amazon",
+     "search_query": "mini scented candle tin",
+     "price_hint": "$10-$18",
+     "catalog_id": "",
+     "photo_query": "candle",
+     "skip_if": "Choose a light scent."
+    },
+    {
+     "name": "Herbal tea sampler",
+     "why": "A few calming teas for cozy evenings, in a small tin that fits a stocking.",
+     "store": "amazon",
+     "search_query": "herbal tea sampler tin",
+     "price_hint": "$10-$20",
+     "catalog_id": "",
+     "photo_query": "tea",
+     "skip_if": "Skip if she only drinks coffee."
+    },
+    {
+     "name": "Hot cocoa bombs",
+     "why": "Drop one in hot milk and watch it melt into rich cocoa with marshmallows. Fun for the whole family.",
+     "store": "amazon",
+     "search_query": "hot cocoa bombs gift set",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "hot chocolate",
+     "skip_if": "Check for dairy allergies."
+    },
+    {
+     "name": "Heat pack for neck",
+     "why": "A microwavable lavender pack soothes sore neck and shoulders after a long, busy holiday day.",
+     "store": "amazon",
+     "search_query": "microwavable neck heat pack lavender",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "lavender",
+     "skip_if": "Lavender scent isn't for everyone."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Jewelry and Accessories",
+   "body_md": "Small, pretty and easy to wear every day.",
+   "products": [
+    {
+     "name": "Dainty initial necklace",
+     "why": "A tiny gold initial on a fine chain is personal, pretty and goes with everything she owns.",
+     "store": "amazon",
+     "search_query": "dainty initial necklace gold",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "necklace",
+     "skip_if": "Check her metal preference."
+    },
+    {
+     "name": "Hair claw clip set",
+     "why": "Big claw clips in tortoiseshell and neutral shades make quick hairstyles easy.",
+     "store": "amazon",
+     "search_query": "claw clip set tortoise",
+     "price_hint": "$10-$18",
+     "catalog_id": "",
+     "photo_query": "hair clip",
+     "skip_if": "Pick sizes for her hair thickness."
+    },
+    {
+     "name": "Stud earring set",
+     "why": "A set of simple studs in gold or silver gives her a pair for every outfit.",
+     "store": "amazon",
+     "search_query": "stud earrings set gold",
+     "price_hint": "$12-$22",
+     "catalog_id": "",
+     "photo_query": "earrings",
+     "skip_if": "Check for metal allergies."
+    },
+    {
+     "name": "Mini jewelry travel case",
+     "why": "Keeps rings and earrings untangled on trips. Small enough to fit in a stocking.",
+     "store": "amazon",
+     "search_query": "mini jewelry travel case",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "jewelry box",
+     "skip_if": "Holds only a few pieces."
+    },
+    {
+     "name": "Silk hair scarf",
+     "why": "Tie it in her hair, on a bag or around her neck. A pretty print adds color.",
+     "store": "amazon",
+     "search_query": "silk hair scarf square",
+     "price_hint": "$12-$22",
+     "catalog_id": "",
+     "photo_query": "scarf",
+     "skip_if": "Prints are personal; pick a classic."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Kitchen and Coffee Treats",
+   "body_md": "For the woman who loves her morning coffee or a little time in the kitchen.",
+   "products": [
+    {
+     "name": "Milk frother",
+     "why": "Café-style foam for lattes, chai and hot chocolate at home in just a few seconds.",
+     "store": "amazon",
+     "search_query": "handheld milk frother",
+     "price_hint": "$10-$20",
+     "catalog_id": "",
+     "photo_query": "coffee",
+     "skip_if": "Only for coffee or cocoa fans."
+    },
+    {
+     "name": "Flavored coffee sampler",
+     "why": "Small bags of holiday flavors like peppermint and gingerbread make mornings festive.",
+     "store": "amazon",
+     "search_query": "flavored coffee sampler holiday",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "coffee beans",
+     "skip_if": "Check she drinks flavored coffee."
+    },
+    {
+     "name": "Gourmet chocolate bar",
+     "why": "One really good bar from a craft maker is a treat she'll savor, not scarf.",
+     "store": "amazon",
+     "search_query": "gourmet chocolate bar dark",
+     "price_hint": "$8-$15",
+     "catalog_id": "",
+     "photo_query": "chocolate",
+     "skip_if": "Check for dietary needs."
+    },
+    {
+     "name": "Reusable straw set",
+     "why": "Glass or steel straws with a cleaning brush fit in her bag for iced coffee runs.",
+     "store": "amazon",
+     "search_query": "reusable straw set glass",
+     "price_hint": "$10-$15",
+     "catalog_id": "",
+     "photo_query": "straws",
+     "skip_if": "Practical rather than exciting."
+    },
+    {
+     "name": "Mini spice set",
+     "why": "Small jars of unusual spices like smoked paprika and za'atar inspire new recipes.",
+     "store": "amazon",
+     "search_query": "spice gift set small jars",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "spices",
+     "skip_if": "Only for cooks."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Desk and Everyday Carry",
+   "body_md": "Useful little things she'll carry every day.",
+   "products": [
+    {
+     "name": "Pretty pen set",
+     "why": "Smooth gel pens in soft colors make lists and planners more fun.",
+     "store": "amazon",
+     "search_query": "gel pen set pastel",
+     "price_hint": "$10-$15",
+     "catalog_id": "",
+     "photo_query": "pens",
+     "skip_if": "Ask if she prefers fine or bold tips."
+    },
+    {
+     "name": "Mini notebook",
+     "why": "This pocket-sized linen notebook fits a purse for lists, ideas and phone numbers.",
+     "store": "amazon",
+     "search_query": "pocket notebook linen",
+     "price_hint": "$8-$15",
+     "catalog_id": "",
+     "photo_query": "notebook",
+     "skip_if": "Pick a classic color."
+    },
+    {
+     "name": "Phone grip",
+     "why": "A pop-out grip makes her phone easier to hold and works as a stand for videos.",
+     "store": "amazon",
+     "search_query": "phone grip stand",
+     "price_hint": "$10-$15",
+     "catalog_id": "",
+     "photo_query": "phone",
+     "skip_if": "Not for wireless chargers unless it's removable."
+    },
+    {
+     "name": "Compact mirror",
+     "why": "A pretty compact with a magnifying side for quick touch-ups on the go.",
+     "store": "amazon",
+     "search_query": "compact mirror magnifying",
+     "price_hint": "$10-$20",
+     "catalog_id": "",
+     "photo_query": "mirror",
+     "skip_if": "Small but useful."
+    },
+    {
+     "name": "Keychain charger cable",
+     "why": "A short cable on her keyring means she'll never be stuck without one again.",
+     "store": "amazon",
+     "search_query": "keychain charging cable",
+     "price_hint": "$10-$15",
+     "catalog_id": "",
+     "photo_query": "keys",
+     "skip_if": "Check her phone's port."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Fun Little Extras",
+   "body_md": "Tiny surprises that make Christmas morning fun.",
+   "products": [
+    {
+     "name": "Scratch-off lottery tickets",
+     "why": "A couple of scratch-off tickets add a little thrill and a lot of laughs to Christmas morning.",
+     "store": "amazon",
+     "search_query": "lottery tickets gift holder",
+     "price_hint": "$5-$10",
+     "catalog_id": "",
+     "photo_query": "lottery",
+     "skip_if": "Not for everyone; check local laws."
+    },
+    {
+     "name": "Mini puzzle",
+     "why": "One hundred pieces is a cozy way to spend a quiet afternoon after the holidays.",
+     "store": "amazon",
+     "search_query": "mini puzzle 100 piece",
+     "price_hint": "$8-$15",
+     "catalog_id": "",
+     "photo_query": "puzzle",
+     "skip_if": "Pick a pretty image."
+    },
+    {
+     "name": "Bath bomb",
+     "why": "One big fizzy bath bomb turns an ordinary bath into a little spa treat after the holidays.",
+     "store": "amazon",
+     "search_query": "bath bomb large",
+     "price_hint": "$8-$15",
+     "catalog_id": "",
+     "photo_query": "bath",
+     "skip_if": "Only for bath lovers."
+    },
+    {
+     "name": "Card game",
+     "why": "Quick card games for two are a fun way to pass long winter evenings at home together.",
+     "store": "amazon",
+     "search_query": "card game for two",
+     "price_hint": "$10-$20",
+     "catalog_id": "",
+     "photo_query": "playing cards",
+     "skip_if": "Pick one she'll actually play."
+    },
+    {
+     "name": "Gift card to her favorite café",
+     "why": "Her favorite latte is covered on a busy morning, and the card tucks neatly into the toe of the stocking.",
+     "store": "amazon",
+     "search_query": "coffee shop gift card",
+     "price_hint": "$10-$25",
+     "catalog_id": "",
+     "photo_query": "coffee shop",
+     "skip_if": "Pick a café near her."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  }
+ ],
+ "closing_md": "Mix one useful item, one treat and one fun surprise in each stocking. Wrap a few in tissue paper so there's something to unwrap.",
+ "faq": [
+  {
+   "q": "What are good stocking stuffers for her?",
+   "a": "Fuzzy socks, a lip mask, silk scrunchies, a dainty initial necklace, a mini candle and a milk frother."
+  },
+  {
+   "q": "How much should I spend on stocking stuffers?",
+   "a": "Most people spend $25 to $75 on a whole stocking, with each item under $25."
+  },
+  {
+   "q": "What are cheap stocking stuffers for women?",
+   "a": "Gel pens, a pocket notebook, a gourmet chocolate bar, a bath bomb and hair claw clips."
+  }
+ ],
+ "top_picks_md": "- **Best overall:** A dainty initial necklace.\n- **Coziest:** Fuzzy socks with grippy soles.\n- **Best treat:** An overnight lip mask.",
+ "comparison": [
+  {
+   "pick": "Dainty initial necklace",
+   "best_for": "Personal touch",
+   "price": "$15-$25",
+   "standout": "Worn daily"
+  },
+  {
+   "pick": "Fuzzy socks",
+   "best_for": "Anyone",
+   "price": "$10-$18",
+   "standout": "Always loved"
+  },
+  {
+   "pick": "Lip mask",
+   "best_for": "Beauty lovers",
+   "price": "$15-$24",
+   "standout": "Winter must-have"
+  },
+  {
+   "pick": "Milk frother",
+   "best_for": "Coffee lovers",
+   "price": "$10-$20",
+   "standout": "Café at home"
+  },
+  {
+   "pick": "Silk scrunchies",
+   "best_for": "Everyday",
+   "price": "$12-$20",
+   "standout": "Gentle on hair"
+  }
+ ],
+ "editors_take_md": "Stocking stuffers work best when they're small luxuries she uses up or wears daily. Skip novelty gadgets and fill the stocking with cozy, pretty and useful things. Add a chocolate bar on top.",
+ "photo_queries": [
+  "christmas stocking",
+  "christmas gift",
+  "cozy christmas"
+ ],
+ "image_prompts": [
+  "A knit Christmas stocking with small gifts spilling out: fuzzy socks, a candle, silk scrunchies and a small jewelry box, warm holiday light"
+ ],
+ "review_notes": [],
+ "pin_variants": [
+  {
+   "overlay_text": "30 Stocking Stuffers for Her",
+   "title": "Stocking Stuffers for Her She'll Actually Use",
+   "description": "Stocking stuffers for her: beauty treats, fuzzy socks, dainty jewelry, coffee extras and fun surprises.",
+   "image_prompt": "Vertical 2:3 photo of a knit stocking with small gifts spilling out, warm holiday light, empty area at the top for text. No text, logos or people."
+  },
+  {
+   "overlay_text": "Stocking Stuffers Under $25",
+   "title": "Stocking Stuffers for Her Under $25",
+   "description": "Small gifts under $25: lip masks, fuzzy socks, claw clips and gourmet chocolate.",
+   "image_prompt": "Vertical 2:3 flat lay of small beauty gifts and socks on a cozy blanket, soft light, empty area at the top for text. No text or people."
+  }
+ ],
+ "pinterest_board": "Christmas Gift Ideas"
+}
