@@ -1,0 +1,436 @@
+{
+ "title": "30 Graduation Gift Ideas for High School and College Grads",
+ "slug": "graduation-gift-ideas",
+ "meta_description": "30 graduation gift ideas for high school and college grads: dorm essentials, first-job and first-apartment gifts, travel picks, keepsakes and card add-ons.",
+ "focus_keyword": "graduation gift ideas",
+ "intro_md": "Graduation gifts need to fit where the grad is headed next: a dorm room, a first job, a first apartment or a big trip.\n\nThese 30 graduation gift ideas are grouped by that next step, with keepsakes for the milestone and small add-ons for a card.",
+ "sections": [
+  {
+   "heading": "For High School Grads Heading to College",
+   "body_md": "Dorm life starts with a tiny room and a shared bathroom. Gifts that make that easier are always used.\n\nCheck the college's banned items list before buying anything that plugs in.",
+   "products": [
+    {
+     "name": "Shower caddy with quick-dry mesh",
+     "why": "Carrying toiletries down the hall to a shared bathroom is daily dorm life. A mesh caddy drains water so nothing gets moldy.",
+     "store": "amazon",
+     "search_query": "shower caddy mesh college",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "toiletries",
+     "skip_if": "Not needed for students in apartments with private bathrooms."
+    },
+    {
+     "name": "Mattress topper, twin XL",
+     "why": "Dorm mattresses are thin and well-used. A memory foam topper is the single biggest comfort upgrade for a freshman.",
+     "store": "amazon",
+     "search_query": "mattress topper twin xl memory foam",
+     "price_hint": "$40-$70",
+     "catalog_id": "",
+     "photo_query": "mattress",
+     "skip_if": "Check the bed size; most dorms use twin XL."
+    },
+    {
+     "name": "Clip-on desk lamp",
+     "why": "Small dorm desks have little room. A clip-on LED lamp attaches to a shelf or bed frame and lights late-night study.",
+     "store": "amazon",
+     "search_query": "clip on desk lamp led",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "desk lamp",
+     "skip_if": "Some dorms provide lamps; check first."
+    },
+    {
+     "name": "Extension cord with USB ports",
+     "why": "Dorm rooms never have enough outlets. A surge-protected strip with USB ports charges everything at once.",
+     "store": "amazon",
+     "search_query": "surge protector power strip usb college approved",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "power strip",
+     "skip_if": "Some colleges ban certain power strips; check the rules."
+    },
+    {
+     "name": "Laundry bag with backpack straps",
+     "why": "Carrying laundry across campus is easier with straps. A big bag holds a week of clothes.",
+     "store": "amazon",
+     "search_query": "laundry backpack bag",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "laundry",
+     "skip_if": "Students with in-room laundry won't need it."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For College Grads Starting Out",
+   "body_md": "College grads are heading into first jobs and first apartments. Practical, slightly grown-up gifts land well.",
+   "products": [
+    {
+     "name": "Leather portfolio for interviews",
+     "why": "A smart padfolio holds a résumé, a notepad and business cards for interviews. It makes a first impression look polished.",
+     "store": "amazon",
+     "search_query": "leather padfolio portfolio interview",
+     "price_hint": "$25-$45",
+     "catalog_id": "",
+     "photo_query": "portfolio",
+     "skip_if": "Less useful in very casual industries."
+    },
+    {
+     "name": "Quality chef's knife",
+     "why": "A first real kitchen knife is a gift they'll use every day for years. An 8-inch knife handles almost everything.",
+     "store": "amazon",
+     "search_query": "chef knife 8 inch",
+     "price_hint": "$40-$70",
+     "catalog_id": "",
+     "photo_query": "chef knife",
+     "skip_if": "Not for anyone who doesn't cook."
+    },
+    {
+     "name": "Personal finance book",
+     "why": "A friendly book about budgeting, investing and paying off student loans is one of the most valuable things a grad can read.",
+     "store": "amazon",
+     "search_query": "personal finance book beginners",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "money",
+     "skip_if": "Choose one written for beginners."
+    },
+    {
+     "name": "Weekender bag",
+     "why": "A sturdy canvas or leather weekender works for job interviews, weddings and weekend trips. It's a grown-up step up from a backpack.",
+     "store": "amazon",
+     "search_query": "weekender bag canvas leather",
+     "price_hint": "$40-$80",
+     "catalog_id": "",
+     "photo_query": "travel bag",
+     "skip_if": "Bulky to store in small apartments."
+    },
+    {
+     "name": "Professional watch",
+     "why": "Classic watches look good at an interview and every day after. Leather or metal straps suit most styles.",
+     "store": "amazon",
+     "search_query": "classic minimalist watch",
+     "price_hint": "$50-$100",
+     "catalog_id": "",
+     "photo_query": "watch",
+     "skip_if": "Many grads only check their phone."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "First Apartment Essentials",
+   "body_md": "A first apartment needs everything. These are the things grads don't think to buy until they need them.",
+   "products": [
+    {
+     "name": "Basic tool kit",
+     "why": "Hanging pictures and assembling furniture is a lot easier with a hammer, screwdrivers and a level. A compact kit fits under a sink.",
+     "store": "amazon",
+     "search_query": "basic home tool kit",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "tools",
+     "skip_if": "Skip if they already have tools."
+    },
+    {
+     "name": "Cookware set for beginners",
+     "why": "Two nonstick pans and a pot cover most meals. Matching lids make it easy.",
+     "store": "amazon",
+     "search_query": "beginner cookware set nonstick",
+     "price_hint": "$50-$90",
+     "catalog_id": "",
+     "photo_query": "cookware",
+     "skip_if": "Nonstick wears out; treat it gently."
+    },
+    {
+     "name": "Bath towel set",
+     "why": "Grown-up towels instead of the old beach towel are a small luxury. A set of two bath and two hand towels is enough.",
+     "store": "amazon",
+     "search_query": "bath towel set cotton",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "towels",
+     "skip_if": "Pick neutral colors."
+    },
+    {
+     "name": "Cordless vacuum",
+     "why": "Stick vacuums handle a studio in minutes and store in a closet.",
+     "store": "amazon",
+     "search_query": "cordless stick vacuum small",
+     "price_hint": "$80-$150",
+     "catalog_id": "",
+     "photo_query": "vacuum",
+     "skip_if": "Battery life varies; check run time."
+    },
+    {
+     "name": "Plant for their first place",
+     "why": "A hardy snake plant or pothos makes a new apartment feel like home and survives a busy schedule.",
+     "store": "amazon",
+     "search_query": "snake plant potted indoor",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "houseplant",
+     "skip_if": "Some plants are toxic to pets."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Traveler",
+   "body_md": "Many grads take a big trip before starting work. Travel gifts help them do it well.",
+   "products": [
+    {
+     "name": "Carry-on suitcase",
+     "why": "A lightweight hard-shell carry-on with spinner wheels works for every trip. Check airline size limits.",
+     "store": "amazon",
+     "search_query": "carry on suitcase hard shell spinner",
+     "price_hint": "$80-$150",
+     "catalog_id": "",
+     "photo_query": "suitcase",
+     "skip_if": "Check the size works for budget airlines."
+    },
+    {
+     "name": "Packing cubes",
+     "why": "Cubes keep a backpack or suitcase organized and save space. A set of four covers a week of clothes.",
+     "store": "amazon",
+     "search_query": "packing cubes set of 4",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "packing",
+     "skip_if": "Some people prefer rolling clothes loosely."
+    },
+    {
+     "name": "Universal travel adapter",
+     "why": "One adapter for most countries, with USB ports for phones and laptops.",
+     "store": "amazon",
+     "search_query": "universal travel adapter usb",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "travel adapter",
+     "skip_if": "Doesn't convert voltage; check device ratings."
+    },
+    {
+     "name": "Scratch-off world map",
+     "why": "Scratching off every country visited is fun and makes great wall art.",
+     "store": "amazon",
+     "search_query": "scratch off world map poster",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "world map",
+     "skip_if": "Flakes are messy; scratch over a tray."
+    },
+    {
+     "name": "Travel journal",
+     "why": "A journal for tickets, notes and sketches becomes a keepsake of a big trip.",
+     "store": "amazon",
+     "search_query": "travel journal",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "journal",
+     "skip_if": "Not for people who don't like writing."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Keepsakes and Sentimental Gifts",
+   "body_md": "Graduation is a milestone. A keepsake marks it in a way cash can't.",
+   "products": [
+    {
+     "name": "Personalized diploma frame",
+     "why": "A frame with the school name and year embossed protects the diploma and looks great on a wall.",
+     "store": "amazon",
+     "search_query": "personalized diploma frame",
+     "price_hint": "$40-$70",
+     "catalog_id": "",
+     "photo_query": "diploma",
+     "skip_if": "Check the diploma size before ordering."
+    },
+    {
+     "name": "Engraved compass",
+     "why": "Brass compasses engraved with a message like \"Go confidently\" are a classic grad gift.",
+     "store": "amazon",
+     "search_query": "engraved compass graduation",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "compass",
+     "skip_if": "Can feel a bit cliché."
+    },
+    {
+     "name": "Class ring alternative: signet ring",
+     "why": "Initials on a plain signet ring mark the milestone in a modern way, and it suits any style of dress.",
+     "store": "amazon",
+     "search_query": "signet ring initials",
+     "price_hint": "$30-$60",
+     "catalog_id": "",
+     "photo_query": "signet ring",
+     "skip_if": "Check ring size."
+    },
+    {
+     "name": "Letters from family book",
+     "why": "A book of letters from family and friends for the grad to read later is deeply touching.",
+     "store": "amazon",
+     "search_query": "letters to graduate book",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "letters",
+     "skip_if": "Needs coordinating weeks ahead."
+    },
+    {
+     "name": "Graduation cap keepsake box",
+     "why": "A shadow box to display the cap, tassel and photos keeps the day's memories together.",
+     "store": "amazon",
+     "search_query": "graduation shadow box tassel",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "graduation cap",
+     "skip_if": "Takes wall space."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Small Gifts and Card Add-Ons",
+   "body_md": "Cash in a card is the most common grad gift. Add one of these small extras so it feels personal.",
+   "products": [
+    {
+     "name": "Coffee shop gift card",
+     "why": "Fuel for late-night studying or early mornings at a new job, and easy to tuck inside a card.",
+     "store": "amazon",
+     "search_query": "coffee shop gift card",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "coffee",
+     "skip_if": "Pick a chain near where they're moving."
+    },
+    {
+     "name": "Insulated water bottle",
+     "why": "A big bottle that keeps water cold all day on campus or at work.",
+     "store": "amazon",
+     "search_query": "insulated water bottle 32 oz",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "water bottle",
+     "skip_if": "Most grads already have one; pick a fun color."
+    },
+    {
+     "name": "Portable phone charger",
+     "why": "A slim power bank keeps a phone alive through long days of classes, interviews and travel.",
+     "store": "amazon",
+     "search_query": "slim portable charger power bank",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "phone charger",
+     "skip_if": "Check it supports their phone."
+    },
+    {
+     "name": "Cookbook for beginners",
+     "why": "Simple, cheap recipes for one person help grads stop living on takeout.",
+     "store": "amazon",
+     "search_query": "easy cookbook beginners",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "cookbook",
+     "skip_if": "Only useful for those willing to cook."
+    },
+    {
+     "name": "Graduation card holder",
+     "why": "A pretty money holder or card makes a cash gift feel thoughtful.",
+     "store": "amazon",
+     "search_query": "graduation money card holder",
+     "price_hint": "$5-$10",
+     "catalog_id": "",
+     "photo_query": "greeting card",
+     "skip_if": "Only works paired with cash or a check."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  }
+ ],
+ "closing_md": "Cash is still the most popular grad gift, and that's fine. Add a small, useful extra and a handwritten note about what you're proud of, and it becomes a gift they remember.",
+ "faq": [
+  {
+   "q": "What is a good graduation gift?",
+   "a": "Something for their next step: dorm essentials for a high school grad, a padfolio or chef's knife for a college grad, or travel gear for a gap year."
+  },
+  {
+   "q": "How much money should you give for graduation?",
+   "a": "Most people give $25 to $100, depending on how close they are to the graduate."
+  },
+  {
+   "q": "What do you give a high school graduate going to college?",
+   "a": "A mattress topper, a shower caddy, a clip-on lamp and a power strip are all dorm essentials."
+  }
+ ],
+ "top_picks_md": "- **Best overall:** A twin XL mattress topper for college-bound grads.\n- **Best budget:** A slim portable charger, used every day.\n- **Most memorable:** A book of letters from family and friends.",
+ "comparison": [
+  {
+   "pick": "Mattress topper, twin XL",
+   "best_for": "College-bound",
+   "price": "$40-$70",
+   "standout": "Biggest dorm comfort upgrade"
+  },
+  {
+   "pick": "Leather portfolio for interviews",
+   "best_for": "Job seekers",
+   "price": "$25-$45",
+   "standout": "Polished first impression"
+  },
+  {
+   "pick": "Quality chef's knife",
+   "best_for": "First apartment",
+   "price": "$40-$70",
+   "standout": "Used for years"
+  },
+  {
+   "pick": "Carry-on suitcase",
+   "best_for": "Travelers",
+   "price": "$80-$150",
+   "standout": "Fits every trip"
+  },
+  {
+   "pick": "Letters from family book",
+   "best_for": "Keepsake",
+   "price": "$12-$20",
+   "standout": "Deeply personal"
+  }
+ ],
+ "editors_take_md": "Think about the next six months of the grad's life. A freshman needs dorm basics; a new hire needs to look polished; a new renter needs tools and towels. Pair a useful gift with a heartfelt note, and you can't go wrong.",
+ "photo_queries": [
+  "graduation",
+  "graduation cap",
+  "college dorm"
+ ],
+ "image_prompts": [
+  "A graduation cap and diploma on a desk beside a wrapped gift, a padfolio and a card, warm daylight"
+ ],
+ "review_notes": [],
+ "pin_variants": [
+  {
+   "overlay_text": "30 Graduation Gift Ideas",
+   "title": "Graduation Gift Ideas for High School and College Grads",
+   "description": "Graduation gift ideas: dorm essentials, first-job gifts, first apartment basics, travel gear and keepsakes.",
+   "image_prompt": "Vertical 2:3 photo of a graduation cap, diploma and a wrapped gift on a desk, warm light, empty area at the top for text. No text, logos or people."
+  },
+  {
+   "overlay_text": "Dorm Essentials Grads Need",
+   "title": "College Dorm Essentials for High School Grads",
+   "description": "Dorm essentials for college-bound grads: mattress toppers, shower caddies, clip-on lamps and power strips.",
+   "image_prompt": "Vertical 2:3 photo of a cozy dorm bed with a mattress topper, a clip-on lamp and a shower caddy, soft light, empty area at the top for text. No text or people."
+  },
+  {
+   "overlay_text": "First Apartment Gifts",
+   "title": "First Apartment Gifts for College Grads",
+   "description": "First apartment gifts for grads: tool kits, cookware, towels, a cordless vacuum and a hardy houseplant.",
+   "image_prompt": "Vertical 2:3 photo of a small kitchen with a cookware set, a houseplant and towels, bright light, empty area at the top for text. No text or logos."
+  }
+ ],
+ "pinterest_board": "Gift Ideas"
+}
