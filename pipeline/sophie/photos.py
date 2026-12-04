@@ -87,13 +87,23 @@ def _relevance(query: str, tags: str) -> float:
     return score
 
 
+# Photos that rendered with glitch bars or were flagged in manual review. Transparent PNG cutouts
+# are the usual cause, so those are skipped as well.
+_BLOCKED = {960976, 2783768, 2988755, 2767938, 3442043, 2498418, 1595087, 4237842, 2906749, 1106237,
+            2828213, 2907130, 3282513, 2726674, 10152814, 3188123}
+
+
+def _usable(h: dict) -> bool:
+    return h.get("id") not in _BLOCKED and not str(h.get("largeImageURL", "")).lower().endswith(".png")
+
+
 def _pixabay_hits(query: str, orientation: str) -> list[dict]:
     r = requests.get(PIXABAY, timeout=30, headers=UA, params={
         "key": settings.pixabay_key, "q": query[:100], "image_type": "photo", "safesearch": "true", "per_page": 50,
         "orientation": "horizontal" if orientation == "landscape" else "vertical", "min_width": 1000,
     })
     r.raise_for_status()
-    return r.json().get("hits", [])
+    return [h for h in r.json().get("hits", []) if _usable(h)]
 
 
 def _pixabay(query: str, used: set[str], orientation: str) -> dict | None:

@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "living room sofa spring",
-   "image_prompt": "A light linen throw over a cream sofa with sage and white pillows, bright spring daylight"
+   "image_prompt": "A light linen throw over a cream sofa with sage and white pillows, bright spring daylight",
+   "photo_id": "pb5712341"
   },
   {
    "heading": "2. Bring in Fresh Flowers",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "tulips vase",
-   "image_prompt": "A bunch of pink tulips in a clear glass vase on a wooden coffee table, bright spring light"
+   "image_prompt": "A bunch of pink tulips in a clear glass vase on a wooden coffee table, bright spring light",
+   "photo_id": "pb5588724"
   },
   {
    "heading": "3. Switch Pillow Covers to Spring Colors",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "sofa pillows",
-   "image_prompt": "Sage green and floral linen pillows on a white sofa, fresh spring living room, bright daylight"
+   "image_prompt": "Sage green and floral linen pillows on a white sofa, fresh spring living room, bright daylight",
+   "photo_id": "pb8230252"
   },
   {
    "heading": "4. Let in More Light",
@@ -75,14 +78,16 @@
     }
    ],
    "photo_query": "bright living room",
-   "image_prompt": "Sheer white curtains letting sunlight into a bright living room with plants, spring morning"
+   "image_prompt": "Sheer white curtains letting sunlight into a bright living room with plants, spring morning",
+   "photo_id": "pb8501757"
   },
   {
    "heading": "5. Add Potted Plants and Greenery",
    "body_md": "Spring is a great time to add plants. A fiddle leaf fig, a pothos or a pot of herbs on the windowsill brings fresh green into the room.\n\nGroup plants in odd numbers at different heights. Repot any that outgrew their pots over winter. Terracotta and white pots look fresh.\n\nThe catch: new plants need time to adjust. Don't move them around too often.",
    "products": [],
    "photo_query": "houseplant living room",
-   "image_prompt": "Potted plants of different heights grouped by a sunny window in a bright living room, spring daylight"
+   "image_prompt": "Potted plants of different heights grouped by a sunny window in a bright living room, spring daylight",
+   "photo_id": "pb2573419"
   },
   {
    "heading": "6. Use Branches in a Tall Vase",
@@ -100,7 +105,8 @@
     }
    ],
    "photo_query": "cherry blossom branch",
-   "image_prompt": "Cherry blossom branches in a tall white vase on a console in a bright living room, spring light"
+   "image_prompt": "Cherry blossom branches in a tall white vase on a console in a bright living room, spring light",
+   "photo_id": "pb2559702"
   },
   {
    "heading": "7. Swap the Rug for Something Lighter",
@@ -118,7 +124,8 @@
     }
    ],
    "photo_query": "jute rug",
-   "image_prompt": "A natural jute rug under a light sofa and coffee table in a bright living room, spring daylight"
+   "image_prompt": "A natural jute rug under a light sofa and coffee table in a bright living room, spring daylight",
+   "photo_id": "pb6886563"
   },
   {
    "heading": "8. Add a Spring Wreath Inside",
@@ -136,7 +143,8 @@
     }
    ],
    "photo_query": "spring wreath",
-   "image_prompt": "A spring wreath of eucalyptus and white flowers hung on a mirror above a mantel, soft daylight"
+   "image_prompt": "A spring wreath of eucalyptus and white flowers hung on a mirror above a mantel, soft daylight",
+   "photo_id": "pb4916560"
   },
   {
    "heading": "9. Lighten the Coffee Table",
@@ -154,7 +162,8 @@
     }
    ],
    "photo_query": "coffee table decor",
-   "image_prompt": "A rattan tray with a small vase of flowers, a candle and books on a coffee table, spring light"
+   "image_prompt": "A rattan tray with a small vase of flowers, a candle and books on a coffee table, spring light",
+   "photo_id": "pb6814490"
   },
   {
    "heading": "10. Bring in Spring Scents",
@@ -172,14 +181,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A white candle with a fresh linen scent on a sunny windowsill beside a small vase of flowers, spring"
+   "image_prompt": "A white candle with a fresh linen scent on a sunny windowsill beside a small vase of flowers, spring",
+   "photo_id": "pb1431055"
   },
   {
    "heading": "11. Add Floral Art",
    "body_md": "Swap winter landscapes for floral prints, botanical illustrations or soft watercolors. Art is an easy way to change the mood.\n\nPrintable art is cheap, and you can keep winter prints behind the spring ones in the same frame. One large floral print above the sofa makes a big impact.\n\nThe catch: too many florals look busy. One or two pieces is enough.",
    "products": [],
    "photo_query": "botanical print",
-   "image_prompt": "A large floral botanical print in a thin frame above a sofa in a bright living room, spring daylight"
+   "image_prompt": "A large floral botanical print in a thin frame above a sofa in a bright living room, spring daylight",
+   "photo_id": "pb7345431"
   },
   {
    "heading": "12. Use Light Wood and Rattan",
@@ -197,7 +208,8 @@
     }
    ],
    "photo_query": "rattan chair",
-   "image_prompt": "A rattan chair beside a light wood side table in a bright living room, spring daylight"
+   "image_prompt": "A rattan chair beside a light wood side table in a bright living room, spring daylight",
+   "photo_id": "pb2365659"
   },
   {
    "heading": "13. Store Away Winter Clutter",
@@ -215,21 +227,24 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Fabric storage bins with folded winter throws ready to store in a bright room, spring light"
+   "image_prompt": "Fabric storage bins with folded winter throws ready to store in a bright room, spring light",
+   "photo_id": "none"
   },
   {
    "heading": "14. Bring in a Pastel Accent",
    "body_md": "One pastel accent, like a blush armchair, a sage ottoman or a butter yellow vase, gives a room a spring feel. It doesn't take much.\n\nRepeat the color in a pillow or a print. Keep the rest of the room neutral. A bunch of flowers in the same shade ties it all together nicely.\n\nThe catch: too many pastels look childish. Stick to one.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A blush pink armchair with a sage pillow in a white living room, bright spring daylight"
+   "image_prompt": "A blush pink armchair with a sage pillow in a white living room, bright spring daylight",
+   "photo_id": "pb2095743"
   },
   {
    "heading": "15. Add a Bowl of Lemons or Green Apples",
    "body_md": "A bowl of lemons or green apples on a console or coffee table adds a fresh pop of color. It's cheap and smells nice.\n\nUse a white ceramic or glass bowl. Replace the fruit every week. Lemons last about a week out of the fridge. Arrange them loosely so the bowl looks generous rather than stiff.\n\nThe catch: fruit spoils. Faux lemons last longer.",
    "products": [],
    "photo_query": "lemons bowl",
-   "image_prompt": "A white ceramic bowl of bright lemons on a wooden console in a living room, spring light"
+   "image_prompt": "A white ceramic bowl of bright lemons on a wooden console in a living room, spring light",
+   "photo_id": "pb7530726"
   },
   {
    "heading": "16. Switch Lampshades to Linen",
@@ -247,14 +262,16 @@
     }
    ],
    "photo_query": "table lamp",
-   "image_prompt": "A table lamp with a white linen shade on a side table in a bright living room, spring daylight"
+   "image_prompt": "A table lamp with a white linen shade on a side table in a bright living room, spring daylight",
+   "photo_id": "pb1208001"
   },
   {
    "heading": "17. Arrange Furniture Toward the Window",
    "body_md": "In spring, turn a chair toward the window or the garden view. It makes the most of the light and the season.\n\nA reading chair by the window with a small table is perfect for mornings. Add a small plant on the table and a soft pillow for comfort. It quickly becomes the favorite seat in the house.\n\nThe catch: sun can fade fabrics. Use a throw on the chair.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "An armchair turned toward a sunny window with a small side table and a cup of tea, spring morning"
+   "image_prompt": "An armchair turned toward a sunny window with a small side table and a cup of tea, spring morning",
+   "photo_id": "pb6886564"
   },
   {
    "heading": "18. Use Woven Baskets for Storage",
@@ -272,21 +289,24 @@
     }
    ],
    "photo_query": "woven basket",
-   "image_prompt": "Seagrass baskets of different sizes holding throws beside a sofa, bright spring light"
+   "image_prompt": "Seagrass baskets of different sizes holding throws beside a sofa, bright spring light",
+   "photo_id": "pb1484853"
   },
   {
    "heading": "19. Add a Touch of Gingham or Stripes",
    "body_md": "Gingham and stripes feel fresh and cheerful in spring. Try a striped pillow, a gingham throw or a striped rug.\n\nBlue and white or green and white look classic. Mix with florals for a cottage feel. Gingham napkins or a striped tablecloth carry the look into the dining area too. A single gingham pillow is an easy way to test it.\n\nThe catch: too many patterns clash. Keep to one or two.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A blue and white striped pillow and a gingham throw on a white sofa, fresh spring daylight"
+   "image_prompt": "A blue and white striped pillow and a gingham throw on a white sofa, fresh spring daylight",
+   "photo_id": "pb91540"
   },
   {
    "heading": "20. Open the Windows",
    "body_md": "On the first warm days, open the windows and let fresh air in. It's the simplest spring refresh of all.\n\nAdd a light curtain that moves in the breeze. Clean screens before you open them. Wipe the sills and wash the curtains at the same time. A small vase of flowers on the sill finishes the look.\n\nThe catch: pollen comes in too. Close windows on high pollen days.",
    "products": [],
    "photo_query": "open window",
-   "image_prompt": "An open window with a light curtain moving in the breeze in a bright living room, spring day"
+   "image_prompt": "An open window with a light curtain moving in the breeze in a bright living room, spring day",
+   "photo_id": "pb3853288"
   }
  ],
  "closing_md": "Start with flowers, lighter pillows and sheer curtains. Those three swaps make the biggest difference in an afternoon.",
@@ -308,7 +328,7 @@
  "comparison": [],
  "editors_take_md": "Spring decor is about lightening up. Clear away winter layers, let in light and add fresh flowers. A few soft colors and natural textures do the rest.",
  "photo_queries": [
-  "spring living room",
+  "pb408726",
   "tulips vase",
   "bright living room"
  ],
