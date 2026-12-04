@@ -468,3 +468,13 @@ topics:
     items: 25
     status: queued
     notes: Evergreen. Postpartum comfort, practical help, keepsakes, self-care.
+
+  - id: spring-living-room-decor
+    title: "Spring Living Room Decor Ideas"
+    category: seasonal-decor
+    keyword: spring living room decor
+    board: Spring Decor
+    publish_by: 2027-02-01
+    items: 20
+    status: queued
+    notes: Light swaps after winter; florals, linen, greenery, brighter palette.
