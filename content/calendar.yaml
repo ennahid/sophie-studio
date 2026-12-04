@@ -298,3 +298,43 @@ topics:
     publish_by: 2027-05-15
     items: 20
     status: queued
+
+  - id: entryway-decor-ideas
+    title: "Small Entryway Decor Ideas That Make a Great First Impression"
+    category: home-decor
+    keyword: entryway decor ideas
+    board: Home Decor Ideas
+    publish_by: 2027-05-20
+    items: 20
+    status: queued
+    notes: Evergreen. Console styling, storage, mirrors, renter-friendly hooks.
+
+  - id: dorm-room-ideas
+    title: "Dorm Room Ideas That Feel Like Home"
+    category: home-decor
+    keyword: dorm room ideas
+    board: Home Decor Ideas
+    publish_by: 2027-07-01
+    items: 25
+    status: queued
+    notes: Back-to-school peak July-August. Bedding, storage, lighting, wall decor without nails.
+
+  - id: fall-porch-decor
+    title: "Fall Front Porch Decor Ideas"
+    category: seasonal-decor
+    keyword: fall porch decor
+    board: Fall Decor
+    publish_by: 2027-07-25
+    items: 20
+    status: queued
+    notes: Pinterest fall searches start in July. Pumpkins, mums, wreaths, layered mats.
+
+  - id: gifts-for-mom-who-has-everything
+    title: "Gifts for the Mom Who Has Everything"
+    category: gift-guides
+    keyword: gifts for mom who has everything
+    board: Gift Ideas for Her
+    publish_by: 2027-06-01
+    items: 30
+    status: queued
+    notes: Evergreen (birthdays, Christmas). Experiences, small luxuries, personal keepsakes.
