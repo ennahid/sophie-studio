@@ -338,3 +338,43 @@ topics:
     items: 30
     status: queued
     notes: Evergreen (birthdays, Christmas). Experiences, small luxuries, personal keepsakes.
+
+  - id: halloween-decor-ideas
+    title: "Halloween Decor Ideas That Are Spooky but Stylish"
+    category: seasonal-decor
+    keyword: halloween decor ideas
+    board: Halloween Decor
+    publish_by: 2027-08-15
+    items: 25
+    status: queued
+    notes: Pinterest Halloween searches start in August. Porch, mantel, table; elegant over gory.
+
+  - id: thanksgiving-table-decor
+    title: "Thanksgiving Table Decor Ideas for a Warm, Simple Table"
+    category: seasonal-decor
+    keyword: thanksgiving table decor
+    board: Fall Decor
+    publish_by: 2027-09-15
+    items: 20
+    status: queued
+    notes: Centerpieces, place settings, kids' table, budget touches.
+
+  - id: christmas-gifts-him-2027
+    title: "Christmas Gift Ideas for Him 2027"
+    category: gift-guides
+    keyword: christmas gifts for him
+    board: Christmas Gift Ideas
+    publish_by: 2027-09-30
+    items: 35
+    status: queued
+    notes: Pair to christmas-gifts-her-2027. Practical upgrades, hobbies, stocking stuffers.
+
+  - id: cozy-fall-living-room
+    title: "Cozy Fall Living Room Ideas"
+    category: seasonal-decor
+    keyword: fall living room decor
+    board: Fall Decor
+    publish_by: 2027-08-01
+    items: 20
+    status: queued
+    notes: Throws, pillows, candles, warm lighting, seasonal swaps without clutter.
