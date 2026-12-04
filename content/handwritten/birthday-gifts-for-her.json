@@ -17,7 +17,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "silk",
-     "skip_if": "Hand wash or use a delicates bag."
+     "skip_if": "Hand wash or use a delicates bag.",
+     "photo_id": "pb4916174"
     },
     {
      "name": "Cashmere-blend wrap",
@@ -27,7 +28,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "scarf",
-     "skip_if": "Pick a color that suits her wardrobe."
+     "skip_if": "Pick a color that suits her wardrobe.",
+     "photo_id": "pb1658956"
     },
     {
      "name": "Luxury candle",
@@ -37,7 +39,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "candle",
-     "skip_if": "Scents are personal; choose a light one."
+     "skip_if": "Scents are personal; choose a light one.",
+     "photo_id": "pb693456"
     },
     {
      "name": "Robe in waffle cotton",
@@ -47,7 +50,8 @@
      "price_hint": "$35-$60",
      "catalog_id": "",
      "photo_query": "robe",
-     "skip_if": "Size up for a roomy fit."
+     "skip_if": "Size up for a roomy fit.",
+     "photo_id": "pb4480232"
     },
     {
      "name": "Perfume discovery set",
@@ -57,7 +61,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "perfume",
-     "skip_if": "Not for anyone sensitive to fragrance."
+     "skip_if": "Not for anyone sensitive to fragrance.",
+     "photo_id": "pb3635196"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$25-$50",
      "catalog_id": "",
      "photo_query": "necklace",
-     "skip_if": "Check her metal preference."
+     "skip_if": "Check her metal preference.",
+     "photo_id": "none"
     },
     {
      "name": "Custom star map",
@@ -85,7 +91,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "night sky",
-     "skip_if": "Order early; printing takes time."
+     "skip_if": "Order early; printing takes time.",
+     "photo_id": "none"
     },
     {
      "name": "Monogrammed leather card holder",
@@ -95,7 +102,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "card holder",
-     "skip_if": "Check engraving time before her birthday."
+     "skip_if": "Check engraving time before her birthday.",
+     "photo_id": "pb1986378"
     },
     {
      "name": "Personalized jewelry dish",
@@ -105,7 +113,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "ring dish",
-     "skip_if": "Small; pair with another treat."
+     "skip_if": "Small; pair with another treat.",
+     "photo_id": "pb3187078"
     },
     {
      "name": "Custom pet portrait",
@@ -115,7 +124,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "dog portrait",
-     "skip_if": "Needs a clear photo of the pet."
+     "skip_if": "Needs a clear photo of the pet.",
+     "photo_id": "pb423398"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$50-$100",
      "catalog_id": "",
      "photo_query": "pottery",
-     "skip_if": "Book well ahead in big cities."
+     "skip_if": "Book well ahead in big cities.",
+     "photo_id": "pb2179091"
     },
     {
      "name": "Spa day",
@@ -143,7 +154,8 @@
      "price_hint": "$75-$150",
      "catalog_id": "",
      "photo_query": "spa",
-     "skip_if": "Check she enjoys massages."
+     "skip_if": "Check she enjoys massages.",
+     "photo_id": "pb1612308"
     },
     {
      "name": "Concert tickets",
@@ -153,7 +165,8 @@
      "price_hint": "$50-$150",
      "catalog_id": "",
      "photo_query": "concert",
-     "skip_if": "Check dates first."
+     "skip_if": "Check dates first.",
+     "photo_id": "pb1629173"
     },
     {
      "name": "Flower arranging workshop",
@@ -163,7 +176,8 @@
      "price_hint": "$60-$120",
      "catalog_id": "",
      "photo_query": "flowers",
-     "skip_if": "Seasonal; check local listings."
+     "skip_if": "Seasonal; check local listings.",
+     "photo_id": "pb3175315"
     },
     {
      "name": "Dinner at a new restaurant",
@@ -173,7 +187,8 @@
      "price_hint": "$50-$150",
      "catalog_id": "",
      "photo_query": "restaurant",
-     "skip_if": "Reserve early on weekends."
+     "skip_if": "Reserve early on weekends.",
+     "photo_id": "pb1837150"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "blanket",
-     "skip_if": "Check the cord length."
+     "skip_if": "Check the cord length.",
+     "photo_id": "pb8276986"
     },
     {
      "name": "Sherpa slippers",
@@ -201,7 +217,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "slippers",
-     "skip_if": "Size up if between sizes."
+     "skip_if": "Size up if between sizes.",
+     "photo_id": "none"
     },
     {
      "name": "Book of the moment",
@@ -211,7 +228,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "book",
-     "skip_if": "Check her to-read list."
+     "skip_if": "Check her to-read list.",
+     "photo_id": "pb1868068"
     },
     {
      "name": "Tea and honey gift set",
@@ -221,7 +239,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "tea",
-     "skip_if": "Skip for coffee-only people."
+     "skip_if": "Skip for coffee-only people.",
+     "photo_id": "pb1685847"
     },
     {
      "name": "Knit lounge set",
@@ -231,7 +250,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "knitwear",
-     "skip_if": "Size carefully; check the chart."
+     "skip_if": "Size carefully; check the chart.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "makeup mirror",
-     "skip_if": "Check counter space first."
+     "skip_if": "Check counter space first.",
+     "photo_id": "none"
     },
     {
      "name": "Heatless curling set",
@@ -259,7 +280,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "hair curls",
-     "skip_if": "Takes a little practice."
+     "skip_if": "Takes a little practice.",
+     "photo_id": "none"
     },
     {
      "name": "Gua sha and roller set",
@@ -269,7 +291,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "skincare",
-     "skip_if": "Benefits are mostly relaxation."
+     "skip_if": "Benefits are mostly relaxation.",
+     "photo_id": "pb7302074"
     },
     {
      "name": "Bath soak collection",
@@ -279,7 +302,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "bath",
-     "skip_if": "Only for bath lovers."
+     "skip_if": "Only for bath lovers.",
+     "photo_id": "pb4829708"
     },
     {
      "name": "Makeup organizer",
@@ -289,7 +313,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "makeup",
-     "skip_if": "Measure the counter first."
+     "skip_if": "Measure the counter first.",
+     "photo_id": "pb677882"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "bouquet",
-     "skip_if": "Check delivery covers her area."
+     "skip_if": "Check delivery covers her area.",
+     "photo_id": "pb260894"
     },
     {
      "name": "Instant camera",
@@ -317,7 +343,8 @@
      "price_hint": "$60-$90",
      "catalog_id": "",
      "photo_query": "instant camera",
-     "skip_if": "Film adds ongoing cost."
+     "skip_if": "Film adds ongoing cost.",
+     "photo_id": "pb2806902"
     },
     {
      "name": "Stemless wine glasses",
@@ -327,7 +354,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "wine glass",
-     "skip_if": "Only for wine lovers."
+     "skip_if": "Only for wine lovers.",
+     "photo_id": "pb4931923"
     },
     {
      "name": "Card holder phone case",
@@ -337,7 +365,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "phone",
-     "skip_if": "Check her phone model."
+     "skip_if": "Check her phone model.",
+     "photo_id": "pb5217770"
     },
     {
      "name": "Handwritten letter",
@@ -347,7 +376,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "letter",
-     "skip_if": "Only works if you mean it."
+     "skip_if": "Only works if you mean it.",
+     "photo_id": "pb4095909"
     }
    ],
    "photo_query": "",
@@ -404,9 +434,8 @@
  ],
  "editors_take_md": "The best birthday gifts are personal. Think about what she loves, what she'd never buy herself and what you could do together. Then add a handwritten note, because that's the part she'll keep.",
  "photo_queries": [
-  "birthday gift",
-  "gift box ribbon",
-  "flowers gift"
+  "pb1835447",
+  "pb548293"
  ],
  "image_prompts": [
   "A wrapped birthday gift with a silk ribbon beside a bouquet of flowers, a candle and a small jewelry box, soft daylight"

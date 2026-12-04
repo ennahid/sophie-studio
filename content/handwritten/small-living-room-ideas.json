@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "small living room sofa",
-   "image_prompt": "A small living room with a light linen sofa on slim wooden legs, a round coffee table and a plant, bright daylight"
+   "image_prompt": "A small living room with a light linen sofa on slim wooden legs, a round coffee table and a plant, bright daylight",
+   "photo_id": "pb6469856"
   },
   {
    "heading": "2. Pick a Round Coffee Table",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "coffee table",
-   "image_prompt": "A round wood coffee table in front of a small sofa in a compact living room, soft daylight"
+   "image_prompt": "A round wood coffee table in front of a small sofa in a compact living room, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "3. Use a Rug That's Big Enough",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "living room rug",
-   "image_prompt": "A 5 x 8 neutral rug under the front legs of a sofa and chair in a small living room, daylight"
+   "image_prompt": "A 5 x 8 neutral rug under the front legs of a sofa and chair in a small living room, daylight",
+   "photo_id": "pb2563735"
   },
   {
    "heading": "4. Mount the TV on the Wall",
@@ -75,7 +78,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A wall-mounted TV above a slim floating shelf with cords hidden, small living room, daylight"
+   "image_prompt": "A wall-mounted TV above a slim floating shelf with cords hidden, small living room, daylight",
+   "photo_id": "pb5555652"
   },
   {
    "heading": "5. Hang Curtains High and Wide",
@@ -93,7 +97,8 @@
     }
    ],
    "photo_query": "curtains window",
-   "image_prompt": "Long white linen curtains hung near the ceiling of a small living room, bright daylight"
+   "image_prompt": "Long white linen curtains hung near the ceiling of a small living room, bright daylight",
+   "photo_id": "pb7616053"
   },
   {
    "heading": "6. Add a Large Mirror",
@@ -111,7 +116,8 @@
     }
    ],
    "photo_query": "mirror living room",
-   "image_prompt": "A tall arched floor mirror leaning against the wall of a small bright living room, daylight"
+   "image_prompt": "A tall arched floor mirror leaning against the wall of a small bright living room, daylight",
+   "photo_id": "pb6893089"
   },
   {
    "heading": "7. Use Wall Shelves Instead of Bookcases",
@@ -129,7 +135,8 @@
     }
    ],
    "photo_query": "wall shelves",
-   "image_prompt": "Floating wooden shelves with books and plants above a small sofa, bright daylight"
+   "image_prompt": "Floating wooden shelves with books and plants above a small sofa, bright daylight",
+   "photo_id": "pb8980555"
   },
   {
    "heading": "8. Choose Furniture That Does Double Duty",
@@ -147,21 +154,24 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A round storage ottoman with its lid open showing blankets in a small living room, daylight"
+   "image_prompt": "A round storage ottoman with its lid open showing blankets in a small living room, daylight",
+   "photo_id": "none"
   },
   {
    "heading": "9. Keep the Palette Light and Simple",
    "body_md": "Light walls and furniture make a room feel bigger. Warm whites, soft greige and pale wood are easy to live with.\n\nAdd color through pillows, art and plants. Repeat one or two accent colors around the room. This keeps it calm and pulled together. Rust, sage or navy all work well.\n\nThe catch: all white can feel cold. Add texture with wood, wool and linen.",
    "products": [],
    "photo_query": "white living room",
-   "image_prompt": "A small living room with warm white walls, a light sofa and pale wood furniture, bright daylight"
+   "image_prompt": "A small living room with warm white walls, a light sofa and pale wood furniture, bright daylight",
+   "photo_id": "pb10238963"
   },
   {
    "heading": "10. Use Vertical Space",
    "body_md": "Tall bookshelves, high art and tall plants draw the eye up. That makes a low room feel taller.\n\nHang art a little higher than usual. A tall plant in a corner adds height and life to an empty spot. Paint the ceiling the same color as the walls so the edges blur.\n\nThe catch: tall furniture can feel heavy. Choose open shelves.",
    "products": [],
    "photo_query": "tall bookshelf",
-   "image_prompt": "A tall open bookshelf and a tall plant in the corner of a small living room, daylight"
+   "image_prompt": "A tall open bookshelf and a tall plant in the corner of a small living room, daylight",
+   "photo_id": "pb378903"
   },
   {
    "heading": "11. Pick Armless Chairs",
@@ -179,7 +189,8 @@
     }
    ],
    "photo_query": "accent chair",
-   "image_prompt": "An armless upholstered accent chair beside a small sofa in a compact living room, daylight"
+   "image_prompt": "An armless upholstered accent chair beside a small sofa in a compact living room, daylight",
+   "photo_id": "pb8352403"
   },
   {
    "heading": "12. Add Layered Lighting",
@@ -197,14 +208,16 @@
     }
    ],
    "photo_query": "living room lamp",
-   "image_prompt": "A small living room lit by a floor lamp and a table lamp in the evening, warm cozy light"
+   "image_prompt": "A small living room lit by a floor lamp and a table lamp in the evening, warm cozy light",
+   "photo_id": "pb10145513"
   },
   {
    "heading": "13. Float Furniture Off the Walls",
    "body_md": "Pushing every piece against the walls can make a living room feel like a waiting area. Pulling the sofa a few inches forward creates a cozier, more intentional group.\n\nEven 6 inches of breathing room helps. A slim console behind the sofa fills the gap and gives you a spot for a lamp. Angle a chair slightly toward the sofa to make conversation easier.\n\nThe catch: walkways still need space. Keep at least 30 inches clear between pieces.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A sofa pulled slightly away from the wall with a slim console behind it in a small living room, daylight"
+   "image_prompt": "A sofa pulled slightly away from the wall with a slim console behind it in a small living room, daylight",
+   "photo_id": "pb4226020"
   },
   {
    "heading": "14. Choose Clear or Leggy Side Tables",
@@ -222,7 +235,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A C-shaped metal side table sliding over a sofa arm with a mug on top, small living room, daylight"
+   "image_prompt": "A C-shaped metal side table sliding over a sofa arm with a mug on top, small living room, daylight",
+   "photo_id": "pb2607283"
   },
   {
    "heading": "15. Keep Clutter in Baskets",
@@ -240,21 +254,24 @@
     }
    ],
    "photo_query": "woven basket",
-   "image_prompt": "A woven basket with a folded throw blanket beside a small sofa, soft daylight"
+   "image_prompt": "A woven basket with a folded throw blanket beside a small sofa, soft daylight",
+   "photo_id": "pb6786079"
   },
   {
    "heading": "16. Add Plants for Life",
    "body_md": "Plants make a small room feel fresh and alive. A tall plant in a corner and a trailing one on a shelf are often all you need.\n\nSnake plants, ZZ plants and pothos handle low light and forgetful watering. Good faux plants work well in very dark rooms. Choose pots that match your palette.\n\nThe catch: too many plants crowd a small space. Two or three healthy ones look better than a jungle.",
    "products": [],
    "photo_query": "houseplant living room",
-   "image_prompt": "A tall snake plant in a corner and a trailing pothos on a shelf in a small living room, daylight"
+   "image_prompt": "A tall snake plant in a corner and a trailing pothos on a shelf in a small living room, daylight",
+   "photo_id": "pb2754776"
   },
   {
    "heading": "17. Hang One Large Piece of Art",
    "body_md": "One big piece of art looks calmer than lots of small frames, and it can make a wall feel bigger. It gives the room a clear focal point.\n\nHang it above the sofa with 8 to 10 inches between the sofa back and the frame. Aim for art about two thirds the width of the sofa. Abstracts, landscapes and big photos all work.\n\nThe catch: large original art is expensive. Oversized prints in simple frames cost far less.",
    "products": [],
    "photo_query": "large art sofa",
-   "image_prompt": "One large framed abstract print above a sofa in a small living room, soft daylight"
+   "image_prompt": "One large framed abstract print above a sofa in a small living room, soft daylight",
+   "photo_id": "pb8539168"
   },
   {
    "heading": "18. Use a Console Behind the Sofa",
@@ -272,7 +289,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A slim wooden console behind a sofa with a lamp and books, small living room, daylight"
+   "image_prompt": "A slim wooden console behind a sofa with a lamp and books, small living room, daylight",
+   "photo_id": "none"
   },
   {
    "heading": "19. Choose a Sleeper Sofa for Guests",
@@ -290,7 +308,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A modern sleeper sofa pulled out into a bed in a small living room, soft daylight"
+   "image_prompt": "A modern sleeper sofa pulled out into a bed in a small living room, soft daylight",
+   "photo_id": "pb9181557"
   },
   {
    "heading": "20. Add a Pouf for Extra Seats",
@@ -308,28 +327,32 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A knit pouf tucked under a console in a small living room, soft daylight"
+   "image_prompt": "A knit pouf tucked under a console in a small living room, soft daylight",
+   "photo_id": "pb8323850"
   },
   {
    "heading": "21. Use a Glass or Acrylic Desk",
    "body_md": "If the living room doubles as an office, a glass or acrylic desk looks light and almost disappears. It keeps the room feeling like a living room after work.\n\nPut it by the window for natural light. A pretty upholstered chair looks better than an office chair. Keep a basket nearby to clear the desk at the end of the day.\n\nThe catch: glass shows dust and smudges. Wipe it daily and use a desk mat.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A clear acrylic desk by a window in a small living room with a pretty chair, bright daylight"
+   "image_prompt": "A clear acrylic desk by a window in a small living room with a pretty chair, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "22. Keep Walkways Clear",
    "body_md": "A small room feels bigger when you can move through it easily. Keep a clear path from the door to the seating and to any other doors.\n\nAim for about 30 inches of walking space. Push a chair back or remove a side table if a path feels tight. A clear floor makes the whole room look tidier.\n\nThe catch: it may mean owning fewer pieces. Edit hard and keep only what you use.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A small living room with a clear path from the door to the sofa, bright daylight"
+   "image_prompt": "A small living room with a clear path from the door to the sofa, bright daylight",
+   "photo_id": "pb6893060"
   },
   {
    "heading": "23. Add Texture Instead of Stuff",
    "body_md": "A room with layered textures feels rich without needing lots of decor. Mix linen, wool, wood, rattan and ceramic for depth.\n\nSwap a few small ornaments for a textured throw, a woven pillow or a chunky knit pouf. A jute rug or a linen lampshade adds texture quietly. The room will feel finished but not cluttered.\n\nThe catch: too many textures can feel busy. Repeat three or four throughout the room.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A small living room with linen, wool and rattan textures on a light sofa, soft daylight"
+   "image_prompt": "A small living room with linen, wool and rattan textures on a light sofa, soft daylight",
+   "photo_id": "pb8445525"
   },
   {
    "heading": "24. Use Window Seats or Benches",
@@ -347,14 +370,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A cushioned bench under a window with baskets below in a small living room, bright daylight"
+   "image_prompt": "A cushioned bench under a window with baskets below in a small living room, bright daylight",
+   "photo_id": "pb791957"
   },
   {
    "heading": "25. Edit Regularly",
    "body_md": "Small rooms fill up fast with mail, toys, cups and new decor. Clear surfaces every week and rotate decor every few months.\n\nKeep only the pieces you love or use. Store seasonal items in a bin and swap them in and out. A clear coffee table makes the room look twice as tidy.\n\nThe catch: editing takes discipline. Set a monthly reminder and do a quick ten-minute reset.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A tidy small living room with clear surfaces and a few favorite pieces, soft daylight"
+   "image_prompt": "A tidy small living room with clear surfaces and a few favorite pieces, soft daylight",
+   "photo_id": "none"
   }
  ],
  "closing_md": "Start with the sofa, rug and curtains. Get those three right and the room will feel bigger before you add anything else.",
@@ -376,7 +401,7 @@
  "comparison": [],
  "editors_take_md": "Small living rooms reward careful choices. Pick furniture that's the right size, let in light and hide clutter. A room that's easy to move through always feels bigger than it is.",
  "photo_queries": [
-  "small living room",
+  "pb1336497",
   "living room interior",
   "living room sofa"
  ],

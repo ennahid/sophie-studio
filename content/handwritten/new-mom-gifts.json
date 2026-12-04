@@ -17,7 +17,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "robe",
-     "skip_if": "Pick a style that opens at the front."
+     "skip_if": "Pick a style that opens at the front.",
+     "photo_id": "none"
     },
     {
      "name": "Nursing pillow",
@@ -27,7 +28,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "baby pillow",
-     "skip_if": "Check she doesn't already have one from a registry."
+     "skip_if": "Check she doesn't already have one from a registry.",
+     "photo_id": "none"
     },
     {
      "name": "Big insulated water bottle",
@@ -37,7 +39,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "water bottle",
-     "skip_if": "Straws need regular cleaning."
+     "skip_if": "Straws need regular cleaning.",
+     "photo_id": "none"
     },
     {
      "name": "Cozy non-slip socks",
@@ -47,7 +50,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "socks",
-     "skip_if": "Most are one size."
+     "skip_if": "Most are one size.",
+     "photo_id": "pb4439227"
     },
     {
      "name": "Postpartum recovery kit",
@@ -57,7 +61,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "self care",
-     "skip_if": "Some prefer to choose their own products."
+     "skip_if": "Some prefer to choose their own products.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$50-$100",
      "catalog_id": "",
      "photo_query": "meal",
-     "skip_if": "Check delivery covers her area."
+     "skip_if": "Check delivery covers her area.",
+     "photo_id": "pb712665"
     },
     {
      "name": "Coffee subscription",
@@ -85,7 +91,8 @@
      "price_hint": "$25-$50",
      "catalog_id": "",
      "photo_query": "coffee",
-     "skip_if": "Only for coffee drinkers."
+     "skip_if": "Only for coffee drinkers.",
+     "photo_id": "pb171653"
     },
     {
      "name": "House cleaning voucher",
@@ -95,7 +102,8 @@
      "price_hint": "$80-$150",
      "catalog_id": "",
      "photo_query": "cleaning",
-     "skip_if": "Book with her permission."
+     "skip_if": "Book with her permission.",
+     "photo_id": "pb571679"
     },
     {
      "name": "Snack basket",
@@ -105,7 +113,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "snacks",
-     "skip_if": "Check for allergies."
+     "skip_if": "Check for allergies.",
+     "photo_id": "pb9764757"
     },
     {
      "name": "Phone stand for the nursery",
@@ -115,7 +124,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "phone",
-     "skip_if": "Check it fits her phone."
+     "skip_if": "Check it fits her phone.",
+     "photo_id": "pb2569651"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "hair clip",
-     "skip_if": "Check she likes the scent."
+     "skip_if": "Check she likes the scent.",
+     "photo_id": "pb4541744"
     },
     {
      "name": "Hand cream for frequent washing",
@@ -143,7 +154,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "hand cream",
-     "skip_if": "Unscented is best around babies."
+     "skip_if": "Unscented is best around babies.",
+     "photo_id": "none"
     },
     {
      "name": "Silk sleep mask",
@@ -153,7 +165,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "sleep mask",
-     "skip_if": "Pick an adjustable strap."
+     "skip_if": "Pick an adjustable strap.",
+     "photo_id": "pb4865678"
     },
     {
      "name": "Audiobook subscription",
@@ -163,7 +176,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "headphones",
-     "skip_if": "Check she doesn't already pay for one."
+     "skip_if": "Check she doesn't already pay for one.",
+     "photo_id": "pb1867121"
     },
     {
      "name": "Tea for nursing moms",
@@ -173,7 +187,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "tea",
-     "skip_if": "Check with her doctor if unsure."
+     "skip_if": "Check with her doctor if unsure.",
+     "photo_id": "pb1410565"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "baby book",
-     "skip_if": "Pick a simple design."
+     "skip_if": "Pick a simple design.",
+     "photo_id": "none"
     },
     {
      "name": "Handprint and footprint kit",
@@ -201,7 +217,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "baby feet",
-     "skip_if": "Easiest with two people."
+     "skip_if": "Easiest with two people.",
+     "photo_id": "pb472090"
     },
     {
      "name": "Birth announcement print",
@@ -211,7 +228,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "nursery",
-     "skip_if": "Order once details are final."
+     "skip_if": "Order once details are final.",
+     "photo_id": "pb10020406"
     },
     {
      "name": "Mom and baby bracelet",
@@ -221,7 +239,8 @@
      "price_hint": "$25-$50",
      "catalog_id": "",
      "photo_query": "bracelet",
-     "skip_if": "Check her metal preference."
+     "skip_if": "Check her metal preference.",
+     "photo_id": "pb665486"
     },
     {
      "name": "Digital photo frame",
@@ -231,7 +250,8 @@
      "price_hint": "$60-$120",
      "catalog_id": "",
      "photo_query": "photo frame",
-     "skip_if": "Needs Wi-Fi."
+     "skip_if": "Needs Wi-Fi.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$15-$30",
      "catalog_id": "",
      "photo_query": "night light",
-     "skip_if": "Choose one with a timer."
+     "skip_if": "Choose one with a timer.",
+     "photo_id": "none"
     },
     {
      "name": "Diaper caddy",
@@ -259,7 +280,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "baby",
-     "skip_if": "Pick one with dividers."
+     "skip_if": "Pick one with dividers.",
+     "photo_id": "none"
     },
     {
      "name": "Burp cloths, pack of 6",
@@ -269,7 +291,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "muslin",
-     "skip_if": "You can never have too many."
+     "skip_if": "You can never have too many.",
+     "photo_id": "none"
     },
     {
      "name": "Car seat canopy",
@@ -279,7 +302,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "car seat",
-     "skip_if": "Check it fits her car seat."
+     "skip_if": "Check it fits her car seat.",
+     "photo_id": "none"
     },
     {
      "name": "Stroller organizer",
@@ -289,7 +313,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "stroller",
-     "skip_if": "Check it fits the handle."
+     "skip_if": "Check it fits the handle.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -346,9 +371,8 @@
  ],
  "editors_take_md": "New moms get a lot of baby clothes and not much for themselves. Choose something that makes her more comfortable or saves her time. If you live nearby, an offer of real help is the best gift of all.",
  "photo_queries": [
-  "new mom gift",
-  "baby gift",
-  "gift box ribbon"
+  "pb6920394",
+  "pb6909091"
  ],
  "image_prompts": [
   "A gift basket for a new mom with a soft robe, a water bottle, snacks, muslin cloths and a card, soft natural light"
