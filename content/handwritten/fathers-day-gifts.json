@@ -1,0 +1,436 @@
+{
+ "title": "30 Father's Day Gifts He'll Actually Use",
+ "slug": "fathers-day-gifts",
+ "meta_description": "30 Father's Day gifts he'll actually use: grilling gear, coffee upgrades, outdoor tools, everyday carry, relaxing gifts and sentimental picks from the kids.",
+ "focus_keyword": "fathers day gifts",
+ "intro_md": "Most dads say they don't want anything for Father's Day. What they mean is that they don't want another novelty tie. Useful upgrades to things they already love go down much better.\n\nThese 30 Father's Day gifts are grouped by the kind of dad: the grill master, the coffee lover, the outdoorsy one, the dad who has everything, the one who just wants to relax, plus sentimental gifts from the kids. US Father's Day 2027 is Sunday, June 20.",
+ "sections": [
+  {
+   "heading": "For the Grill Master",
+   "body_md": "If Dad lives at the grill all summer, upgrade his setup. Father's Day falls right at the start of barbecue season.",
+   "products": [
+    {
+     "name": "Instant-read meat thermometer",
+     "why": "No more cutting into steaks to check them. A fast digital thermometer reads in a couple of seconds and takes the guesswork out of grilling.",
+     "store": "amazon",
+     "search_query": "instant read meat thermometer digital",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "thermometer",
+     "skip_if": "Skip if he already swears by one."
+    },
+    {
+     "name": "Grill tool set in a case",
+     "why": "Long-handled spatula, tongs and fork in stainless steel, all in a case that keeps them together between cookouts.",
+     "store": "amazon",
+     "search_query": "grill tool set stainless case",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "grill tools",
+     "skip_if": "Cheap sets bend; look for thick steel."
+    },
+    {
+     "name": "BBQ rub sampler",
+     "why": "Smoky, sweet and spicy rubs let him try something new every weekend. Tins stack neatly in a cupboard.",
+     "store": "amazon",
+     "search_query": "bbq rub sampler gift set",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "spices",
+     "skip_if": "Not for vegetarians."
+    },
+    {
+     "name": "Cast iron skillet",
+     "why": "Great on the grill or stove, and it lasts a lifetime with a little care. A 12-inch pan is the most versatile.",
+     "store": "amazon",
+     "search_query": "cast iron skillet 12 inch",
+     "price_hint": "$25-$45",
+     "catalog_id": "",
+     "photo_query": "cast iron",
+     "skip_if": "Heavy, and it needs seasoning."
+    },
+    {
+     "name": "Grill light that clips on",
+     "why": "Evening cookouts are easier when he can actually see the food. Clip-on LED lights attach to the grill handle.",
+     "store": "amazon",
+     "search_query": "grill light clip on led",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "grill",
+     "skip_if": "Battery models need recharging."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Coffee-Loving Dad",
+   "body_md": "Mornings are sacred for some dads. Make the first cup of the day better.",
+   "products": [
+    {
+     "name": "Burr coffee grinder",
+     "why": "Freshly ground beans make a big difference to taste. Burr grinders give a more even grind than blade models.",
+     "store": "amazon",
+     "search_query": "burr coffee grinder",
+     "price_hint": "$40-$80",
+     "catalog_id": "",
+     "photo_query": "coffee grinder",
+     "skip_if": "Takes counter space."
+    },
+    {
+     "name": "Insulated travel mug",
+     "why": "Keeps coffee hot for hours on the commute or job site. A leakproof lid matters.",
+     "store": "amazon",
+     "search_query": "insulated travel mug leakproof",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "travel mug",
+     "skip_if": "Check it fits his car's cupholder."
+    },
+    {
+     "name": "French press",
+     "why": "Simple, rich coffee with no paper filters. Stainless steel models won't break.",
+     "store": "amazon",
+     "search_query": "french press stainless steel",
+     "price_hint": "$25-$45",
+     "catalog_id": "",
+     "photo_query": "french press",
+     "skip_if": "Some find cleanup fiddly."
+    },
+    {
+     "name": "Specialty coffee subscription sampler",
+     "why": "Beans from several different roasters introduce him to new favorites and make weekend mornings a little more interesting.",
+     "store": "amazon",
+     "search_query": "specialty coffee sampler",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "coffee beans",
+     "skip_if": "Make sure he likes coffee, not just caffeine."
+    },
+    {
+     "name": "Personalized coffee mug",
+     "why": "A mug with a funny message or the kids' names is a classic for good reason.",
+     "store": "amazon",
+     "search_query": "personalized dad mug",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "mug",
+     "skip_if": "Pick a design he'd actually use."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Outdoorsy Dad",
+   "body_md": "For dads who'd rather be on a trail, at a lake or in the yard.",
+   "products": [
+    {
+     "name": "Multi-tool",
+     "why": "A good multi-tool handles everything from a loose screw to opening a box. Keeps in a pocket or on a belt.",
+     "store": "amazon",
+     "search_query": "multi tool pliers stainless",
+     "price_hint": "$30-$60",
+     "catalog_id": "",
+     "photo_query": "multitool",
+     "skip_if": "Check local laws for blade lengths if he travels."
+    },
+    {
+     "name": "Headlamp",
+     "why": "Hands-free light for camping, night walks or fixing things under the sink. Rechargeable models save on batteries.",
+     "store": "amazon",
+     "search_query": "rechargeable headlamp",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "headlamp",
+     "skip_if": "Cheap ones are dim; check the lumens."
+    },
+    {
+     "name": "Insulated water bottle",
+     "why": "Keeps water cold through a long hike or a day in the yard.",
+     "store": "amazon",
+     "search_query": "insulated water bottle 32 oz",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "water bottle",
+     "skip_if": "He may already have several."
+    },
+    {
+     "name": "Camping hammock",
+     "why": "Packs small and sets up between two trees in minutes. Comes with straps that won't hurt bark.",
+     "store": "amazon",
+     "search_query": "camping hammock with straps",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "hammock",
+     "skip_if": "Needs trees or a stand."
+    },
+    {
+     "name": "Merino wool hiking socks",
+     "why": "Warm, breathable and they don't smell after a long day. They last years.",
+     "store": "amazon",
+     "search_query": "merino wool hiking socks",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "socks",
+     "skip_if": "Get the right size."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Dad Who Has Everything",
+   "body_md": "Some dads say they don't need anything. These are small upgrades he wouldn't buy for himself.",
+   "products": [
+    {
+     "name": "Leather valet tray",
+     "why": "A spot for keys, wallet and watch on the dresser keeps them together every evening.",
+     "store": "amazon",
+     "search_query": "leather valet tray",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "leather tray",
+     "skip_if": "Small but useful; pair with a card."
+    },
+    {
+     "name": "Wireless charging stand",
+     "why": "Charges his phone upright so he can still see notifications. Works with most recent phones.",
+     "store": "amazon",
+     "search_query": "wireless charging stand",
+     "price_hint": "$20-$40",
+     "catalog_id": "",
+     "photo_query": "phone",
+     "skip_if": "Check his phone supports wireless charging."
+    },
+    {
+     "name": "Quality wallet",
+     "why": "A slim leather wallet that ages well replaces the bulky one he's carried for years.",
+     "store": "amazon",
+     "search_query": "slim leather wallet men",
+     "price_hint": "$30-$60",
+     "catalog_id": "",
+     "photo_query": "wallet",
+     "skip_if": "Some prefer a specific style; ask a sibling."
+    },
+    {
+     "name": "Bluetooth tracker tags",
+     "why": "Small tags on keys and wallet mean he can find them with his phone.",
+     "store": "amazon",
+     "search_query": "bluetooth tracker tag keys",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "keys",
+     "skip_if": "Check it works with his phone type."
+    },
+    {
+     "name": "Shoe care kit",
+     "why": "Polish, brushes and cloths in a wooden box keep his good shoes looking new.",
+     "store": "amazon",
+     "search_query": "shoe care kit wooden box",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "shoes",
+     "skip_if": "Not for sneaker-only dads."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Relaxing Dad",
+   "body_md": "Father's Day is about letting him rest. Give him something that makes downtime better.",
+   "products": [
+    {
+     "name": "Massage gun",
+     "why": "Helps sore muscles after yard work or the gym. Compact models fit in a drawer.",
+     "store": "amazon",
+     "search_query": "compact massage gun",
+     "price_hint": "$50-$90",
+     "catalog_id": "",
+     "photo_query": "massage",
+     "skip_if": "Not for anyone with certain medical conditions; check first."
+    },
+    {
+     "name": "Comfortable slippers",
+     "why": "Warm, supportive slippers with a rubber sole for padding around the house and stepping outside.",
+     "store": "amazon",
+     "search_query": "mens slippers rubber sole",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "slippers",
+     "skip_if": "Size carefully."
+    },
+    {
+     "name": "Bestselling book in his favorite genre",
+     "why": "A new thriller, history or biography gives him an excuse to spend a lazy summer afternoon in the hammock.",
+     "store": "amazon",
+     "search_query": "bestselling hardcover book",
+     "price_hint": "$15-$30",
+     "catalog_id": "",
+     "photo_query": "book",
+     "skip_if": "Check he hasn't read it."
+    },
+    {
+     "name": "Outdoor folding chair",
+     "why": "A sturdy camp chair with a cupholder for the backyard, the beach or the kids' games.",
+     "store": "amazon",
+     "search_query": "folding camp chair cupholder",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "camping chair",
+     "skip_if": "Bulky to store."
+    },
+    {
+     "name": "Wireless earbuds",
+     "why": "For podcasts while mowing the lawn or music on a walk. Water-resistant models handle sweat.",
+     "store": "amazon",
+     "search_query": "wireless earbuds water resistant",
+     "price_hint": "$40-$80",
+     "catalog_id": "",
+     "photo_query": "earbuds",
+     "skip_if": "Check his phone type for best compatibility."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Sentimental Gifts From the Kids",
+   "body_md": "The gifts dads keep longest are usually from the kids.",
+   "products": [
+    {
+     "name": "Kids' handprint keepsake",
+     "why": "A frame or clay plaque with the kids' handprints is a gift he'll keep forever.",
+     "store": "amazon",
+     "search_query": "handprint keepsake kit frame",
+     "price_hint": "$15-$30",
+     "catalog_id": "",
+     "photo_query": "handprint",
+     "skip_if": "Messy to make; plan an afternoon."
+    },
+    {
+     "name": "Engraved keychain with the kids' names",
+     "why": "A small reminder of the kids every time he picks up his keys.",
+     "store": "amazon",
+     "search_query": "engraved keychain kids names dad",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "keychain",
+     "skip_if": "Engraving takes a few extra days."
+    },
+    {
+     "name": "Custom photo book",
+     "why": "A year of family photos in a book he can flip through.",
+     "store": "amazon",
+     "search_query": "custom photo book",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "photo album",
+     "skip_if": "Needs time to make; start early."
+    },
+    {
+     "name": "Fill-in \"Why I love my dad\" book",
+     "why": "Kids fill in the blanks with their own answers. Funny and touching.",
+     "store": "amazon",
+     "search_query": "why i love my dad book",
+     "price_hint": "$10-$15",
+     "catalog_id": "",
+     "photo_query": "book",
+     "skip_if": "Best for kids old enough to write or dictate."
+    },
+    {
+     "name": "Personalized cutting board for dad",
+     "why": "\"Dad's grill\" or his name engraved on a big board for BBQ prep.",
+     "store": "amazon",
+     "search_query": "personalized cutting board dad",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "cutting board",
+     "skip_if": "Hand wash only."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  }
+ ],
+ "closing_md": "Order by early June to be safe with shipping, and earlier for anything engraved. Then give him the one thing he really wants: a day off.",
+ "faq": [
+  {
+   "q": "What is a good Father's Day gift?",
+   "a": "Something that upgrades what he already loves: a meat thermometer for a griller, a burr grinder for a coffee lover or a multi-tool for a fixer."
+  },
+  {
+   "q": "What do you get a dad who has everything?",
+   "a": "Small upgrades he wouldn't buy for himself, like a leather valet tray, a slim wallet or tracker tags for his keys."
+  },
+  {
+   "q": "When is Father's Day 2027?",
+   "a": "In the US, Father's Day 2027 is Sunday, June 20."
+  }
+ ],
+ "top_picks_md": "- **Best overall:** An instant-read meat thermometer, used every cookout.\n- **Best budget:** Merino wool hiking socks that last for years.\n- **Most sentimental:** A keepsake of the kids' handprints.",
+ "comparison": [
+  {
+   "pick": "Instant-read meat thermometer",
+   "best_for": "Grill masters",
+   "price": "$20-$35",
+   "standout": "Perfect steaks every time"
+  },
+  {
+   "pick": "Burr coffee grinder",
+   "best_for": "Coffee lovers",
+   "price": "$40-$80",
+   "standout": "Better coffee every morning"
+  },
+  {
+   "pick": "Multi-tool",
+   "best_for": "Outdoorsy dads",
+   "price": "$30-$60",
+   "standout": "Fixes almost anything"
+  },
+  {
+   "pick": "Leather valet tray",
+   "best_for": "Has everything",
+   "price": "$25-$40",
+   "standout": "A home for keys and wallet"
+  },
+  {
+   "pick": "Kids' handprint keepsake",
+   "best_for": "Sentimental",
+   "price": "$15-$30",
+   "standout": "He'll keep it forever"
+  }
+ ],
+ "editors_take_md": "The best Father's Day gifts are upgrades, not novelties. Look at what he uses every day, like the grill, the coffee maker or his keys, and give him a better version. Then add something from the kids. That's the part he'll talk about.",
+ "photo_queries": [
+  "fathers day",
+  "grill barbecue",
+  "coffee mug"
+ ],
+ "image_prompts": [
+  "A Father's Day gift setup on a wooden table: a meat thermometer, a leather wallet, a travel mug and a handmade card from the kids, warm daylight"
+ ],
+ "review_notes": [],
+ "pin_variants": [
+  {
+   "overlay_text": "30 Father's Day Gifts He'll Use",
+   "title": "Father's Day Gifts He'll Actually Use",
+   "description": "Father's Day gift ideas: grilling gear, coffee upgrades, multi-tools, everyday carry and sentimental gifts from the kids.",
+   "image_prompt": "Vertical 2:3 flat lay of a meat thermometer, a leather wallet and a travel mug on a wooden table, warm light, empty area at the top for text. No text, logos or people."
+  },
+  {
+   "overlay_text": "Gifts for the Dad Who Has Everything",
+   "title": "Gifts for the Dad Who Has Everything",
+   "description": "Small upgrades for the dad who has everything: valet trays, slim wallets, tracker tags and shoe care kits.",
+   "image_prompt": "Vertical 2:3 photo of a leather valet tray with keys and a watch on a dresser, soft light, empty area at the top for text. No text or people."
+  },
+  {
+   "overlay_text": "Father's Day Gifts for Grill Dads",
+   "title": "Father's Day Gifts for the Grill Master",
+   "description": "Grilling gifts for dad: meat thermometers, tool sets, BBQ rubs, cast iron and grill lights.",
+   "image_prompt": "Vertical 2:3 photo of a grill tool set, a cast iron skillet and spice rubs beside a grill, summer light, empty area at the top for text. No text or logos."
+  }
+ ],
+ "pinterest_board": "Gift Ideas for Him"
+}
