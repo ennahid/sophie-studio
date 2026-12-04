@@ -1,0 +1,496 @@
+{
+ "title": "35 Personalized Mother's Day Gifts She'll Keep Forever",
+ "slug": "personalized-mothers-day-gifts",
+ "meta_description": "35 personalized Mother's Day gifts: name necklaces, birthstone rings, engraved cutting boards, garden stones, grandma blankets and keepsakes for every kind of mom.",
+ "focus_keyword": "personalized mothers day gifts",
+ "intro_md": "The Mother's Day gifts moms keep are the ones with the family in them: a child's name, a grandchild's drawing, a handwritten recipe. Personalization turns an ordinary gift into a keepsake.\n\nThese 35 personalized Mother's Day gifts are grouped by the kind of mom you're shopping for: the new mom, the gardener, the cook, the jewelry lover, grandma, the mom far away, plus keepsakes for her home.",
+ "sections": [
+  {
+   "heading": "For the New Mom",
+   "body_md": "A first Mother's Day is a big one. Gifts that capture the baby's name, birth date or tiny hands become keepsakes she'll treasure for decades.",
+   "products": [
+    {
+     "name": "Baby name necklace",
+     "why": "Her baby's name in delicate script sits close to her heart every day. Sterling silver or gold vermeil lasts much longer than plated metal.",
+     "store": "amazon",
+     "search_query": "baby name necklace sterling",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "silver necklace",
+     "skip_if": "Long names can look crowded; it works best with eight letters or fewer."
+    },
+    {
+     "name": "Hand and footprint keepsake kit",
+     "why": "Clay or ink kits capture tiny hands and feet before they grow. Framed kits are ready to hang once dry.",
+     "store": "amazon",
+     "search_query": "baby hand footprint keepsake kit frame",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "baby feet",
+     "skip_if": "Newborns wiggle; it takes two adults and patience."
+    },
+    {
+     "name": "Personalized baby book",
+     "why": "A guided book with the baby's name on the cover makes it easy to record firsts. Prompts keep it simple for tired parents.",
+     "store": "amazon",
+     "search_query": "personalized baby memory book",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "baby book",
+     "skip_if": "Some moms prefer photo apps to writing by hand."
+    },
+    {
+     "name": "Birth stats print",
+     "why": "Name, weight, length and birth time on one print make a sweet nursery decoration. Many come in soft neutral colors.",
+     "store": "amazon",
+     "search_query": "birth stats print personalized nursery",
+     "price_hint": "$15-$30",
+     "catalog_id": "",
+     "photo_query": "nursery",
+     "skip_if": "Personalized prints take a week or two to arrive."
+    },
+    {
+     "name": "Engraved mom mug",
+     "why": "Something like \"Mama est. 2027\" on the mug she uses for every middle-of-the-night coffee is practical and personal. Insulated versions keep it warm longer.",
+     "store": "amazon",
+     "search_query": "personalized mama mug established",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "coffee mug",
+     "skip_if": "Some find these designs a bit cliché."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Gardening Mom",
+   "body_md": "For the mom who's happiest outdoors, personalized garden gifts are both useful and sentimental.",
+   "products": [
+    {
+     "name": "Engraved garden stone",
+     "why": "A stone engraved with her name, the family name or a short message becomes a permanent part of her garden. It weathers beautifully.",
+     "store": "amazon",
+     "search_query": "personalized garden stone engraved",
+     "price_hint": "$25-$45",
+     "catalog_id": "",
+     "photo_query": "garden stone",
+     "skip_if": "Heavy to ship; check delivery costs."
+    },
+    {
+     "name": "Personalized garden tool set",
+     "why": "Trowel, fork and pruner with her name engraved on the handles mean they won't go missing. Wooden handles feel nice to hold.",
+     "store": "amazon",
+     "search_query": "personalized garden tool set engraved",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "garden tools",
+     "skip_if": "Engraved handles cost more than plain tool sets."
+    },
+    {
+     "name": "Custom plant markers",
+     "why": "Copper or slate markers with plant names, or the names of her kids and grandkids, add charm to pots and beds.",
+     "store": "amazon",
+     "search_query": "custom plant markers copper",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "plant marker",
+     "skip_if": "Small and easy to lose in big gardens."
+    },
+    {
+     "name": "Personalized gardening apron",
+     "why": "A canvas apron with deep pockets and her name keeps tools close while she works. Waxed canvas resists dirt.",
+     "store": "amazon",
+     "search_query": "personalized gardening apron canvas",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "apron",
+     "skip_if": "Not for moms who garden only in pots."
+    },
+    {
+     "name": "Birth flower seed kit",
+     "why": "Seeds for each family member's birth flower make a meaningful garden bed. Kits come with simple growing instructions.",
+     "store": "amazon",
+     "search_query": "birth flower seed kit",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "seeds",
+     "skip_if": "Needs outdoor space or big pots to grow."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Mom Who Loves to Cook",
+   "body_md": "Personalized kitchen pieces get used every day and become heirlooms over time.",
+   "products": [
+    {
+     "name": "Engraved cutting board with family name",
+     "why": "Walnut or maple engraved with the family name and an established date looks beautiful on the counter and lasts for decades.",
+     "store": "amazon",
+     "search_query": "engraved cutting board family name",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "cutting board",
+     "skip_if": "Hand wash only; dishwashers warp wood."
+    },
+    {
+     "name": "Recipe box with her name",
+     "why": "Blank cards in a wooden box with her name on the lid give her a place to save family recipes for the next generation.",
+     "store": "amazon",
+     "search_query": "personalized recipe box wooden",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "recipe",
+     "skip_if": "Most families now save recipes online; ask first."
+    },
+    {
+     "name": "Handwritten recipe tea towel",
+     "why": "Her own handwritten recipe printed on a tea towel turns a family favorite into a keepsake. Upload a photo of the card when ordering.",
+     "store": "amazon",
+     "search_query": "custom handwritten recipe tea towel",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "tea towel",
+     "skip_if": "Needs a clear photo of the handwriting."
+    },
+    {
+     "name": "Personalized wooden spoon set",
+     "why": "Engraved spoons with her name or a short message are pretty and useful. They make a sweet gift from kids.",
+     "store": "amazon",
+     "search_query": "personalized wooden spoons engraved",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "wooden spoons",
+     "skip_if": "Engraving wears slightly with heavy use."
+    },
+    {
+     "name": "Monogrammed linen apron",
+     "why": "A linen apron with her initials looks elegant and gets softer with every wash.",
+     "store": "amazon",
+     "search_query": "monogrammed linen apron",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "kitchen",
+     "skip_if": "Linen wrinkles easily."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Jewelry Lover",
+   "body_md": "Personalized jewelry is the most popular Mother's Day gift for good reason: she can wear her family close every day.",
+   "products": [
+    {
+     "name": "Kids' initials charm necklace",
+     "why": "Small discs with each child's initial can grow with the family. Dainty chains suit everyday wear.",
+     "store": "amazon",
+     "search_query": "mom necklace kids initials charms",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "charm necklace",
+     "skip_if": "More than five charms can tangle."
+    },
+    {
+     "name": "Family birthstone ring",
+     "why": "A ring with one stone for each child is subtle and meaningful. Adjustable bands avoid sizing problems.",
+     "store": "amazon",
+     "search_query": "family birthstone ring mom",
+     "price_hint": "$30-$60",
+     "catalog_id": "",
+     "photo_query": "ring",
+     "skip_if": "Check ring size if not adjustable."
+    },
+    {
+     "name": "Engraved bar bracelet",
+     "why": "Names, dates or coordinates on a slim bar bracelet are a quiet keepsake. Stainless steel won't tarnish.",
+     "store": "amazon",
+     "search_query": "engraved bar bracelet personalized",
+     "price_hint": "$20-$40",
+     "catalog_id": "",
+     "photo_query": "bracelet",
+     "skip_if": "Long engravings get cramped; keep it short."
+    },
+    {
+     "name": "Locket with family photo",
+     "why": "Lockets with a family photo tucked inside feel timeless. Some sellers print and fit the photo for you.",
+     "store": "amazon",
+     "search_query": "photo locket necklace personalized",
+     "price_hint": "$25-$45",
+     "catalog_id": "",
+     "photo_query": "locket",
+     "skip_if": "Tiny photos lose detail; pick a simple close-up."
+    },
+    {
+     "name": "Personalized jewelry dish",
+     "why": "A ceramic dish with her name or a family message keeps rings safe by the sink. It pairs well with any jewelry gift.",
+     "store": "amazon",
+     "search_query": "personalized ring dish mom",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "ceramic dish",
+     "skip_if": "Ceramic chips if dropped."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For Grandma",
+   "body_md": "Grandmothers love gifts that celebrate the grandkids. Names, drawings and photos are the heart of these picks.",
+   "products": [
+    {
+     "name": "Grandkids' names blanket",
+     "why": "A soft throw with every grandchild's name woven or printed on it keeps her warm and reminds her of them.",
+     "store": "amazon",
+     "search_query": "personalized grandma blanket grandkids names",
+     "price_hint": "$40-$60",
+     "catalog_id": "",
+     "photo_query": "blanket",
+     "skip_if": "Large families need a big blanket; check name limits."
+    },
+    {
+     "name": "Child's drawing turned into a necklace",
+     "why": "A grandchild's drawing engraved on a pendant is one of the most touching gifts there is. Simple line drawings work best.",
+     "store": "amazon",
+     "search_query": "child drawing engraved necklace",
+     "price_hint": "$40-$60",
+     "catalog_id": "",
+     "photo_query": "pendant",
+     "skip_if": "Detailed drawings may be simplified by the engraver."
+    },
+    {
+     "name": "Personalized photo calendar",
+     "why": "Twelve months of family photos means she sees the grandkids every day. Most services let you add birthdays automatically.",
+     "store": "amazon",
+     "search_query": "personalized photo calendar",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "calendar",
+     "skip_if": "Needs to be made early in the year to be useful."
+    },
+    {
+     "name": "Engraved family tree frame",
+     "why": "A frame with the family tree or every grandchild's name engraved on it makes a lovely shelf piece.",
+     "store": "amazon",
+     "search_query": "engraved family tree frame grandma",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "family tree",
+     "skip_if": "Names are permanent; check spelling twice."
+    },
+    {
+     "name": "Grandma's garden sign",
+     "why": "\"Grandma's Garden\" with the grandkids' names painted below looks sweet hung on a fence or porch.",
+     "store": "amazon",
+     "search_query": "personalized grandma garden sign",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "garden sign",
+     "skip_if": "Painted signs fade in strong sun; look for UV-resistant finishes."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "For the Mom Far Away",
+   "body_md": "If you can't be together on Mother's Day, send something that says you're thinking of her.",
+   "products": [
+    {
+     "name": "Long-distance state lamp",
+     "why": "Two wooden lamps shaped like your two states, with a heart marking each home, look sweet on a bedside table.",
+     "store": "amazon",
+     "search_query": "long distance state lamp",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "lamp",
+     "skip_if": "Only works for families in different states."
+    },
+    {
+     "name": "Custom star map",
+     "why": "The night sky over a special date, like her wedding day or your birthday, becomes a meaningful wall print.",
+     "store": "amazon",
+     "search_query": "custom star map print",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "night sky",
+     "skip_if": "Some people find star maps a bit abstract."
+    },
+    {
+     "name": "Voice recording keepsake",
+     "why": "Hearing your voice whenever she wants is the whole point: a recordable plush or button plays your message at a squeeze.",
+     "store": "amazon",
+     "search_query": "recordable message keepsake",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "message",
+     "skip_if": "Battery life varies; check the specs."
+    },
+    {
+     "name": "Personalized coffee mug from a distance",
+     "why": "A mug with both your cities or a short message is a daily reminder over morning coffee.",
+     "store": "amazon",
+     "search_query": "personalized long distance mug",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "mug",
+     "skip_if": "Ceramic breaks in shipping; choose sellers who pack with foam."
+    },
+    {
+     "name": "Letters to Mom book",
+     "why": "A fill-in book of prompts like \"I remember when\" lets you write her the letters you never say out loud.",
+     "store": "amazon",
+     "search_query": "letters to mom fill in book",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "letters",
+     "skip_if": "Takes time to fill; start a couple of weeks early."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Keepsakes for Her Home",
+   "body_md": "These personalized pieces make her home feel more like the family's.",
+   "products": [
+    {
+     "name": "Custom house portrait",
+     "why": "A watercolor of the family home is a lovely gift for a mom who has lived there for years. Most artists work from a photo.",
+     "store": "amazon",
+     "search_query": "custom house portrait watercolor",
+     "price_hint": "$40-$80",
+     "catalog_id": "",
+     "photo_query": "watercolor painting",
+     "skip_if": "Custom art takes weeks; order well ahead."
+    },
+    {
+     "name": "Engraved photo frame",
+     "why": "Pick a favorite family photo, and a frame with a message engraved below turns it into a keepsake.",
+     "store": "amazon",
+     "search_query": "engraved photo frame mom",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "photo frame",
+     "skip_if": "Choose the photo first so the frame fits."
+    },
+    {
+     "name": "Personalized throw pillow",
+     "why": "A pillow with the family name or kids' names adds a personal touch to the sofa.",
+     "store": "amazon",
+     "search_query": "personalized family name pillow",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "pillow",
+     "skip_if": "Printed text can fade after many washes."
+    },
+    {
+     "name": "Family name doormat",
+     "why": "A doormat with the family name welcomes everyone home. Coir mats scrape shoes clean.",
+     "store": "amazon",
+     "search_query": "personalized family name doormat",
+     "price_hint": "$30-$45",
+     "catalog_id": "",
+     "photo_query": "doormat",
+     "skip_if": "Coir sheds for the first few weeks."
+    },
+    {
+     "name": "Personalized candle with a message",
+     "why": "A candle with a custom label, like her name and a sweet note, is an easy add-on to any gift.",
+     "store": "amazon",
+     "search_query": "personalized candle custom label",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "candle",
+     "skip_if": "The label is the gift; the scent may be standard."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  }
+ ],
+ "closing_md": "US Mother's Day 2027 is Sunday, May 9, and UK Mothering Sunday is March 7. Order personalized gifts at least three weeks ahead, because engraving and custom pieces take time.",
+ "faq": [
+  {
+   "q": "What is a good personalized Mother's Day gift?",
+   "a": "A name necklace, a family birthstone ring, an engraved cutting board or a custom house portrait are all popular. Choose something tied to what she loves."
+  },
+  {
+   "q": "When should I order personalized Mother's Day gifts?",
+   "a": "At least three weeks before Mother's Day. Custom pieces often take one to two weeks to make, plus shipping."
+  },
+  {
+   "q": "What do you get a grandma for Mother's Day?",
+   "a": "Gifts with the grandkids in them: a blanket with their names, a necklace engraved with a child's drawing or a photo calendar."
+  }
+ ],
+ "top_picks_md": "- **Best overall:** The kids' initials charm necklace, which can grow with the family.\n- **Best budget:** The personalized wooden spoon set, sweet and useful for under $25.\n- **Most unique:** A child's drawing turned into a necklace.",
+ "comparison": [
+  {
+   "pick": "Kids' initials charm necklace",
+   "best_for": "Jewelry lovers",
+   "price": "$30-$50",
+   "standout": "Grows with the family"
+  },
+  {
+   "pick": "Engraved cutting board with family name",
+   "best_for": "Cooks",
+   "price": "$30-$50",
+   "standout": "Used daily, kept forever"
+  },
+  {
+   "pick": "Engraved garden stone",
+   "best_for": "Gardeners",
+   "price": "$25-$45",
+   "standout": "Lasts outdoors for years"
+  },
+  {
+   "pick": "Grandkids' names blanket",
+   "best_for": "Grandma",
+   "price": "$40-$60",
+   "standout": "Every grandchild in one gift"
+  },
+  {
+   "pick": "Custom house portrait",
+   "best_for": "Keepsake lovers",
+   "price": "$40-$80",
+   "standout": "The family home as art"
+  }
+ ],
+ "editors_take_md": "Personalized gifts work best when the personal part is real. A child's handwriting, a grandchild's drawing or the family's own recipe means far more than a generic \"Best Mom\" slogan. Keep text short, triple-check spelling, and order early so there's time to fix mistakes.",
+ "photo_queries": [
+  "mothers day gift",
+  "flowers gift box",
+  "mother day"
+ ],
+ "image_prompts": [
+  "A flat lay of personalized Mother's Day gifts on cream linen: a name necklace, an engraved wooden cutting board, a handwritten card and a small bouquet of pink peonies, soft daylight"
+ ],
+ "review_notes": [
+  "Mothering Sunday 2027 (UK) is March 7; US Mother's Day is May 9."
+ ],
+ "pin_variants": [
+  {
+   "overlay_text": "35 Personalized Mother's Day Gifts",
+   "title": "Personalized Mother's Day Gifts She'll Keep Forever",
+   "description": "Personalized Mother's Day gift ideas for every mom: name necklaces, engraved cutting boards, garden stones, grandma blankets and family keepsakes.",
+   "image_prompt": "Vertical 2:3 flat lay of a name necklace, an engraved cutting board and pink peonies on cream linen, soft daylight, empty area at the top for text. No text, logos or people."
+  },
+  {
+   "overlay_text": "Mother's Day Gifts for Grandma",
+   "title": "Personalized Mother's Day Gifts for Grandma",
+   "description": "Gifts for grandma with the grandkids in them: name blankets, drawings turned into necklaces, photo calendars and family tree frames.",
+   "image_prompt": "Vertical 2:3 photo of a cozy blanket with names embroidered and a framed family tree on a sofa, soft light, empty area at the top for text. No text or people."
+  },
+  {
+   "overlay_text": "First Mother's Day Gift Ideas",
+   "title": "First Mother's Day Gifts for New Moms",
+   "description": "First Mother's Day gifts: baby name necklaces, hand and footprint kits, birth stats prints and personalized baby books.",
+   "image_prompt": "Vertical 2:3 photo of a baby name necklace beside a framed footprint keepsake and a baby book, soft light, empty area at the top for text. No text or logos."
+  }
+ ],
+ "pinterest_board": "Mother's Day Gift Ideas"
+}
