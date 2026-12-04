@@ -1,0 +1,372 @@
+{
+ "title": "25 Gifts for New Moms That Actually Help",
+ "slug": "gifts-for-new-moms",
+ "meta_description": "25 gifts for new moms that actually help: comfort for the first weeks, practical help, self-care, keepsakes and small things that make life easier.",
+ "focus_keyword": "gifts for new moms",
+ "intro_md": "Most baby gifts are for the baby. New moms need help too, with comfort, rest and a little time for themselves.\n\nThese 25 gifts for new moms are grouped into comfort for the first weeks, practical help, self-care, keepsakes and small things that make daily life easier.",
+ "sections": [
+  {
+   "heading": "Comfort for the First Weeks",
+   "body_md": "The first weeks with a newborn are tiring. Gifts that make her more comfortable are the ones new moms remember.",
+   "products": [
+    {
+     "name": "Soft robe with pockets",
+     "why": "Easy to throw on for night feeds, with deep pockets for a phone, burp cloth and snacks.",
+     "store": "amazon",
+     "search_query": "soft robe women pockets",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "robe",
+     "skip_if": "Pick a style that opens at the front."
+    },
+    {
+     "name": "Nursing pillow",
+     "why": "Supports the baby at the right height during feeds and takes strain off her arms and back.",
+     "store": "amazon",
+     "search_query": "nursing pillow",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "baby pillow",
+     "skip_if": "Check she doesn't already have one from a registry."
+    },
+    {
+     "name": "Big insulated water bottle",
+     "why": "Feeding makes new moms thirsty. A large bottle with a straw is easy to use one-handed.",
+     "store": "amazon",
+     "search_query": "insulated water bottle with straw 40 oz",
+     "price_hint": "$25-$40",
+     "catalog_id": "",
+     "photo_query": "water bottle",
+     "skip_if": "Straws need regular cleaning."
+    },
+    {
+     "name": "Cozy non-slip socks",
+     "why": "Warm socks with grippy soles keep her steady on night walks to the nursery.",
+     "store": "amazon",
+     "search_query": "non slip socks women grip",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "socks",
+     "skip_if": "Most are one size."
+    },
+    {
+     "name": "Postpartum recovery kit",
+     "why": "Gentle care products picked for the weeks after birth, so she has everything in one box.",
+     "store": "amazon",
+     "search_query": "postpartum recovery kit",
+     "price_hint": "$30-$50",
+     "catalog_id": "",
+     "photo_query": "self care",
+     "skip_if": "Some prefer to choose their own products."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Practical Help",
+   "body_md": "New parents need time and sleep more than anything. These gifts give a little of both.",
+   "products": [
+    {
+     "name": "Meal delivery gift card",
+     "why": "A week of ready meals means one less thing to think about while she's caring for a newborn.",
+     "store": "amazon",
+     "search_query": "meal delivery gift card",
+     "price_hint": "$50-$100",
+     "catalog_id": "",
+     "photo_query": "meal",
+     "skip_if": "Check delivery covers her area."
+    },
+    {
+     "name": "Coffee subscription",
+     "why": "Fresh coffee delivered to the door keeps tired parents going without a trip to the store.",
+     "store": "amazon",
+     "search_query": "coffee subscription gift",
+     "price_hint": "$25-$50",
+     "catalog_id": "",
+     "photo_query": "coffee",
+     "skip_if": "Only for coffee drinkers."
+    },
+    {
+     "name": "House cleaning voucher",
+     "why": "A professional clean takes a big chore off her list in the first month.",
+     "store": "amazon",
+     "search_query": "house cleaning gift certificate",
+     "price_hint": "$80-$150",
+     "catalog_id": "",
+     "photo_query": "cleaning",
+     "skip_if": "Book with her permission."
+    },
+    {
+     "name": "Snack basket",
+     "why": "Healthy, one-handed snacks like nuts, bars and dried fruit for long feeds at night.",
+     "store": "amazon",
+     "search_query": "healthy snack gift basket",
+     "price_hint": "$25-$45",
+     "catalog_id": "",
+     "photo_query": "snacks",
+     "skip_if": "Check for allergies."
+    },
+    {
+     "name": "Phone stand for the nursery",
+     "why": "Holds her phone for video calls, shows and recipes while her hands are full.",
+     "store": "amazon",
+     "search_query": "adjustable phone stand",
+     "price_hint": "$12-$20",
+     "catalog_id": "",
+     "photo_query": "phone",
+     "skip_if": "Check it fits her phone."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Self-Care for Mom",
+   "body_md": "New moms forget about themselves. These gifts remind her to take a moment.",
+   "products": [
+    {
+     "name": "Dry shampoo and hair clip set",
+     "why": "Fresh hair on no-shower days, plus big claw clips to keep it out of the way.",
+     "store": "amazon",
+     "search_query": "dry shampoo hair clip set",
+     "price_hint": "$20-$30",
+     "catalog_id": "",
+     "photo_query": "hair clip",
+     "skip_if": "Check she likes the scent."
+    },
+    {
+     "name": "Hand cream for frequent washing",
+     "why": "Constant hand washing dries skin quickly, and a rich, unscented cream soothes it overnight.",
+     "store": "amazon",
+     "search_query": "unscented hand cream rich",
+     "price_hint": "$10-$20",
+     "catalog_id": "",
+     "photo_query": "hand cream",
+     "skip_if": "Unscented is best around babies."
+    },
+    {
+     "name": "Silk sleep mask",
+     "why": "Blocking out the light helps her nap during the day while the baby sleeps.",
+     "store": "amazon",
+     "search_query": "silk sleep mask",
+     "price_hint": "$15-$30",
+     "catalog_id": "",
+     "photo_query": "sleep mask",
+     "skip_if": "Pick an adjustable strap."
+    },
+    {
+     "name": "Audiobook subscription",
+     "why": "Stories and podcasts to enjoy during long night feeds and walks with the stroller.",
+     "store": "amazon",
+     "search_query": "audiobook subscription gift",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "headphones",
+     "skip_if": "Check she doesn't already pay for one."
+    },
+    {
+     "name": "Tea for nursing moms",
+     "why": "Herbal teas made for breastfeeding moms make a calm, warm drink for evenings.",
+     "store": "amazon",
+     "search_query": "nursing tea herbal",
+     "price_hint": "$10-$20",
+     "catalog_id": "",
+     "photo_query": "tea",
+     "skip_if": "Check with her doctor if unsure."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Keepsakes",
+   "body_md": "The newborn weeks fly by. These help her hold on to them.",
+   "products": [
+    {
+     "name": "Baby memory book",
+     "why": "A guided book for first smiles, first words and milestones, filled in over the first year.",
+     "store": "amazon",
+     "search_query": "baby memory book",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "baby book",
+     "skip_if": "Pick a simple design."
+    },
+    {
+     "name": "Handprint and footprint kit",
+     "why": "Capture tiny hands and feet in clay or ink before they grow.",
+     "store": "amazon",
+     "search_query": "baby handprint footprint kit",
+     "price_hint": "$15-$30",
+     "catalog_id": "",
+     "photo_query": "baby feet",
+     "skip_if": "Easiest with two people."
+    },
+    {
+     "name": "Birth announcement print",
+     "why": "A pretty print with the baby's name, date, weight and time for the nursery wall.",
+     "store": "amazon",
+     "search_query": "custom birth announcement print",
+     "price_hint": "$25-$45",
+     "catalog_id": "",
+     "photo_query": "nursery",
+     "skip_if": "Order once details are final."
+    },
+    {
+     "name": "Mom and baby bracelet",
+     "why": "A dainty bracelet with the baby's initial or birthstone is something she'll wear every day.",
+     "store": "amazon",
+     "search_query": "personalized mom bracelet baby initial",
+     "price_hint": "$25-$50",
+     "catalog_id": "",
+     "photo_query": "bracelet",
+     "skip_if": "Check her metal preference."
+    },
+    {
+     "name": "Digital photo frame",
+     "why": "Grandparents can send photos straight to the frame, so it's always full of new pictures.",
+     "store": "amazon",
+     "search_query": "digital photo frame wifi",
+     "price_hint": "$60-$120",
+     "catalog_id": "",
+     "photo_query": "photo frame",
+     "skip_if": "Needs Wi-Fi."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  },
+  {
+   "heading": "Small Things That Help",
+   "body_md": "Little gifts that solve everyday new-parent problems.",
+   "products": [
+    {
+     "name": "Night light with dimmer",
+     "why": "A soft, warm glow for night feeds and diaper changes without waking everyone up.",
+     "store": "amazon",
+     "search_query": "night light dimmable warm",
+     "price_hint": "$15-$30",
+     "catalog_id": "",
+     "photo_query": "night light",
+     "skip_if": "Choose one with a timer."
+    },
+    {
+     "name": "Diaper caddy",
+     "why": "Keeps diapers, wipes and cream organized and easy to move from room to room.",
+     "store": "amazon",
+     "search_query": "diaper caddy organizer",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "baby",
+     "skip_if": "Pick one with dividers."
+    },
+    {
+     "name": "Burp cloths, pack of 6",
+     "why": "Absorbent muslin cloths that she'll use every single day for the first months.",
+     "store": "amazon",
+     "search_query": "muslin burp cloths 6 pack",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "muslin",
+     "skip_if": "You can never have too many."
+    },
+    {
+     "name": "Car seat canopy",
+     "why": "Shields the baby from sun and wind on trips out, and gives some privacy for feeds.",
+     "store": "amazon",
+     "search_query": "car seat canopy cover",
+     "price_hint": "$20-$35",
+     "catalog_id": "",
+     "photo_query": "car seat",
+     "skip_if": "Check it fits her car seat."
+    },
+    {
+     "name": "Stroller organizer",
+     "why": "Clips onto the stroller to hold her phone, keys, coffee and baby essentials.",
+     "store": "amazon",
+     "search_query": "stroller organizer cup holder",
+     "price_hint": "$15-$25",
+     "catalog_id": "",
+     "photo_query": "stroller",
+     "skip_if": "Check it fits the handle."
+    }
+   ],
+   "photo_query": "",
+   "image_prompt": ""
+  }
+ ],
+ "closing_md": "The best new mom gift is often help. Pair a small gift with an offer to bring dinner, do a load of laundry or hold the baby while she sleeps.",
+ "faq": [
+  {
+   "q": "What is a good gift for a new mom?",
+   "a": "Something that helps her rest or saves time, like a meal delivery card, a soft robe or a big water bottle."
+  },
+  {
+   "q": "What should I bring a new mom in the hospital?",
+   "a": "Non-slip socks, a soft robe, snacks, a long phone cable and a big water bottle."
+  },
+  {
+   "q": "What is a sentimental gift for a new mom?",
+   "a": "A baby memory book, a handprint kit or a bracelet with the baby's initial."
+  }
+ ],
+ "top_picks_md": "- **Best overall:** A meal delivery gift card.\n- **Most comforting:** A soft robe with pockets.\n- **Best keepsake:** A mom and baby bracelet.",
+ "comparison": [
+  {
+   "pick": "Meal delivery gift card",
+   "best_for": "Practical help",
+   "price": "$50-$100",
+   "standout": "Saves time"
+  },
+  {
+   "pick": "Soft robe with pockets",
+   "best_for": "Comfort",
+   "price": "$30-$50",
+   "standout": "Night feed friendly"
+  },
+  {
+   "pick": "Big insulated water bottle",
+   "best_for": "Feeding moms",
+   "price": "$25-$40",
+   "standout": "One-handed"
+  },
+  {
+   "pick": "Mom and baby bracelet",
+   "best_for": "Keepsake",
+   "price": "$25-$50",
+   "standout": "Worn daily"
+  },
+  {
+   "pick": "Night light with dimmer",
+   "best_for": "Night feeds",
+   "price": "$15-$30",
+   "standout": "Soft glow"
+  }
+ ],
+ "editors_take_md": "New moms get a lot of baby clothes and not much for themselves. Choose something that makes her more comfortable or saves her time. If you live nearby, an offer of real help is the best gift of all.",
+ "photo_queries": [
+  "new mom gift",
+  "baby gift",
+  "gift box ribbon"
+ ],
+ "image_prompts": [
+  "A gift basket for a new mom with a soft robe, a water bottle, snacks, muslin cloths and a card, soft natural light"
+ ],
+ "review_notes": [],
+ "pin_variants": [
+  {
+   "overlay_text": "25 Gifts for New Moms",
+   "title": "Gifts for New Moms That Actually Help",
+   "description": "Gifts for new moms: comfort, practical help, self-care, keepsakes and everyday helpers.",
+   "image_prompt": "Vertical 2:3 photo of a new mom gift basket with a robe, water bottle and snacks, soft light, empty area at the top for text. No text, logos or people."
+  },
+  {
+   "overlay_text": "Practical New Mom Gifts",
+   "title": "Practical Gifts for New Moms",
+   "description": "Practical new mom gifts: meal delivery, coffee subscriptions, snack baskets and cleaning vouchers.",
+   "image_prompt": "Vertical 2:3 photo of a snack basket and a coffee bag on a kitchen counter, soft light, empty area at the top for text. No text or people."
+  }
+ ],
+ "pinterest_board": "Gift Ideas for Her"
+}
