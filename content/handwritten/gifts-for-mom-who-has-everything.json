@@ -17,7 +17,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "silk",
-     "skip_if": "Skip if she sleeps on her face; masks can slip."
+     "skip_if": "Skip if she sleeps on her face; masks can slip.",
+     "photo_id": "pb4249681"
     },
     {
      "name": "Cashmere-blend socks",
@@ -27,7 +28,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "socks",
-     "skip_if": "Hand wash to keep them soft."
+     "skip_if": "Hand wash to keep them soft.",
+     "photo_id": "pb1906060"
     },
     {
      "name": "Luxury hand cream set",
@@ -37,7 +39,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "hand cream",
-     "skip_if": "Check for scent sensitivities."
+     "skip_if": "Check for scent sensitivities.",
+     "photo_id": "pb194116"
     },
     {
      "name": "Weighted eye pillow",
@@ -47,7 +50,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "lavender",
-     "skip_if": "Some find lavender too strong."
+     "skip_if": "Some find lavender too strong.",
+     "photo_id": "pb1469720"
     },
     {
      "name": "Good umbrella",
@@ -57,7 +61,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "umbrella",
-     "skip_if": "Not exciting, but she'll use it constantly."
+     "skip_if": "Not exciting, but she'll use it constantly.",
+     "photo_id": "pb5244883"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$60-$150",
      "catalog_id": "",
      "photo_query": "cooking class",
-     "skip_if": "Book ahead; popular classes sell out."
+     "skip_if": "Book ahead; popular classes sell out.",
+     "photo_id": "none"
     },
     {
      "name": "Spa day gift card",
@@ -85,7 +91,8 @@
      "price_hint": "$75-$150",
      "catalog_id": "",
      "photo_query": "spa",
-     "skip_if": "Check she likes massages before booking."
+     "skip_if": "Check she likes massages before booking.",
+     "photo_id": "pb4108085"
     },
     {
      "name": "Concert or theater tickets",
@@ -95,7 +102,8 @@
      "price_hint": "$50-$150",
      "catalog_id": "",
      "photo_query": "theater",
-     "skip_if": "Check dates with her calendar first."
+     "skip_if": "Check dates with her calendar first.",
+     "photo_id": "pb4609877"
     },
     {
      "name": "Wine tasting or vineyard tour",
@@ -105,7 +113,8 @@
      "price_hint": "$40-$100",
      "catalog_id": "",
      "photo_query": "vineyard",
-     "skip_if": "Only for moms who drink."
+     "skip_if": "Only for moms who drink.",
+     "photo_id": "pb8345243"
     },
     {
      "name": "Streaming or audiobook subscription",
@@ -115,7 +124,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "headphones",
-     "skip_if": "Check she doesn't already pay for one."
+     "skip_if": "Check she doesn't already pay for one.",
+     "photo_id": "pb4223911"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "blanket",
-     "skip_if": "Check the cord reaches her favorite seat."
+     "skip_if": "Check the cord reaches her favorite seat.",
+     "photo_id": "pb5727263"
     },
     {
      "name": "Robe in waffle cotton",
@@ -143,7 +154,8 @@
      "price_hint": "$35-$60",
      "catalog_id": "",
      "photo_query": "robe",
-     "skip_if": "Size up if she likes a roomy fit."
+     "skip_if": "Size up if she likes a roomy fit.",
+     "photo_id": "pb4480232"
     },
     {
      "name": "Mug warmer",
@@ -153,7 +165,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "coffee mug",
-     "skip_if": "Works best with flat-bottomed mugs."
+     "skip_if": "Works best with flat-bottomed mugs.",
+     "photo_id": "pb4492864"
     },
     {
      "name": "Book light for reading in bed",
@@ -163,7 +176,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "reading",
-     "skip_if": "Not needed if she reads on a backlit tablet."
+     "skip_if": "Not needed if she reads on a backlit tablet.",
+     "photo_id": "pb9370928"
     },
     {
      "name": "Loose-leaf tea sampler",
@@ -173,7 +187,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "tea",
-     "skip_if": "Only for tea drinkers."
+     "skip_if": "Only for tea drinkers.",
+     "photo_id": "pb7331591"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "family portrait",
-     "skip_if": "Order weeks ahead; artists get busy before holidays."
+     "skip_if": "Order weeks ahead; artists get busy before holidays.",
+     "photo_id": "none"
     },
     {
      "name": "Birth flower necklace",
@@ -201,7 +217,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "necklace",
-     "skip_if": "Check her metal preference."
+     "skip_if": "Check her metal preference.",
+     "photo_id": "none"
     },
     {
      "name": "Recipe tea towel from her handwriting",
@@ -211,7 +228,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "tea towel",
-     "skip_if": "Needs a clear photo of the recipe card."
+     "skip_if": "Needs a clear photo of the recipe card.",
+     "photo_id": "pb1424776"
     },
     {
      "name": "Digital photo frame",
@@ -221,7 +239,8 @@
      "price_hint": "$60-$120",
      "catalog_id": "",
      "photo_query": "photo frame",
-     "skip_if": "Needs Wi-Fi to receive new photos."
+     "skip_if": "Needs Wi-Fi to receive new photos.",
+     "photo_id": "none"
     },
     {
      "name": "Letters to Mom journal",
@@ -231,7 +250,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "letters",
-     "skip_if": "Takes time; start a few weeks early."
+     "skip_if": "Takes time; start a few weeks early.",
+     "photo_id": "pb3091214"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$30-$45",
      "catalog_id": "",
      "photo_query": "tumbler",
-     "skip_if": "She may already have one; pick a fun color."
+     "skip_if": "She may already have one; pick a fun color.",
+     "photo_id": "none"
     },
     {
      "name": "Leather crossbody phone bag",
@@ -259,7 +280,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "handbag",
-     "skip_if": "Check it fits her phone size."
+     "skip_if": "Check it fits her phone size.",
+     "photo_id": "pb2472101"
     },
     {
      "name": "Bluetooth key finders",
@@ -269,7 +291,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "keys",
-     "skip_if": "Check it works with her phone type."
+     "skip_if": "Check it works with her phone type.",
+     "photo_id": "none"
     },
     {
      "name": "Electric milk frother",
@@ -279,7 +302,8 @@
      "price_hint": "$20-$45",
      "catalog_id": "",
      "photo_query": "coffee",
-     "skip_if": "Only for coffee or chai drinkers."
+     "skip_if": "Only for coffee or chai drinkers.",
+     "photo_id": "none"
     },
     {
      "name": "Wireless charging stand",
@@ -289,7 +313,8 @@
      "price_hint": "$20-$40",
      "catalog_id": "",
      "photo_query": "phone",
-     "skip_if": "Check her phone supports wireless charging."
+     "skip_if": "Check her phone supports wireless charging.",
+     "photo_id": "none"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "flowers",
-     "skip_if": "Check delivery covers her area."
+     "skip_if": "Check delivery covers her area.",
+     "photo_id": "pb1463562"
     },
     {
      "name": "Marble and wood serving board",
@@ -317,7 +343,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "cheese board",
-     "skip_if": "Heavy; hand wash only."
+     "skip_if": "Heavy; hand wash only.",
+     "photo_id": "none"
     },
     {
      "name": "Linen napkin set",
@@ -327,7 +354,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "napkins",
-     "skip_if": "Linen wrinkles; that's part of the look."
+     "skip_if": "Linen wrinkles; that's part of the look.",
+     "photo_id": "pb2110245"
     },
     {
      "name": "Scented candle trio",
@@ -337,7 +365,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "candles",
-     "skip_if": "Choose light scents if she's sensitive."
+     "skip_if": "Choose light scents if she's sensitive.",
+     "photo_id": "pb1883840"
     },
     {
      "name": "Indoor herb garden",
@@ -347,7 +376,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "herbs",
-     "skip_if": "Needs a sunny window or a grow light."
+     "skip_if": "Needs a sunny window or a grow light.",
+     "photo_id": "pb4064358"
     }
    ],
    "photo_query": "",
@@ -404,9 +434,9 @@
  ],
  "editors_take_md": "The mom who has everything is the easiest to please with something personal. Skip the gadgets and think about what she does for everyone else. Then give her something that's just for her, like time off, a treat or a keepsake.",
  "photo_queries": [
-  "gift box",
-  "flowers gift",
-  "cozy blanket tea"
+  "pb264165",
+  "pb2998593",
+  "pb2324842"
  ],
  "image_prompts": [
   "A wrapped gift with a ribbon beside a silk sleep mask, a candle, a mug of tea and fresh flowers on a soft bed, warm morning light"

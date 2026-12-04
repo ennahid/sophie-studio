@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "entryway console",
-   "image_prompt": "A slim wooden console table with a lamp, a vase and a round mirror in a bright small entryway, daylight"
+   "image_prompt": "A slim wooden console table with a lamp, a vase and a round mirror in a bright small entryway, daylight",
+   "photo_id": "pb5619114"
   },
   {
    "heading": "2. Hang a Round Mirror Above It",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "round mirror",
-   "image_prompt": "A round mirror with a thin brass frame above a wooden console in an entryway, soft daylight"
+   "image_prompt": "A round mirror with a thin brass frame above a wooden console in an entryway, soft daylight",
+   "photo_id": "pb3206334"
   },
   {
    "heading": "3. Add a Catchall Dish for Keys",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A small ceramic dish holding keys and sunglasses on a wooden entry table, soft daylight"
+   "image_prompt": "A small ceramic dish holding keys and sunglasses on a wooden entry table, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "4. Mount Wall Hooks Instead of a Coat Closet",
@@ -75,7 +78,8 @@
     }
    ],
    "photo_query": "coat hooks",
-   "image_prompt": "A row of wooden wall hooks with a coat, a tote bag and a hat in a small entryway, daylight"
+   "image_prompt": "A row of wooden wall hooks with a coat, a tote bag and a hat in a small entryway, daylight",
+   "photo_id": "pb2448316"
   },
   {
    "heading": "5. Use a Bench for Putting On Shoes",
@@ -93,7 +97,8 @@
     }
    ],
    "photo_query": "entryway bench",
-   "image_prompt": "A wooden entryway bench with shoes on a shelf below and a woven basket, soft daylight"
+   "image_prompt": "A wooden entryway bench with shoes on a shelf below and a woven basket, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "6. Corral Shoes in Baskets or a Slim Cabinet",
@@ -111,7 +116,8 @@
     }
    ],
    "photo_query": "shoe rack",
-   "image_prompt": "A slim white shoe cabinet against the wall of a narrow entryway with a plant on top, daylight"
+   "image_prompt": "A slim white shoe cabinet against the wall of a narrow entryway with a plant on top, daylight",
+   "photo_id": "pb9136331"
   },
   {
    "heading": "7. Lay a Washable Runner",
@@ -129,7 +135,8 @@
     }
    ],
    "photo_query": "hallway rug",
-   "image_prompt": "A long patterned washable runner in a narrow entryway hall with white walls, soft daylight"
+   "image_prompt": "A long patterned washable runner in a narrow entryway hall with white walls, soft daylight",
+   "photo_id": "pb10545094"
   },
   {
    "heading": "8. Add a Lamp for Warm Light",
@@ -147,14 +154,16 @@
     }
    ],
    "photo_query": "table lamp",
-   "image_prompt": "A small table lamp glowing on an entryway console at night, warm cozy light"
+   "image_prompt": "A small table lamp glowing on an entryway console at night, warm cozy light",
+   "photo_id": "pb1573496"
   },
   {
    "heading": "9. Paint the Inside of the Front Door",
    "body_md": "Painting the inside of the front door a bold color gives a small entry a big personality. Deep green, navy, black or terracotta look great against white walls.\n\nUse a semi-gloss finish that wipes clean. It takes an afternoon and costs one can of paint. Remove the hardware first for a cleaner job.\n\nThe catch: dark doors show scuffs and fingerprints. Keep a little paint for touch-ups.",
    "products": [],
    "photo_query": "green door",
-   "image_prompt": "The inside of a front door painted deep green in a small white entryway, soft daylight"
+   "image_prompt": "The inside of a front door painted deep green in a small white entryway, soft daylight",
+   "photo_id": "pb2098664"
   },
   {
    "heading": "10. Try a Statement Wallpaper",
@@ -172,21 +181,24 @@
     }
    ],
    "photo_query": "wallpaper",
-   "image_prompt": "A small entryway with a bold botanical wallpaper, a slim console and a mirror, soft daylight"
+   "image_prompt": "A small entryway with a bold botanical wallpaper, a slim console and a mirror, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "11. Bring in a Plant",
    "body_md": "A plant by the door makes the entry feel alive. A tall plant in a corner, or a trailing pothos on the console, adds color and softness.\n\nSnake plants and ZZ plants handle low light and drafts. Faux plants work well for very dark entries.\n\nThe catch: entries can be cold in winter. Keep tropical plants away from the door.",
    "products": [],
    "photo_query": "snake plant",
-   "image_prompt": "A snake plant in a woven basket beside a console table in a bright entryway, daylight"
+   "image_prompt": "A snake plant in a woven basket beside a console table in a bright entryway, daylight",
+   "photo_id": "pb5274402"
   },
   {
    "heading": "12. Hang Art at Eye Level",
    "body_md": "A framed print or small gallery wall gives a narrow entry a sense of welcome. One larger piece above the console looks more polished than lots of tiny frames.\n\nHang it about 57 inches from the floor to the center. Choose colors that tie in with the rest of the house.\n\nThe catch: narrow halls make it hard to step back and see large art. Medium pieces often work better.",
    "products": [],
    "photo_query": "framed art",
-   "image_prompt": "A medium framed print above a console in a narrow entryway, soft daylight"
+   "image_prompt": "A medium framed print above a console in a narrow entryway, soft daylight",
+   "photo_id": "pb5513877"
   },
   {
    "heading": "13. Use a Wall-Mounted Organizer for Mail",
@@ -204,14 +216,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A wooden wall mail organizer with key hooks and letters in an entryway, soft daylight"
+   "image_prompt": "A wooden wall mail organizer with key hooks and letters in an entryway, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "14. Add a Doormat Inside and Out",
    "body_md": "Two mats, one outside and one inside, trap most of the dirt before it reaches the rest of the house. A coir mat outside and a washable mat inside is a good pair.\n\nChoose an indoor mat that matches your runner or rug. Low-profile mats let the door swing freely.\n\nThe catch: thick mats can catch the bottom of the door. Measure the gap before buying.",
    "products": [],
    "photo_query": "doormat",
-   "image_prompt": "A coir doormat outside a front door and a washable mat inside on a wood floor, daylight"
+   "image_prompt": "A coir doormat outside a front door and a washable mat inside on a wood floor, daylight",
+   "photo_id": "pb9053418"
   },
   {
    "heading": "15. Go Vertical With a Hall Tree",
@@ -229,14 +243,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A slim white hall tree with hooks, a bench and a coat in a small entryway, soft daylight"
+   "image_prompt": "A slim white hall tree with hooks, a bench and a coat in a small entryway, soft daylight",
+   "photo_id": "pb2681090"
   },
   {
    "heading": "16. Style the Console in Threes",
    "body_md": "A styled console looks best with a few things at different heights. Try a lamp, a stack of books with a small object on top, and a vase of flowers or greenery.\n\nGrouping in threes looks balanced without being too symmetrical. Keep the center clear for the catchall dish.\n\nThe catch: styling can creep into clutter. Edit the console every season and remove anything you don't love.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "An entryway console styled with a lamp, stacked books and a vase of greenery, soft daylight"
+   "image_prompt": "An entryway console styled with a lamp, stacked books and a vase of greenery, soft daylight",
+   "photo_id": "pb8352402"
   },
   {
    "heading": "17. Add an Umbrella Stand",
@@ -254,7 +270,8 @@
     }
    ],
    "photo_query": "umbrella stand",
-   "image_prompt": "An umbrella stand with two umbrellas beside a front door in a small entryway, rainy day light"
+   "image_prompt": "An umbrella stand with two umbrellas beside a front door in a small entryway, rainy day light",
+   "photo_id": "pb3231290"
   },
   {
    "heading": "18. Use Baskets Under the Console",
@@ -272,7 +289,8 @@
     }
    ],
    "photo_query": "woven baskets",
-   "image_prompt": "Three woven baskets under a wooden console table in an entryway, soft daylight"
+   "image_prompt": "Three woven baskets under a wooden console table in an entryway, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "19. Add Scent With a Diffuser",
@@ -290,14 +308,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A reed diffuser on an entryway console beside a small vase of greenery, soft daylight"
+   "image_prompt": "A reed diffuser on an entryway console beside a small vase of greenery, soft daylight",
+   "photo_id": "pb1431057"
   },
   {
    "heading": "20. Keep a Drop Zone for Each Person",
    "body_md": "In a busy family home, a drop zone for each person keeps the entry calm. Give everyone one hook, one basket and one cubby.\n\nKids can decorate their own labels. It makes it easy to grab everything on the way out. Even a single hook each helps.\n\nThe catch: drop zones need space. In a tiny entry, use a wall-mounted cubby system instead of furniture.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "An entryway drop zone with labeled hooks, baskets and cubbies for each family member, daylight"
+   "image_prompt": "An entryway drop zone with labeled hooks, baskets and cubbies for each family member, daylight",
+   "photo_id": "pb8323934"
   }
  ],
  "closing_md": "Start with a slim console, a mirror and a dish for keys. Those three pieces make the biggest difference in the smallest space.",
@@ -319,7 +339,7 @@
  "comparison": [],
  "editors_take_md": "A small entryway works when everything has a place. Give keys a dish, coats a hook and shoes a basket, then add a lamp and a mirror. It's the first thing you see each day, so make it feel good.",
  "photo_queries": [
-  "entryway",
+  "pb3542790",
   "hallway interior",
   "console table"
  ],

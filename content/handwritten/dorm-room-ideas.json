@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "bedroom bed pillows",
-   "image_prompt": "A neatly made twin XL dorm bed with a white duvet, layered pillows and a knit throw, soft daylight"
+   "image_prompt": "A neatly made twin XL dorm bed with a white duvet, layered pillows and a knit throw, soft daylight",
+   "photo_id": "pb3804161"
   },
   {
    "heading": "2. Add a Mattress Topper",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A memory foam mattress topper being laid on a twin XL dorm bed, bright daylight"
+   "image_prompt": "A memory foam mattress topper being laid on a twin XL dorm bed, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "3. Use a Headboard Without Drilling",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A twin dorm bed with a soft upholstered headboard leaning against the wall, cozy daylight"
+   "image_prompt": "A twin dorm bed with a soft upholstered headboard leaning against the wall, cozy daylight",
+   "photo_id": "pb8323949"
   },
   {
    "heading": "4. Hang Lights That Don't Need Nails",
@@ -75,7 +78,8 @@
     }
    ],
    "photo_query": "fairy lights bedroom",
-   "image_prompt": "Warm fairy lights draped above a dorm bed with photos clipped along the string, cozy evening"
+   "image_prompt": "Warm fairy lights draped above a dorm bed with photos clipped along the string, cozy evening",
+   "photo_id": "pb4597417"
   },
   {
    "heading": "5. Clip Photos to a String",
@@ -93,7 +97,8 @@
     }
    ],
    "photo_query": "photos clothespins",
-   "image_prompt": "Small printed photos clipped with wooden pegs on a string above a dorm desk, soft daylight"
+   "image_prompt": "Small printed photos clipped with wooden pegs on a string above a dorm desk, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "6. Lift the Bed for Storage",
@@ -111,7 +116,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Clear under-bed storage bins with folded clothes under a lifted dorm bed, bright daylight"
+   "image_prompt": "Clear under-bed storage bins with folded clothes under a lifted dorm bed, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "7. Put a Rug on the Cold Floor",
@@ -129,7 +135,8 @@
     }
    ],
    "photo_query": "area rug",
-   "image_prompt": "A soft washable rug on the floor of a small dorm room with a bed and desk, soft daylight"
+   "image_prompt": "A soft washable rug on the floor of a small dorm room with a bed and desk, soft daylight",
+   "photo_id": "pb5055005"
   },
   {
    "heading": "8. Set Up a Real Desk Space",
@@ -147,7 +154,8 @@
     }
    ],
    "photo_query": "study desk",
-   "image_prompt": "A tidy dorm desk with a lamp, a desk organizer, a laptop and a plant, soft daylight"
+   "image_prompt": "A tidy dorm desk with a lamp, a desk organizer, a laptop and a plant, soft daylight",
+   "photo_id": "pb6012873"
   },
   {
    "heading": "9. Add a Clip-On Lamp",
@@ -165,7 +173,8 @@
     }
    ],
    "photo_query": "desk lamp",
-   "image_prompt": "A clip-on LED lamp attached to a bed frame shining on a book, cozy evening light"
+   "image_prompt": "A clip-on LED lamp attached to a bed frame shining on a book, cozy evening light",
+   "photo_id": "pb2587598"
   },
   {
    "heading": "10. Hang a Full-Length Mirror",
@@ -183,7 +192,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A full-length mirror hung on the back of a dorm room door, soft daylight"
+   "image_prompt": "A full-length mirror hung on the back of a dorm room door, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "11. Use Removable Wall Decor",
@@ -201,14 +211,16 @@
     }
    ],
    "photo_query": "poster wall",
-   "image_prompt": "Framed posters and a small print collage on a dorm room wall above a desk, soft daylight"
+   "image_prompt": "Framed posters and a small print collage on a dorm room wall above a desk, soft daylight",
+   "photo_id": "pb3987713"
   },
   {
    "heading": "12. Bring a Plant (or a Fake One)",
    "body_md": "A plant makes a dorm room feel alive. Pothos, snake plants and succulents survive busy students and low light.\n\nIf there's no sunny window, a good faux plant gives the same look. A small plant on the desk or windowsill is enough.\n\nThe catch: real plants need care over long breaks. Ask a friend to water it, or take it home.",
    "products": [],
    "photo_query": "succulents",
-   "image_prompt": "Small succulents and a trailing pothos in pots on a sunny dorm room windowsill, bright daylight"
+   "image_prompt": "Small succulents and a trailing pothos in pots on a sunny dorm room windowsill, bright daylight",
+   "photo_id": "pb1031033"
   },
   {
    "heading": "13. Organize the Closet With Slim Hangers",
@@ -226,7 +238,8 @@
     }
    ],
    "photo_query": "clothes hangers",
-   "image_prompt": "A small dorm closet with matching velvet hangers and a hanging shelf for sweaters, bright daylight"
+   "image_prompt": "A small dorm closet with matching velvet hangers and a hanging shelf for sweaters, bright daylight",
+   "photo_id": "pb5068852"
   },
   {
    "heading": "14. Add a Bedside Caddy",
@@ -244,14 +257,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A bedside caddy hanging from a lofted dorm bed holding a phone, a book and glasses, soft light"
+   "image_prompt": "A bedside caddy hanging from a lofted dorm bed holding a phone, a book and glasses, soft light",
+   "photo_id": "none"
   },
   {
    "heading": "15. Coordinate Colors With Your Roommate",
    "body_md": "A room where both sides match looks more put together. Agree on a color palette with your roommate before you shop.\n\nYou don't need matching bedding. Two complementary colors, like sage and cream or navy and blush, look great together.\n\nThe catch: not every roommate wants to coordinate. Keep it simple and only match a rug or curtains if that's all you can agree on.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A shared dorm room with two beds in coordinating sage green and cream bedding, soft daylight"
+   "image_prompt": "A shared dorm room with two beds in coordinating sage green and cream bedding, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "16. Use a Rolling Cart for Extra Storage",
@@ -269,7 +284,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A three-tier metal rolling cart with snacks and school supplies beside a dorm desk, daylight"
+   "image_prompt": "A three-tier metal rolling cart with snacks and school supplies beside a dorm desk, daylight",
+   "photo_id": "none"
   },
   {
    "heading": "17. Make a Snack and Coffee Station",
@@ -287,7 +303,8 @@
     }
    ],
    "photo_query": "coffee station",
-   "image_prompt": "A small coffee station with a compact coffee maker, mugs and a jar of snacks on a dorm shelf, daylight"
+   "image_prompt": "A small coffee station with a compact coffee maker, mugs and a jar of snacks on a dorm shelf, daylight",
+   "photo_id": "pb5252372"
   },
   {
    "heading": "18. Add Blackout Curtains",
@@ -305,7 +322,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Blackout curtains hung on a tension rod over a dorm window, soft evening light"
+   "image_prompt": "Blackout curtains hung on a tension rod over a dorm window, soft evening light",
+   "photo_id": "pb6878057"
   },
   {
    "heading": "19. Store Toiletries in a Shower Caddy",
@@ -323,7 +341,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A mesh shower caddy holding shampoo and soap on a dorm room desk, bright daylight"
+   "image_prompt": "A mesh shower caddy holding shampoo and soap on a dorm room desk, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "20. Add a Throw and Pillows for a Daybed Look",
@@ -341,7 +360,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A dorm bed styled as a daybed with big pillows against the wall and a knit throw, cozy light"
+   "image_prompt": "A dorm bed styled as a daybed with big pillows against the wall and a knit throw, cozy light",
+   "photo_id": "pb2593500"
   },
   {
    "heading": "21. Use an Over-the-Door Organizer",
@@ -359,7 +379,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A clear over-the-door organizer holding shoes and supplies on a dorm door, bright daylight"
+   "image_prompt": "A clear over-the-door organizer holding shoes and supplies on a dorm door, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "22. Plug In a Surge Protector With USB",
@@ -377,7 +398,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A surge protector with USB ports charging a phone and laptop on a dorm desk, soft daylight"
+   "image_prompt": "A surge protector with USB ports charging a phone and laptop on a dorm desk, soft daylight",
+   "photo_id": "pb3285039"
   },
   {
    "heading": "23. Bring a Laundry Hamper",
@@ -395,7 +417,8 @@
     }
    ],
    "photo_query": "laundry basket",
-   "image_prompt": "A collapsible laundry hamper in the corner of a tidy dorm room, soft daylight"
+   "image_prompt": "A collapsible laundry hamper in the corner of a tidy dorm room, soft daylight",
+   "photo_id": "pb5822386"
   },
   {
    "heading": "24. Keep a Small First Aid and Toolkit",
@@ -413,14 +436,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A small first aid kit and mini toolkit in a labeled box under a dorm bed, bright daylight"
+   "image_prompt": "A small first aid kit and mini toolkit in a labeled box under a dorm bed, bright daylight",
+   "photo_id": "pb62639"
   },
   {
    "heading": "25. Personalize With a Few Meaningful Pieces",
    "body_md": "A dorm room feels like home when it has a few things that matter. A family photo, a favorite blanket or a small piece of art from home makes the room yours.\n\nPick three or four items, not everything you own. Small rooms fill up fast.\n\nThe catch: valuable items can go missing in shared spaces. Leave anything irreplaceable at home.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A dorm shelf with a framed family photo, a small plant and a few books, warm daylight"
+   "image_prompt": "A dorm shelf with a framed family photo, a small plant and a few books, warm daylight",
+   "photo_id": "none"
   }
  ],
  "closing_md": "Start with the bed and the lighting. A topper, good bedding and warm string lights make the biggest difference to how the room feels.",
@@ -442,7 +467,7 @@
  "comparison": [],
  "editors_take_md": "The best dorm rooms are comfortable first and pretty second. Get the bed right, add soft light and a rug, then bring a few things from home. Check the housing rules before you shop.",
  "photo_queries": [
-  "dorm room",
+  "pb6878058",
   "bedroom fairy lights",
   "study desk"
  ],
