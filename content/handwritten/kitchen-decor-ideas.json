@@ -21,7 +21,8 @@
     }
    ],
    "photo_query": "kitchen shelves",
-   "image_prompt": "Open wooden kitchen shelves with stacked white plates, glasses and a small plant against white tile, bright daylight"
+   "image_prompt": "Open wooden kitchen shelves with stacked white plates, glasses and a small plant against white tile, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "2. Add a Runner in Front of the Sink",
@@ -39,7 +40,8 @@
     }
    ],
    "photo_query": "kitchen rug",
-   "image_prompt": "A vintage-style washable runner in front of a white farmhouse sink, warm kitchen, bright daylight"
+   "image_prompt": "A vintage-style washable runner in front of a white farmhouse sink, warm kitchen, bright daylight",
+   "photo_id": "none"
   },
   {
    "heading": "3. Display Cutting Boards Against the Backsplash",
@@ -57,7 +59,8 @@
     }
    ],
    "photo_query": "cutting boards",
-   "image_prompt": "Wooden cutting boards of different sizes leaning against a white tile backsplash in a bright kitchen"
+   "image_prompt": "Wooden cutting boards of different sizes leaning against a white tile backsplash in a bright kitchen",
+   "photo_id": "pb9113641"
   },
   {
    "heading": "4. Keep a Crock of Utensils by the Stove",
@@ -75,7 +78,8 @@
     }
    ],
    "photo_query": "wooden spoons",
-   "image_prompt": "A ceramic crock full of wooden spoons and spatulas beside a stove on a marble counter, soft daylight"
+   "image_prompt": "A ceramic crock full of wooden spoons and spatulas beside a stove on a marble counter, soft daylight",
+   "photo_id": "pb2403442"
   },
   {
    "heading": "5. Swap Cabinet Hardware",
@@ -93,7 +97,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Brushed brass cabinet pulls on white shaker kitchen cabinets, close-up, soft daylight"
+   "image_prompt": "Brushed brass cabinet pulls on white shaker kitchen cabinets, close-up, soft daylight",
+   "photo_id": "pb2901980"
   },
   {
    "heading": "6. Bring in Fresh Herbs",
@@ -111,7 +116,8 @@
     }
    ],
    "photo_query": "herbs windowsill",
-   "image_prompt": "Pots of basil, parsley and rosemary in terracotta on a sunny kitchen windowsill, bright daylight"
+   "image_prompt": "Pots of basil, parsley and rosemary in terracotta on a sunny kitchen windowsill, bright daylight",
+   "photo_id": "pb1634001"
   },
   {
    "heading": "7. Use a Tray to Group Counter Items",
@@ -129,7 +135,8 @@
     }
    ],
    "photo_query": "olive oil",
-   "image_prompt": "A marble tray with olive oil, salt and pepper beside a stove on a kitchen counter, soft daylight"
+   "image_prompt": "A marble tray with olive oil, salt and pepper beside a stove on a kitchen counter, soft daylight",
+   "photo_id": "none"
   },
   {
    "heading": "8. Hang a Pendant Light Over the Island or Table",
@@ -147,21 +154,24 @@
     }
    ],
    "photo_query": "pendant lights kitchen",
-   "image_prompt": "Rattan pendant lights hanging over a kitchen island with stools, warm daylight"
+   "image_prompt": "Rattan pendant lights hanging over a kitchen island with stools, warm daylight",
+   "photo_id": "pb3098477"
   },
   {
    "heading": "9. Put Fruit on Display",
    "body_md": "A big bowl of lemons, apples or oranges on the counter adds color and looks fresh. It encourages healthy snacking too.\n\nA wire basket or ceramic bowl both work. Change the fruit with the seasons. Green apples and lemons look especially fresh against white counters. A tall glass jar of limes works on a narrow counter too.\n\nThe catch: fruit near bananas ripens fast. Keep bananas separate.",
    "products": [],
    "photo_query": "lemons bowl",
-   "image_prompt": "A ceramic bowl full of bright lemons on a white marble kitchen counter, soft daylight"
+   "image_prompt": "A ceramic bowl full of bright lemons on a white marble kitchen counter, soft daylight",
+   "photo_id": "pb7530731"
   },
   {
    "heading": "10. Add Art to the Kitchen",
    "body_md": "A framed print or a small painting makes the kitchen feel like part of the home. Food prints, vintage posters or abstract art all work.\n\nLean a small frame against the backsplash or hang one by the table. Keep it away from the stove. Simple food prints in thin frames feel classic. A small gallery of three by the table works well too.\n\nThe catch: steam and grease build up on glass. Wipe frames often.",
    "products": [],
    "photo_query": "kitchen art",
-   "image_prompt": "A small framed print leaning against a kitchen backsplash beside a cutting board and a plant, soft daylight"
+   "image_prompt": "A small framed print leaning against a kitchen backsplash beside a cutting board and a plant, soft daylight",
+   "photo_id": "pb3132854"
   },
   {
    "heading": "11. Use Glass Jars for Pantry Staples",
@@ -179,14 +189,16 @@
     }
    ],
    "photo_query": "glass jars",
-   "image_prompt": "Matching glass jars of pasta, rice and oats on an open kitchen shelf, bright daylight"
+   "image_prompt": "Matching glass jars of pasta, rice and oats on an open kitchen shelf, bright daylight",
+   "photo_id": "pb2482277"
   },
   {
    "heading": "12. Paint the Cabinets",
    "body_md": "Painting the cabinets transforms a kitchen without replacing anything. Sage green, navy and warm white are popular.\n\nUse a cabinet paint made for hard-wearing surfaces. Clean and sand first for a lasting finish. Paint the inside of an island or the lower cabinets only if a full job feels too big. Swap the hardware at the same time for a complete new look.\n\nThe catch: it's a big job. Plan a long weekend.",
    "products": [],
    "photo_query": "green kitchen",
-   "image_prompt": "A kitchen with sage green painted cabinets, brass handles and white counters, bright daylight"
+   "image_prompt": "A kitchen with sage green painted cabinets, brass handles and white counters, bright daylight",
+   "photo_id": "pb7850353"
   },
   {
    "heading": "13. Try a Peel-and-Stick Backsplash",
@@ -204,7 +216,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A peel-and-stick white subway tile backsplash behind a kitchen counter with a plant, bright daylight"
+   "image_prompt": "A peel-and-stick white subway tile backsplash behind a kitchen counter with a plant, bright daylight",
+   "photo_id": "pb8244821"
   },
   {
    "heading": "14. Hang Tea Towels on the Oven Door",
@@ -222,7 +235,8 @@
     }
    ],
    "photo_query": "tea towel",
-   "image_prompt": "A striped linen tea towel hanging on an oven door handle in a bright kitchen, soft daylight"
+   "image_prompt": "A striped linen tea towel hanging on an oven door handle in a bright kitchen, soft daylight",
+   "photo_id": "pb9918"
   },
   {
    "heading": "15. Add Under-Cabinet Lighting",
@@ -240,14 +254,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Warm LED under-cabinet lights shining on a kitchen counter in the evening, cozy light"
+   "image_prompt": "Warm LED under-cabinet lights shining on a kitchen counter in the evening, cozy light",
+   "photo_id": "none"
   },
   {
    "heading": "16. Display a Few Cookbooks",
    "body_md": "A small stack of cookbooks on the counter or a shelf adds color and personality. Use bookends or lean them in a row.\n\nKeep your favorites within reach. Choose ones with pretty spines. A small easel holds an open cookbook while you cook. Two or three books is enough on the counter.\n\nThe catch: cookbooks near the stove get splattered. Keep them on a far shelf.",
    "products": [],
    "photo_query": "cookbooks",
-   "image_prompt": "A row of cookbooks on a kitchen shelf with a small plant and a ceramic jug, soft daylight"
+   "image_prompt": "A row of cookbooks on a kitchen shelf with a small plant and a ceramic jug, soft daylight",
+   "photo_id": "pb2565479"
   },
   {
    "heading": "17. Add Bar Stools With Texture",
@@ -265,7 +281,8 @@
     }
    ],
    "photo_query": "kitchen stools",
-   "image_prompt": "Rattan counter stools at a white kitchen island with pendant lights above, bright daylight"
+   "image_prompt": "Rattan counter stools at a white kitchen island with pendant lights above, bright daylight",
+   "photo_id": "pb10528275"
   },
   {
    "heading": "18. Use a Soap Dispenser and Brush Set",
@@ -283,21 +300,24 @@
     }
    ],
    "photo_query": "soap dispenser",
-   "image_prompt": "A glass soap dispenser and wooden brush on a small tray beside a kitchen sink, soft daylight"
+   "image_prompt": "A glass soap dispenser and wooden brush on a small tray beside a kitchen sink, soft daylight",
+   "photo_id": "pb2389772"
   },
   {
    "heading": "19. Add a Clock or Vintage Piece",
    "body_md": "A vintage clock, an old scale or a copper pot adds character. One or two old pieces make a new kitchen feel lived in.\n\nCheck thrift stores and flea markets. Keep them to one area. A vintage bread box hides clutter and looks charming. An old enamel jug makes a lovely vase for fresh flowers.\n\nThe catch: too many vintage pieces look cluttered. Pick one favorite.",
    "products": [],
    "photo_query": "vintage kitchen",
-   "image_prompt": "A vintage kitchen scale and copper pot on an open shelf in a bright kitchen, soft daylight"
+   "image_prompt": "A vintage kitchen scale and copper pot on an open shelf in a bright kitchen, soft daylight",
+   "photo_id": "pb2095748"
   },
   {
    "heading": "20. Keep Counters Mostly Clear",
    "body_md": "The best kitchen decor is a clear counter. Put small appliances you don't use daily in a cupboard.\n\nAim for one or two small styled spots. The rest should be clear for cooking. Wipe the counters every night so they look fresh in the morning. A clear counter also makes cooking feel easier.\n\nThe catch: daily-use appliances need a home. Keep the coffee maker out if you use it every day.",
    "products": [],
    "photo_query": "clean kitchen",
-   "image_prompt": "A clean, bright kitchen with mostly clear white counters and a single bowl of lemons, daylight"
+   "image_prompt": "A clean, bright kitchen with mostly clear white counters and a single bowl of lemons, daylight",
+   "photo_id": "pb6893072"
   }
  ],
  "closing_md": "Start by clearing the counters, then add one warm touch: a cutting board, a plant or a bowl of lemons. The difference is instant.",
@@ -319,7 +339,7 @@
  "comparison": [],
  "editors_take_md": "A warm kitchen is mostly about materials and light. Wood, plants and soft lighting do the heavy lifting. Clear the counters, add a few pieces you love, and the kitchen will feel like the heart of the home again.",
  "photo_queries": [
-  "kitchen interior",
+  "pb2165756",
   "kitchen shelves",
   "herbs windowsill"
  ],

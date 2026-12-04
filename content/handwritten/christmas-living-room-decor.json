@@ -10,7 +10,8 @@
    "body_md": "The tree is the star of a Christmas living room, so give it the best spot. A corner near a window lets neighbors see the lights, and it keeps the tree out of the main walkway.\n\nMove a chair or side table to another room for the season if you need space. Leave at least a foot around the tree so presents fit underneath and nobody brushes the branches.\n\nThe catch: trees near heaters or fireplaces dry out fast. Keep a real tree at least 3 feet from any heat source.",
    "products": [],
    "photo_query": "christmas tree living room",
-   "image_prompt": "A decorated Christmas tree in the corner of a cozy living room by a window, warm lights, evening"
+   "image_prompt": "A decorated Christmas tree in the corner of a cozy living room by a window, warm lights, evening",
+   "photo_id": "pb235853"
   },
   {
    "heading": "2. Use Warm White Lights on the Tree",
@@ -28,7 +29,8 @@
     }
    ],
    "photo_query": "christmas lights tree",
-   "image_prompt": "A Christmas tree glowing with warm white lights woven deep into the branches, cozy living room at night"
+   "image_prompt": "A Christmas tree glowing with warm white lights woven deep into the branches, cozy living room at night",
+   "photo_id": "pb6838719"
   },
   {
    "heading": "3. Choose a Simple Ornament Palette",
@@ -46,7 +48,8 @@
     }
    ],
    "photo_query": "christmas ornaments",
-   "image_prompt": "Gold and cream ornaments on a Christmas tree with warm lights, close-up, cozy evening"
+   "image_prompt": "Gold and cream ornaments on a Christmas tree with warm lights, close-up, cozy evening",
+   "photo_id": "pb4686590"
   },
   {
    "heading": "4. Hang a Garland on the Mantel",
@@ -64,7 +67,8 @@
     }
    ],
    "photo_query": "christmas mantel",
-   "image_prompt": "A mantel with a full pine garland, warm fairy lights and stockings hung below, cozy evening light"
+   "image_prompt": "A mantel with a full pine garland, warm fairy lights and stockings hung below, cozy evening light",
+   "photo_id": "pb8447320"
   },
   {
    "heading": "5. Hang Stockings That Match",
@@ -82,7 +86,8 @@
     }
    ],
    "photo_query": "christmas stockings",
-   "image_prompt": "Matching cream knit stockings hung on a mantel with a pine garland, cozy Christmas light"
+   "image_prompt": "Matching cream knit stockings hung on a mantel with a pine garland, cozy Christmas light",
+   "photo_id": "pb1875871"
   },
   {
    "heading": "6. Swap Pillows for Christmas Colors",
@@ -100,7 +105,8 @@
     }
    ],
    "photo_query": "christmas pillows",
-   "image_prompt": "Red plaid and cream velvet pillows on a sofa beside a Christmas tree, warm light"
+   "image_prompt": "Red plaid and cream velvet pillows on a sofa beside a Christmas tree, warm light",
+   "photo_id": "pb7643538"
   },
   {
    "heading": "7. Layer a Cozy Throw on the Sofa",
@@ -118,7 +124,8 @@
     }
    ],
    "photo_query": "cozy blanket christmas",
-   "image_prompt": "A faux fur throw on a sofa with a Christmas tree glowing in the background, cozy evening"
+   "image_prompt": "A faux fur throw on a sofa with a Christmas tree glowing in the background, cozy evening",
+   "photo_id": "pb8539201"
   },
   {
    "heading": "8. Add a Tree Skirt or Basket Collar",
@@ -136,7 +143,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A woven rattan tree collar around the base of a Christmas tree with wrapped presents, warm light"
+   "image_prompt": "A woven rattan tree collar around the base of a Christmas tree with wrapped presents, warm light",
+   "photo_id": "none"
   },
   {
    "heading": "9. Bring Candlelight to Every Surface",
@@ -154,14 +162,16 @@
     }
    ],
    "photo_query": "christmas candles",
-   "image_prompt": "Candles glowing in glass hurricanes on a coffee table near a Christmas tree, cozy evening"
+   "image_prompt": "Candles glowing in glass hurricanes on a coffee table near a Christmas tree, cozy evening",
+   "photo_id": "pb4666948"
   },
   {
    "heading": "10. Put Greenery in Vases",
    "body_md": "Cuttings of pine, cedar or eucalyptus in vases add a fresh scent to side tables and shelves. Many tree lots give away trimmings for free.\n\nAdd berries or pinecones. Change the water often. Clip a few extra branches from the bottom of your own tree before you put it up.\n\nThe catch: cut greenery drops needles. Put a tray under each vase.",
    "products": [],
    "photo_query": "pine branches vase",
-   "image_prompt": "A vase of fresh pine and cedar branches with red berries on a side table, cozy Christmas light"
+   "image_prompt": "A vase of fresh pine and cedar branches with red berries on a side table, cozy Christmas light",
+   "photo_id": "pb5810014"
   },
   {
    "heading": "11. Decorate the Coffee Table",
@@ -179,7 +189,8 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A tray with bottle brush trees, a candle and a festive book on a coffee table, cozy light"
+   "image_prompt": "A tray with bottle brush trees, a candle and a festive book on a coffee table, cozy light",
+   "photo_id": "pb7677416"
   },
   {
    "heading": "12. Use Wreaths Inside",
@@ -197,7 +208,8 @@
     }
    ],
    "photo_query": "christmas wreath",
-   "image_prompt": "A pine wreath hung with a velvet ribbon over a mirror above a mantel, cozy Christmas light"
+   "image_prompt": "A pine wreath hung with a velvet ribbon over a mirror above a mantel, cozy Christmas light",
+   "photo_id": "pb7880148"
   },
   {
    "heading": "13. Add Twinkle Lights to Windows",
@@ -215,7 +227,8 @@
     }
    ],
    "photo_query": "window lights",
-   "image_prompt": "Warm fairy lights along a living room window with snow outside, cozy Christmas evening"
+   "image_prompt": "Warm fairy lights along a living room window with snow outside, cozy Christmas evening",
+   "photo_id": "none"
   },
   {
    "heading": "14. Wrap Presents to Match the Room",
@@ -233,14 +246,16 @@
     }
    ],
    "photo_query": "christmas presents",
-   "image_prompt": "Presents wrapped in kraft paper with red ribbons and greenery under a Christmas tree, warm light"
+   "image_prompt": "Presents wrapped in kraft paper with red ribbons and greenery under a Christmas tree, warm light",
+   "photo_id": "pb1236617"
   },
   {
    "heading": "15. Bring in Plaid",
    "body_md": "Plaid says Christmas like nothing else. Use it in throws, pillows, a tree skirt or ribbons.\n\nRed and green plaid feels traditional. Neutral plaids feel modern. A plaid tree skirt with plain red and cream ornaments is an easy pairing. Plaid ribbon on wreaths and presents carries the pattern around the room without overdoing it.\n\nThe catch: too much plaid looks busy. Repeat it a few times, not everywhere.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A cozy living room with red plaid pillows, a plaid throw and a Christmas tree, warm light"
+   "image_prompt": "A cozy living room with red plaid pillows, a plaid throw and a Christmas tree, warm light",
+   "photo_id": "none"
   },
   {
    "heading": "16. Set Up a Hot Cocoa Bar",
@@ -258,14 +273,16 @@
     }
    ],
    "photo_query": "hot chocolate",
-   "image_prompt": "A hot cocoa bar with mugs, marshmallows and peppermint sticks on a cart near a Christmas tree, cozy light"
+   "image_prompt": "A hot cocoa bar with mugs, marshmallows and peppermint sticks on a cart near a Christmas tree, cozy light",
+   "photo_id": "pb6865996"
   },
   {
    "heading": "17. Add a Small Village or Nativity",
    "body_md": "A Christmas village or nativity on a sideboard or shelf is a family tradition for many. It gives kids something to look at.\n\nAdd fake snow and small lights. Keep it in one spot. Set it on a white cloth or a bed of faux snow so it stands out. Put the lights on the same timer as the tree.\n\nThe catch: villages take space. Choose a few pieces.",
    "products": [],
    "photo_query": "christmas village",
-   "image_prompt": "A small Christmas village with lights and fake snow on a sideboard, cozy evening light"
+   "image_prompt": "A small Christmas village with lights and fake snow on a sideboard, cozy evening light",
+   "photo_id": "pb6917908"
   },
   {
    "heading": "18. Choose a Statement Tree Topper",
@@ -283,7 +300,8 @@
     }
    ],
    "photo_query": "christmas star",
-   "image_prompt": "A gold star topper glowing on top of a Christmas tree with warm lights, cozy evening"
+   "image_prompt": "A gold star topper glowing on top of a Christmas tree with warm lights, cozy evening",
+   "photo_id": "pb6849670"
   },
   {
    "heading": "19. Add Velvet Ribbon to Everything",
@@ -301,14 +319,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "Deep red velvet ribbon bows tied on a pine garland and wreath, cozy Christmas light"
+   "image_prompt": "Deep red velvet ribbon bows tied on a pine garland and wreath, cozy Christmas light",
+   "photo_id": "none"
   },
   {
    "heading": "20. Make a Reading Corner by the Tree",
    "body_md": "An armchair by the tree with a throw and a stack of Christmas books makes a cozy spot. It's perfect for quiet evenings.\n\nAdd a small table for a mug. A floor lamp helps. Choose a chair you already own rather than buying one. A small basket of holiday books or a puzzle makes the corner inviting.\n\nThe catch: small rooms can get crowded. Skip if there's no space.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "An armchair with a plaid throw beside a glowing Christmas tree with a stack of books, cozy evening"
+   "image_prompt": "An armchair with a plaid throw beside a glowing Christmas tree with a stack of books, cozy evening",
+   "photo_id": "none"
   },
   {
    "heading": "21. Hang Paper Stars in the Window",
@@ -326,21 +346,24 @@
     }
    ],
    "photo_query": "paper star",
-   "image_prompt": "White paper star lanterns glowing in a living room window, cozy Christmas evening"
+   "image_prompt": "White paper star lanterns glowing in a living room window, cozy Christmas evening",
+   "photo_id": "pb2991829"
   },
   {
    "heading": "22. Use Dried Oranges as Decor",
    "body_md": "Dried orange slices on garlands, the tree or presents add color and a natural look. They're cheap and easy to make.\n\nBake thin slices at a low heat for a few hours. String them with twine. Add cinnamon sticks and small pinecones between slices. They also look lovely tied onto presents with twine.\n\nThe catch: they take time to dry. Make them a week ahead.",
    "products": [],
    "photo_query": "dried oranges",
-   "image_prompt": "Dried orange slices strung on twine as a garland on a Christmas tree, warm light"
+   "image_prompt": "Dried orange slices strung on twine as a garland on a Christmas tree, warm light",
+   "photo_id": "pb4722268"
   },
   {
    "heading": "23. Keep Kid and Pet Safety in Mind",
    "body_md": "Shatterproof ornaments on the lower branches keep toddlers and pets safe. Anchor the tree to the wall.\n\nKeep cords tidy and out of reach. Avoid small ornaments low down. Wood and felt ornaments are a pretty, safe option for low branches. Water the tree with a long-spout can so you don't have to crawl underneath.\n\nThe catch: safety means fewer delicate pieces. Save them for higher branches.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A Christmas tree with shatterproof ornaments on the lower branches in a family living room, warm light"
+   "image_prompt": "A Christmas tree with shatterproof ornaments on the lower branches in a family living room, warm light",
+   "photo_id": "pb4721210"
   },
   {
    "heading": "24. Add Music and Scent",
@@ -358,14 +381,16 @@
     }
    ],
    "photo_query": "none",
-   "image_prompt": "A reed diffuser with pine branches on a mantel near a Christmas tree, cozy light"
+   "image_prompt": "A reed diffuser with pine branches on a mantel near a Christmas tree, cozy light",
+   "photo_id": "pb8398449"
   },
   {
    "heading": "25. Edit Before You Decorate",
    "body_md": "Before adding Christmas decor, put away everyday accessories. It makes space and keeps the room from looking cluttered.\n\nStore the everyday pieces in the boxes the Christmas decor came out of. Swap back in January. Clear the mantel, coffee table and side tables first. Decorating a clean room feels faster and the result looks more intentional.\n\nThe catch: it takes time. It's worth it for a calm, festive room.",
    "products": [],
    "photo_query": "none",
-   "image_prompt": "A calm living room with a few everyday accessories boxed away and a Christmas tree going up, soft light"
+   "image_prompt": "A calm living room with a few everyday accessories boxed away and a Christmas tree going up, soft light",
+   "photo_id": "none"
   }
  ],
  "closing_md": "Start with the tree and the mantel. Warm lights and a full garland set the mood, and everything else builds on them.",
@@ -387,7 +412,7 @@
  "comparison": [],
  "editors_take_md": "A Christmas living room should feel warm and lived in. Get the tree lights right, dress the mantel and add soft textiles. Edit as you go, and you'll have a room everyone wants to gather in.",
  "photo_queries": [
-  "christmas living room",
+  "pb558985",
   "christmas tree living room",
   "christmas mantel"
  ],
