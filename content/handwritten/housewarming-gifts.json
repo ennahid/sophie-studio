@@ -17,7 +17,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "wooden spoons",
-     "skip_if": "Hand wash only; the dishwasher cracks wood."
+     "skip_if": "Hand wash only; the dishwasher cracks wood.",
+     "photo_id": "pb3917764"
     },
     {
      "name": "Stoneware utensil crock",
@@ -27,7 +28,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "utensil holder",
-     "skip_if": "Takes counter space in a tiny kitchen."
+     "skip_if": "Takes counter space in a tiny kitchen.",
+     "photo_id": "pb4783308"
     },
     {
      "name": "Linen tea towels, set of 4",
@@ -37,7 +39,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "tea towel",
-     "skip_if": "Linen wrinkles; they won't look crisp."
+     "skip_if": "Linen wrinkles; they won't look crisp.",
+     "photo_id": "pb3314500"
     },
     {
      "name": "Glass food storage set",
@@ -47,7 +50,8 @@
      "price_hint": "$30-$45",
      "catalog_id": "",
      "photo_query": "glass jars",
-     "skip_if": "Glass is heavier than plastic and can break."
+     "skip_if": "Glass is heavier than plastic and can break.",
+     "photo_id": "pb2129316"
     },
     {
      "name": "Salt cellar with lid",
@@ -57,7 +61,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "salt",
-     "skip_if": "Skip for anyone who rarely cooks."
+     "skip_if": "Skip for anyone who rarely cooks.",
+     "photo_id": "pb91539"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "cheese board",
-     "skip_if": "Needs oiling now and then to stay smooth."
+     "skip_if": "Needs oiling now and then to stay smooth.",
+     "photo_id": "pb3394214"
     },
     {
      "name": "Set of 4 stemless wine glasses",
@@ -85,7 +91,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "wine glasses",
-     "skip_if": "Not for anyone who doesn't drink."
+     "skip_if": "Not for anyone who doesn't drink.",
+     "photo_id": "pb1761613"
     },
     {
      "name": "Linen napkins, set of 6",
@@ -95,7 +102,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "cloth napkins",
-     "skip_if": "Need washing after every use."
+     "skip_if": "Need washing after every use.",
+     "photo_id": "pb2577670"
     },
     {
      "name": "Marble coaster set",
@@ -105,7 +113,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "coasters",
-     "skip_if": "Marble stains if wine sits on it."
+     "skip_if": "Marble stains if wine sits on it.",
+     "photo_id": "none"
     },
     {
      "name": "Taper candles and brass holders",
@@ -115,7 +124,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "candlesticks",
-     "skip_if": "Unattended candles are a hazard; remind them to blow out."
+     "skip_if": "Unattended candles are a hazard; remind them to blow out.",
+     "photo_id": "pb4319801"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$40-$60",
      "catalog_id": "",
      "photo_query": "knit blanket",
-     "skip_if": "Pets' claws snag chunky knits."
+     "skip_if": "Pets' claws snag chunky knits.",
+     "photo_id": "pb8276986"
     },
     {
      "name": "Soy candle in a ceramic vessel",
@@ -143,7 +154,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "candle",
-     "skip_if": "Scent is personal; pick something light like fig or linen."
+     "skip_if": "Scent is personal; pick something light like fig or linen.",
+     "photo_id": "pb7078183"
     },
     {
      "name": "Velvet pillow covers, set of 2",
@@ -153,7 +165,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "cushion",
-     "skip_if": "Velvet shows pet hair."
+     "skip_if": "Velvet shows pet hair.",
+     "photo_id": "pb1747661"
     },
     {
      "name": "Coffee table book about homes",
@@ -163,7 +176,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "books",
-     "skip_if": "Heavy to ship; order straight to their address."
+     "skip_if": "Heavy to ship; order straight to their address.",
+     "photo_id": "pb2866210"
     },
     {
      "name": "Woven storage basket",
@@ -173,7 +187,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "wicker basket",
-     "skip_if": "Big baskets take floor space."
+     "skip_if": "Big baskets take floor space.",
+     "photo_id": "pb6941922"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$50-$80",
      "catalog_id": "",
      "photo_query": "drill",
-     "skip_if": "Skip if they already own tools."
+     "skip_if": "Skip if they already own tools.",
+     "photo_id": "pb2239493"
     },
     {
      "name": "First aid kit for the home",
@@ -201,7 +217,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "first aid",
-     "skip_if": "Not exciting as a solo gift; pair it with something fun."
+     "skip_if": "Not exciting as a solo gift; pair it with something fun.",
+     "photo_id": "pb1732523"
     },
     {
      "name": "Fire extinguisher for the kitchen",
@@ -211,7 +228,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "fire extinguisher",
-     "skip_if": "It feels unromantic, so add a card with a joke."
+     "skip_if": "It feels unromantic, so add a card with a joke.",
+     "photo_id": "pb3079094"
     },
     {
      "name": "Label maker",
@@ -221,7 +239,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "labels",
-     "skip_if": "Some people find labeling joyless; know your recipient."
+     "skip_if": "Some people find labeling joyless; know your recipient.",
+     "photo_id": "none"
     },
     {
      "name": "Doormat with their family name",
@@ -231,7 +250,8 @@
      "price_hint": "$30-$45",
      "catalog_id": "",
      "photo_query": "doormat",
-     "skip_if": "Coir sheds for a few weeks."
+     "skip_if": "Coir sheds for a few weeks.",
+     "photo_id": "pb1607501"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "snake plant",
-     "skip_if": "Toxic to pets if chewed."
+     "skip_if": "Toxic to pets if chewed.",
+     "photo_id": "pb7439700"
     },
     {
      "name": "Olive tree in a pot",
@@ -259,7 +280,8 @@
      "price_hint": "$40-$60",
      "catalog_id": "",
      "photo_query": "olive tree",
-     "skip_if": "Needs lots of light; not for dim apartments."
+     "skip_if": "Needs lots of light; not for dim apartments.",
+     "photo_id": "none"
     },
     {
      "name": "Herb garden kit",
@@ -269,7 +291,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "herbs",
-     "skip_if": "Needs a sunny windowsill."
+     "skip_if": "Needs a sunny windowsill.",
+     "photo_id": "pb4222297"
     },
     {
      "name": "Outdoor string lights",
@@ -279,7 +302,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "string lights",
-     "skip_if": "Solar lights are dimmer on cloudy days."
+     "skip_if": "Solar lights are dimmer on cloudy days.",
+     "photo_id": "pb7672441"
     },
     {
      "name": "Bird feeder",
@@ -289,7 +313,8 @@
      "price_hint": "$20-$30",
      "catalog_id": "",
      "photo_query": "bird feeder",
-     "skip_if": "Feeders attract squirrels too."
+     "skip_if": "Feeders attract squirrels too.",
+     "photo_id": "pb8122381"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$40-$80",
      "catalog_id": "",
      "photo_query": "watercolor",
-     "skip_if": "Custom art takes weeks; order early."
+     "skip_if": "Custom art takes weeks; order early.",
+     "photo_id": "pb6919057"
     },
     {
      "name": "Engraved cutting board with their address",
@@ -317,7 +343,8 @@
      "price_hint": "$35-$55",
      "catalog_id": "",
      "photo_query": "cutting board",
-     "skip_if": "Engraving is permanent; check the spelling."
+     "skip_if": "Engraving is permanent; check the spelling.",
+     "photo_id": "pb2478428"
     },
     {
      "name": "Key ring with a house charm",
@@ -327,7 +354,8 @@
      "price_hint": "$10-$20",
      "catalog_id": "",
      "photo_query": "keys",
-     "skip_if": "Very small; best as an extra."
+     "skip_if": "Very small; best as an extra.",
+     "photo_id": "pb4503738"
     },
     {
      "name": "City map print of their neighborhood",
@@ -337,7 +365,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "city map",
-     "skip_if": "Pick the right city spelling and area."
+     "skip_if": "Pick the right city spelling and area.",
+     "photo_id": "pb4755691"
     },
     {
      "name": "Champagne and two glasses",
@@ -347,7 +376,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "champagne",
-     "skip_if": "Only for those who drink."
+     "skip_if": "Only for those who drink.",
+     "photo_id": "pb6786251"
     }
    ],
    "photo_query": "",
@@ -404,9 +434,8 @@
  ],
  "editors_take_md": "New homeowners already have a long shopping list, so the best gifts are either things on it or small luxuries they'd never buy themselves. Neutral colors are safest, because they don't know their style for the new space yet. When in doubt, a hardy plant and a nice candle never go wrong.",
  "photo_queries": [
-  "housewarming gift",
-  "new home keys",
-  "kitchen counter decor"
+  "pb6688945",
+  "pb2556000"
  ],
  "image_prompts": [
   "A housewarming gift basket on a new kitchen counter with an olive wood utensil set, a snake plant, a candle and linen tea towels, bright daylight"

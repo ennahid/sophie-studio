@@ -21,14 +21,16 @@
     }
    ],
    "photo_query": "gold bar cart",
-   "image_prompt": "A brass and glass two-tier Art Deco style bar cart against a dark green wall, with crystal decanters and a small vase, warm evening light"
+   "image_prompt": "A brass and glass two-tier Art Deco style bar cart against a dark green wall, with crystal decanters and a small vase, warm evening light",
+   "photo_id": "none"
   },
   {
    "heading": "2. Choose a Dark Backdrop",
    "body_md": "A bar cart pops against a moody wall. Deep green, navy, oxblood or charcoal make brass and glass glow.\n\nIf you can't paint, park the cart in front of a dark curtain, a dark bookshelf or a large framed print with deep tones.\n\nThe catch: dark walls absorb light. Add a small lamp or a picture light so the cart doesn't disappear in the evening.",
    "products": [],
    "photo_query": "dark green wall",
-   "image_prompt": "A brass bar cart in front of a deep green painted wall with a framed print above it, warm lamp light, moody living room corner"
+   "image_prompt": "A brass bar cart in front of a deep green painted wall with a framed print above it, warm lamp light, moody living room corner",
+   "photo_id": "pb9061302"
   },
   {
    "heading": "3. Add Crystal Decanters",
@@ -46,7 +48,8 @@
     }
    ],
    "photo_query": "crystal decanter",
-   "image_prompt": "Two cut crystal decanters with amber whisky on a brass bar cart, soft warm light, dark background"
+   "image_prompt": "Two cut crystal decanters with amber whisky on a brass bar cart, soft warm light, dark background",
+   "photo_id": "pb2310429"
   },
   {
    "heading": "4. Display Coupes, Not Highball Glasses",
@@ -64,7 +67,8 @@
     }
    ],
    "photo_query": "coupe glasses",
-   "image_prompt": "Four etched coupe glasses lined up on a brass bar cart beside a crystal decanter, warm light, dark background"
+   "image_prompt": "Four etched coupe glasses lined up on a brass bar cart beside a crystal decanter, warm light, dark background",
+   "photo_id": "pb8320734"
   },
   {
    "heading": "5. Use a Mirrored or Brass Tray",
@@ -82,7 +86,8 @@
     }
    ],
    "photo_query": "mirror tray bottles",
-   "image_prompt": "A mirrored tray with brass edges holding bottles and glasses on a bar cart, reflecting warm light"
+   "image_prompt": "A mirrored tray with brass edges holding bottles and glasses on a bar cart, reflecting warm light",
+   "photo_id": "pb2988755"
   },
   {
    "heading": "6. Add an Ice Bucket With Tongs",
@@ -100,7 +105,8 @@
     }
    ],
    "photo_query": "ice bucket",
-   "image_prompt": "A brass ice bucket with tongs on a bar cart beside coupe glasses, warm evening light"
+   "image_prompt": "A brass ice bucket with tongs on a bar cart beside coupe glasses, warm evening light",
+   "photo_id": "pb6993977"
   },
   {
    "heading": "7. Collect a Few Good Bar Tools",
@@ -118,7 +124,8 @@
     }
    ],
    "photo_query": "cocktail shaker",
-   "image_prompt": "A gold cocktail shaker, jigger and bar spoon on a marble tray on a bar cart, soft warm light"
+   "image_prompt": "A gold cocktail shaker, jigger and bar spoon on a marble tray on a bar cart, soft warm light",
+   "photo_id": "pb1290634"
   },
   {
    "heading": "8. Add Fresh Flowers or Greenery",
@@ -136,7 +143,8 @@
     }
    ],
    "photo_query": "orchid vase",
-   "image_prompt": "A white orchid stem in a small fluted glass vase on a brass bar cart beside decanters, soft light"
+   "image_prompt": "A white orchid stem in a small fluted glass vase on a brass bar cart beside decanters, soft light",
+   "photo_id": "pb1768161"
   },
   {
    "heading": "9. Lean Art on the Bottom Tier or Hang It Above",
@@ -154,7 +162,8 @@
     }
    ],
    "photo_query": "art deco poster",
-   "image_prompt": "A framed vintage Art Deco print hanging above a brass bar cart with decanters and glasses, warm lamp light"
+   "image_prompt": "A framed vintage Art Deco print hanging above a brass bar cart with decanters and glasses, warm lamp light",
+   "photo_id": "pb8005043"
   },
   {
    "heading": "10. Add a Small Lamp for Glow",
@@ -172,7 +181,8 @@
     }
    ],
    "photo_query": "lamp on bar cart",
-   "image_prompt": "A small fluted glass cordless lamp glowing on a brass bar cart with crystal glasses, dark evening room"
+   "image_prompt": "A small fluted glass cordless lamp glowing on a brass bar cart with crystal glasses, dark evening room",
+   "photo_id": "pb960976"
   },
   {
    "heading": "11. Stack a Few Cocktail Books",
@@ -190,7 +200,8 @@
     }
    ],
    "photo_query": "cocktail books",
-   "image_prompt": "A stack of hardcover cocktail books on the bottom shelf of a brass bar cart, warm light"
+   "image_prompt": "A stack of hardcover cocktail books on the bottom shelf of a brass bar cart, warm light",
+   "photo_id": "pb850445"
   },
   {
    "heading": "12. Use Cocktail Napkins and Coasters",
@@ -208,7 +219,8 @@
     }
    ],
    "photo_query": "cocktail napkins",
-   "image_prompt": "A stack of white linen cocktail napkins beside brass coasters on a bar cart, soft light"
+   "image_prompt": "A stack of white linen cocktail napkins beside brass coasters on a bar cart, soft light",
+   "photo_id": "pb8145459"
   },
   {
    "heading": "13. Add a Bowl of Citrus",
@@ -226,7 +238,8 @@
     }
    ],
    "photo_query": "lemons limes bowl",
-   "image_prompt": "A footed glass bowl of lemons and limes on a brass bar cart beside a cocktail shaker, warm light"
+   "image_prompt": "A footed glass bowl of lemons and limes on a brass bar cart beside a cocktail shaker, warm light",
+   "photo_id": "pb7530727"
   },
   {
    "heading": "14. Mix in One Sculptural Object",
@@ -244,14 +257,16 @@
     }
    ],
    "photo_query": "brass sculpture",
-   "image_prompt": "A small brass sculpture on a bar cart beside crystal glasses and a decanter, soft warm light"
+   "image_prompt": "A small brass sculpture on a bar cart beside crystal glasses and a decanter, soft warm light",
+   "photo_id": "pb1028623"
   },
   {
    "heading": "15. Organize Bottles by Height",
    "body_md": "Group bottles from tallest at the back to shortest at the front so labels are easy to see. Keep only the bottles you actually use on display.\n\nThree to five bottles look chosen; more looks cluttered. Pour your most-used spirits into decanters and keep the rest in a cabinet. Labels facing forward look tidier, and a matching set of pourers keeps it neat.\n\nThe catch: open bottles of vermouth and wine go off at room temperature. Keep them in the fridge.",
    "products": [],
    "photo_query": "liquor bottles",
-   "image_prompt": "Bottles of spirits arranged from tall to short on a brass bar cart, warm light"
+   "image_prompt": "Bottles of spirits arranged from tall to short on a brass bar cart, warm light",
+   "photo_id": "pb1593837"
   },
   {
    "heading": "16. Try a Coffee or Tea Cart Instead",
@@ -269,7 +284,8 @@
     }
    ],
    "photo_query": "coffee station",
-   "image_prompt": "A brass bar cart styled as a coffee station with glass jars of beans, cups and a kettle, morning light"
+   "image_prompt": "A brass bar cart styled as a coffee station with glass jars of beans, cups and a kettle, morning light",
+   "photo_id": "pb5252373"
   },
   {
    "heading": "17. Add a Velvet Touch Nearby",
@@ -287,14 +303,16 @@
     }
    ],
    "photo_query": "velvet chair",
-   "image_prompt": "A green velvet accent chair beside a brass bar cart with decanters in a moody living room corner, warm light"
+   "image_prompt": "A green velvet accent chair beside a brass bar cart with decanters in a moody living room corner, warm light",
+   "photo_id": "pb5045369"
   },
   {
    "heading": "18. Style for the Season",
    "body_md": "Change a few things through the year: greenery and copper mugs in winter, citrus and rosé in summer, a pumpkin and amber bottles in autumn.\n\nSmall swaps keep the cart feeling fresh without new furniture. Keep a small box nearby for seasonal pieces so swapping takes two minutes. Holiday bar carts are some of the most saved ideas on Pinterest, so a fresh look each season is worth it.\n\nThe catch: seasonal decor can pile up. Take out one thing for every new thing you add.",
    "products": [],
    "photo_query": "holiday bar cart",
-   "image_prompt": "A brass bar cart styled for winter with greenery, copper mugs and a decanter, warm evening light"
+   "image_prompt": "A brass bar cart styled for winter with greenery, copper mugs and a decanter, warm evening light",
+   "photo_id": "pb6876097"
   },
   {
    "heading": "19. Mind Safety With Kids and Pets",
@@ -312,14 +330,16 @@
     }
    ],
    "photo_query": "bar cart wheels",
-   "image_prompt": "A brass bar cart with locked wheels on a wooden floor, styled with glasses on the top tier and books below, soft light"
+   "image_prompt": "A brass bar cart with locked wheels on a wooden floor, styled with glasses on the top tier and books below, soft light",
+   "photo_id": "pb2767938"
   },
   {
    "heading": "20. Leave Room to Actually Use It",
    "body_md": "The best bar carts look styled but still work. Leave a clear spot on the top tier for mixing a drink, and keep the tools you use most at the front.\n\nIf it's too pretty to touch, it isn't working. Store extra glasses and backup bottles in a nearby cabinet. A clear work surface also makes it easier for guests to help themselves.\n\nThe catch: a working cart gets messy. Reset it the morning after every party.",
    "products": [],
    "photo_query": "bar cart cocktails",
-   "image_prompt": "A brass bar cart with a clear space on top, a cocktail being mixed in a shaker and glasses ready, warm evening light"
+   "image_prompt": "A brass bar cart with a clear space on top, a cocktail being mixed in a shaker and glasses ready, warm evening light",
+   "photo_id": "pb4188629"
   }
  ],
  "closing_md": "Start with three things: a decanter, four coupe glasses and a tray. Add the rest over time, and the cart will look collected rather than bought in one go.",
@@ -341,7 +361,7 @@
  "comparison": [],
  "editors_take_md": "A bar cart works when it looks generous but not crowded. Keep only what you use on display, mix heights and textures, and add one or two personal objects. Brass and crystal will do the glamour for you.",
  "photo_queries": [
-  "bar cart",
+  "pb5439806",
   "gold bar cart decanter",
   "cocktail glasses"
  ],

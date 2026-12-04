@@ -17,7 +17,8 @@
      "price_hint": "$60-$100",
      "catalog_id": "",
      "photo_query": "knitwear",
-     "skip_if": "Delicate knits need hand washing."
+     "skip_if": "Delicate knits need hand washing.",
+     "photo_id": "pb1222876"
     },
     {
      "name": "Heated throw blanket",
@@ -27,7 +28,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "blanket",
-     "skip_if": "Not for anyone who runs hot."
+     "skip_if": "Not for anyone who runs hot.",
+     "photo_id": "pb2066446"
     },
     {
      "name": "Sherpa slippers",
@@ -37,7 +39,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "slippers",
-     "skip_if": "Sherpa flattens after a season of heavy wear."
+     "skip_if": "Sherpa flattens after a season of heavy wear.",
+     "photo_id": "pb704705"
     },
     {
      "name": "Wooden wick candle",
@@ -47,7 +50,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "candle",
-     "skip_if": "Trim the wick before each burn or it smokes."
+     "skip_if": "Trim the wick before each burn or it smokes.",
+     "photo_id": "pb2826332"
     },
     {
      "name": "Hot chocolate gift set",
@@ -57,7 +61,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "hot chocolate",
-     "skip_if": "Check for dairy or nut allergies."
+     "skip_if": "Check for dairy or nut allergies.",
+     "photo_id": "pb1058197"
     }
    ],
    "photo_query": "",
@@ -75,7 +80,8 @@
      "price_hint": "$35-$55",
      "catalog_id": "",
      "photo_query": "cheese board",
-     "skip_if": "Heavy; not for small kitchens."
+     "skip_if": "Heavy; not for small kitchens.",
+     "photo_id": "pb8006701"
     },
     {
      "name": "Linen tablecloth",
@@ -85,7 +91,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "tablecloth",
-     "skip_if": "Measure the table first."
+     "skip_if": "Measure the table first.",
+     "photo_id": "pb898073"
     },
     {
      "name": "Set of gold flatware",
@@ -95,7 +102,8 @@
      "price_hint": "$40-$70",
      "catalog_id": "",
      "photo_query": "cutlery",
-     "skip_if": "Hand wash to keep the finish."
+     "skip_if": "Hand wash to keep the finish.",
+     "photo_id": "pb962199"
     },
     {
      "name": "Cocktail recipe book",
@@ -105,7 +113,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "cocktail",
-     "skip_if": "Only for hosts who serve cocktails."
+     "skip_if": "Only for hosts who serve cocktails.",
+     "photo_id": "pb746005"
     },
     {
      "name": "Cake stand with dome",
@@ -115,7 +124,8 @@
      "price_hint": "$30-$45",
      "catalog_id": "",
      "photo_query": "cake",
-     "skip_if": "Takes cupboard space."
+     "skip_if": "Takes cupboard space.",
+     "photo_id": "pb1987327"
     }
    ],
    "photo_query": "",
@@ -133,7 +143,8 @@
      "price_hint": "$30-$45",
      "catalog_id": "",
      "photo_query": "tumbler",
-     "skip_if": "Not dishwasher safe on some models."
+     "skip_if": "Not dishwasher safe on some models.",
+     "photo_id": "pb3638398"
     },
     {
      "name": "Leather card holder",
@@ -143,7 +154,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "wallet",
-     "skip_if": "Too small for anyone who carries cash."
+     "skip_if": "Too small for anyone who carries cash.",
+     "photo_id": "pb4802469"
     },
     {
      "name": "Linen pajama set",
@@ -153,7 +165,8 @@
      "price_hint": "$60-$100",
      "catalog_id": "",
      "photo_query": "pajamas",
-     "skip_if": "Wrinkles easily."
+     "skip_if": "Wrinkles easily.",
+     "photo_id": "none"
     },
     {
      "name": "Ceramic pour-over coffee set",
@@ -163,7 +176,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "coffee",
-     "skip_if": "Needs paper filters; add a pack."
+     "skip_if": "Needs paper filters; add a pack.",
+     "photo_id": "pb4568579"
     },
     {
      "name": "Quality umbrella",
@@ -173,7 +187,8 @@
      "price_hint": "$25-$40",
      "catalog_id": "",
      "photo_query": "umbrella",
-     "skip_if": "Not exciting to unwrap; add a note."
+     "skip_if": "Not exciting to unwrap; add a note.",
+     "photo_id": "pb4133842"
     }
    ],
    "photo_query": "",
@@ -191,7 +206,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "photo album",
-     "skip_if": "Needs time to make; start early."
+     "skip_if": "Needs time to make; start early.",
+     "photo_id": "pb7801751"
     },
     {
      "name": "Birthstone necklace",
@@ -201,7 +217,8 @@
      "price_hint": "$30-$60",
      "catalog_id": "",
      "photo_query": "necklace",
-     "skip_if": "Check the stone is what she wants."
+     "skip_if": "Check the stone is what she wants.",
+     "photo_id": "pb1203959"
     },
     {
      "name": "Engraved jewelry box",
@@ -211,7 +228,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "jewelry box",
-     "skip_if": "Engraving takes extra days."
+     "skip_if": "Engraving takes extra days.",
+     "photo_id": "pb631383"
     },
     {
      "name": "Custom star map",
@@ -221,7 +239,8 @@
      "price_hint": "$25-$45",
      "catalog_id": "",
      "photo_query": "stars",
-     "skip_if": "Some find it abstract."
+     "skip_if": "Some find it abstract.",
+     "photo_id": "pb2630050"
     },
     {
      "name": "Letter-writing set",
@@ -231,7 +250,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "letters",
-     "skip_if": "Only for people who like writing by hand."
+     "skip_if": "Only for people who like writing by hand.",
+     "photo_id": "pb623167"
     }
    ],
    "photo_query": "",
@@ -249,7 +269,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "hair clip",
-     "skip_if": "Thin hair may need smaller clips."
+     "skip_if": "Thin hair may need smaller clips.",
+     "photo_id": "pb515516"
     },
     {
      "name": "Mini crossbody bag",
@@ -259,7 +280,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "handbag",
-     "skip_if": "Too small for anyone who carries a lot."
+     "skip_if": "Too small for anyone who carries a lot.",
+     "photo_id": "pb2661412"
     },
     {
      "name": "Bow hair ribbon set",
@@ -269,7 +291,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "ribbon",
-     "skip_if": "Very trend-driven; may date fast."
+     "skip_if": "Very trend-driven; may date fast.",
+     "photo_id": "pb3589306"
     },
     {
      "name": "Perfume discovery set",
@@ -279,7 +302,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "perfume",
-     "skip_if": "Small sizes run out fast."
+     "skip_if": "Small sizes run out fast.",
+     "photo_id": "pb2142817"
     },
     {
      "name": "Mini instant camera",
@@ -289,7 +313,8 @@
      "price_hint": "$60-$80",
      "catalog_id": "",
      "photo_query": "camera",
-     "skip_if": "Film adds up; include a pack."
+     "skip_if": "Film adds up; include a pack.",
+     "photo_id": "pb751275"
     }
    ],
    "photo_query": "",
@@ -307,7 +332,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "silk",
-     "skip_if": "Hand wash or use a delicates bag."
+     "skip_if": "Hand wash or use a delicates bag.",
+     "photo_id": "pb4916174"
     },
     {
      "name": "Heatless curling set",
@@ -317,7 +343,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "hair",
-     "skip_if": "Takes practice to get right."
+     "skip_if": "Takes practice to get right.",
+     "photo_id": "none"
     },
     {
      "name": "LED makeup mirror",
@@ -327,7 +354,8 @@
      "price_hint": "$30-$50",
      "catalog_id": "",
      "photo_query": "makeup mirror",
-     "skip_if": "Needs charging or an outlet."
+     "skip_if": "Needs charging or an outlet.",
+     "photo_id": "pb2085193"
     },
     {
      "name": "Gua sha and roller set",
@@ -337,7 +365,8 @@
      "price_hint": "$15-$25",
      "catalog_id": "",
      "photo_query": "rose quartz",
-     "skip_if": "Results are about relaxation more than miracles."
+     "skip_if": "Results are about relaxation more than miracles.",
+     "photo_id": "pb7302074"
     },
     {
      "name": "Makeup bag organizer",
@@ -347,7 +376,8 @@
      "price_hint": "$20-$35",
      "catalog_id": "",
      "photo_query": "makeup bag",
-     "skip_if": "Bulky in small suitcases."
+     "skip_if": "Bulky in small suitcases.",
+     "photo_id": "pb1567953"
     }
    ],
    "photo_query": "",
@@ -365,7 +395,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "lip balm",
-     "skip_if": "Pick unscented for sensitive skin."
+     "skip_if": "Pick unscented for sensitive skin.",
+     "photo_id": "pb3141777"
     },
     {
      "name": "Cozy socks",
@@ -375,7 +406,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "socks",
-     "skip_if": "Thick socks don't fit in shoes."
+     "skip_if": "Thick socks don't fit in shoes.",
+     "photo_id": "pb1984451"
     },
     {
      "name": "Mini hand cream set",
@@ -385,7 +417,8 @@
      "price_hint": "$12-$20",
      "catalog_id": "",
      "photo_query": "hand cream",
-     "skip_if": "Choose unscented if unsure."
+     "skip_if": "Choose unscented if unsure.",
+     "photo_id": "none"
     },
     {
      "name": "Scrunchie set",
@@ -395,7 +428,8 @@
      "price_hint": "$10-$15",
      "catalog_id": "",
      "photo_query": "scrunchie",
-     "skip_if": "Not for very short hair."
+     "skip_if": "Not for very short hair.",
+     "photo_id": "pb2245"
     },
     {
      "name": "Pocket notebook",
@@ -405,7 +439,8 @@
      "price_hint": "$8-$12",
      "catalog_id": "",
      "photo_query": "notebook",
-     "skip_if": "Not for phone-only note takers."
+     "skip_if": "Not for phone-only note takers.",
+     "photo_id": "pb1851096"
     }
    ],
    "photo_query": "",
@@ -462,9 +497,9 @@
  ],
  "editors_take_md": "The best Christmas gifts for her are specific. A generic gift set says you ran out of time; a single thing that fits how she lives says you paid attention. Pick her personality first, then one great gift from that section, and add a stocking stuffer if you want to round it out.",
  "photo_queries": [
-  "christmas gift box",
-  "wrapped christmas presents",
-  "christmas gifts tree"
+  "pb6832802",
+  "pb3026685",
+  "pb1869902"
  ],
  "image_prompts": [
   "Wrapped Christmas gifts in cream paper and velvet ribbon under a tree, with a cashmere sweater, a candle and a silk pillowcase peeking out, warm light"
